@@ -1,0 +1,51 @@
+<!doctype html><html lang="zh"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Research Atlas Lite</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#fafaf8;color:#202823;font:15px/1.65 system-ui}main{max-width:1040px;margin:auto;padding:30px 24px}header,nav,.line{display:flex;align-items:center;gap:14px;flex-wrap:wrap}header{justify-content:space-between;border-bottom:1px solid #ddd;padding-bottom:20px}b{font: bold 24px Georgia}small,.muted{color:#626e67;font-size:13px}section{display:grid;grid-template-columns:220px 1fr;gap:40px;margin-top:36px}article{min-width:0;overflow-wrap:anywhere}button,input,textarea{font:inherit;color:inherit;accent-color:#175c48}button{cursor:pointer;background:none;border:none;padding:8px 12px;border-radius:7px}button:hover,.active{background:#e3eee7;color:#165640}button:disabled{opacity:.5}aside button{text-align:left;width:100%;display:block;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}form{background:white;border:1px solid #d8ded9;border-radius:14px;padding:18px;margin-top:16px}textarea,input[type=text]{width:100%;border:none;padding:8px;background:#fafbf9;border-radius:6px;margin:5px 0 12px}textarea{resize:vertical;font-size:18px}summary{cursor:pointer}#go{margin-left:auto;background:#185b48;color:white;padding:9px 21px}.line{margin-top:14px}h2{font-size:21px;margin:22px 0 6px}p{white-space:pre-wrap}a{color:#155d4b;text-decoration:none}a:hover{text-decoration:underline}.paper{padding:14px 0;border-top:1px solid #ddd}.paper small{display:block}#msg{color:#965520}#output{margin-top:22px}pre{white-space:pre-wrap;font-size:13px}@media(max-width:700px){section{display:flex;flex-direction:column-reverse;gap:16px}main{padding:18px 14px}form{padding:12px}}
+</style>
+<main><header><b>Research Atlas <small>LITE</small></b><small>个人工作台 · 历史保存在本机</small></header>
+<section><aside><button id="new">＋ 新建研究</button><h3>最近任务</h3><div id="history"></div></aside>
+<article><nav><button class="active" id="direct">定向研究</button><button id="week">七日周报</button></nav>
+<form><textarea id="q" required maxlength="500" rows="2" placeholder="输入研究问题或关注主题"></textarea>
+<label>检索词<input type="text" id="keywords" maxlength="150" placeholder="本地按英文题名匹配，如 urban mobility"></label>
+<details><summary>数据字段与外部服务</summary>
+<input type="text" id="fields" maxlength="300" placeholder="可选字段名，以逗号分隔，不填原始数据">
+<label><input type="checkbox" id="online"> OpenAlex 在线检索</label><br>
+<label><input type="checkbox" id="ai"> DeepSeek 生成研究建议</label>
+<p class="muted">在线检索会发送检索词，留空时发送问题。生成建议会发送问题、字段名和题录，最多两次付费调用。未配置密钥的服务不可选。</p></details>
+<div class="line"><small id="source"></small><button id="go">开始检索</button></div></form>
+<p id="msg" role="status"></p><div id="output"></div></article></section></main>
+<script>
+const $=id=>document.getElementById(id),out=$('output')
+let weekly=false
+function mode(w){weekly=w;$('week').classList.toggle('active',w);$('direct').classList.toggle('active',!w)}
+$('week').onclick=()=>mode(true);$('direct').onclick=()=>mode(false)
+function info(){$('source').textContent=$('online').checked?'OpenAlex 在线':'本地题录 · 2026-12-21 快照 · 240 篇';$('go').textContent=$('ai').checked?'检索并生成':'开始检索'}
+$('online').onchange=$('ai').onchange=info
+function add(tag,value,parent=out){let el=document.createElement(tag);el.textContent=value;parent.append(el);return el}
+function show(r){
+ out.replaceChildren();add('h2',r.task.query)
+ add('small',(r.task.online?'在线':'本地快照')+' · '+(r.period||r.created)+' · '+r.papers.length+' 篇 · 仅题录')
+ if(!r.papers.length)add('p','未找到文献。请更换英文检索词或切换在线检索。')
+ if(r.error)add('p',r.error)
+ if(r.summary){
+ add('h3','研究草案 · 数据权限与创新性尚未验证');add('p',r.summary)
+ for(const [k,n] of Object.entries({unit_of_analysis:'分析单元',outcome_field:'目标字段',baseline_method:'基线',evaluation_metric:'指标',split_strategy:'划分策略'}))add('div',n+'　'+r.plan[k])
+ let ol=add('ol','');for(let s of r.plan.steps)add('li',s,ol)
+ }
+ if(r.trace){let d=add('details','');add('summary','查看可行性检查 · '+r.trace.length+' 轮',d);add('pre',JSON.stringify(r.trace,null,2),d)}
+ for(const p of r.papers){let row=add('div','');row.className='paper';let a=add('a',p.title,row);a.href=p.id;a.target='_blank';a.rel='noopener noreferrer';add('small',[r.citations?.includes(p.id)?'草案引用':'',p.venue,p.date].filter(Boolean).join(' · '),row)}
+}
+async function refresh(){
+ let r=await (await fetch('/history')).json();$('ai').disabled=!r.model;$('online').disabled=!r.online
+ $('history').replaceChildren()
+ for(let x of r.runs){let b=add('button',(x.task.weekly?'周报 · ':'')+x.task.query,$('history'));b.onclick=()=>{show(x);mode(x.task.weekly);$('q').value=x.task.query;$('keywords').value=x.task.keywords;$('fields').value=x.task.fields;$('msg').textContent='';$('ai').checked=$('online').checked=false;info()}}
+}
+$('new').onclick=()=>{document.querySelector('form').reset();mode(false);out.replaceChildren();$('msg').textContent='';info();$('q').focus()}
+document.querySelector('form').onsubmit=async e=>{
+ e.preventDefault();$('go').disabled=true;$('msg').textContent='正在处理…';out.replaceChildren()
+ try{let r=await fetch('/run',{method:'POST',headers:{'Content-Type':'application/json','X-Atlas':'local'},body:JSON.stringify({query:$('q').value,keywords:$('keywords').value,fields:$('fields').value,weekly,online:$('online').checked,analyze:$('ai').checked})})
+ let x=await r.json();if(!r.ok)throw Error(typeof x.detail==='string'?x.detail:'请检查输入');show(x);$('msg').textContent='';await refresh()}
+ catch(err){$('msg').textContent=err.message}finally{$('go').disabled=false}}
+info();refresh().catch(()=>$('msg').textContent='无法连接本地服务')
+</script></html>
