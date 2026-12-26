@@ -2,17 +2,27 @@
 <title>Research Atlas Lite</title>
 <style>
 *{box-sizing:border-box}body{margin:0;background:#fafaf8;color:#202823;font:15px/1.65 system-ui}main{max-width:1040px;margin:auto;padding:30px 24px}header,nav,.line{display:flex;align-items:center;gap:14px;flex-wrap:wrap}header{justify-content:space-between;border-bottom:1px solid #ddd;padding-bottom:20px}b{font: bold 24px Georgia}small,.muted{color:#626e67;font-size:13px}section{display:grid;grid-template-columns:220px 1fr;gap:40px;margin-top:36px}article{min-width:0;overflow-wrap:anywhere}button,input,textarea{font:inherit;color:inherit;accent-color:#175c48}button{cursor:pointer;background:none;border:none;padding:8px 12px;border-radius:7px}button:hover,.active{background:#e3eee7;color:#165640}button:disabled{opacity:.5}aside button{text-align:left;width:100%;display:block;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}form{background:white;border:1px solid #d8ded9;border-radius:14px;padding:18px;margin-top:16px}textarea,input[type=text]{width:100%;border:none;padding:8px;background:#fafbf9;border-radius:6px;margin:5px 0 12px}textarea{resize:vertical;font-size:18px}summary{cursor:pointer}#go{margin-left:auto;background:#185b48;color:white;padding:9px 21px}.line{margin-top:14px}h2{font-size:21px;margin:22px 0 6px}p{white-space:pre-wrap}a{color:#155d4b;text-decoration:none}a:hover{text-decoration:underline}.paper{padding:14px 0;border-top:1px solid #ddd}.paper small{display:block}#msg{color:#965520}#output{margin-top:22px}pre{white-space:pre-wrap;font-size:13px}@media(max-width:700px){section{display:flex;flex-direction:column-reverse;gap:16px}main{padding:18px 14px}form{padding:12px}}
+select,#settings,.panel{background:white;border:1px solid #d8ded9;padding:10px;border-radius:9px;color:inherit;font:inherit}#settings,.panel{margin:16px 0}aside{min-width:0}pre{overflow-wrap:anywhere}select{max-width:100%}#jobs{white-space:pre-line}
 </style>
 <main><header><b>Research Atlas <small>LITE</small></b><small>个人工作台 · 历史保存在本机</small></header>
-<section><aside><button id="new">＋ 新建研究</button><h3>最近任务</h3><div id="history"></div></aside>
+<section><aside><button id="new">＋ 新建研究</button><h3>成果与反馈</h3><div id="assets"></div><h3>最近任务</h3><div id="history"></div></aside>
 <article><nav><button class="active" id="direct">定向研究</button><button id="week">七日周报</button></nav>
+<details id="settings"><summary>个人画像与自动监测</summary>
+<textarea id="profile" maxlength="1200" placeholder="研究方向、已有成果、方法偏好"></textarea>
+<input type="text" id="topic" maxlength="150" placeholder="每日监测检索词，如 urban mobility">
+<label><input type="checkbox" id="monitor">启用 OpenAlex 每日监测与每周汇总</label>
+<div class="line">北京时间 <select id="hour"></select> 点　周报 <select id="weekday"></select><button class="active" id="save">保存设置</button></div>
+<p class="muted">服务运行时自动检索，结果保存至最近任务。只发送监测词，不调用生成模型。</p>
+<small id="jobs"></small></details>
 <form><textarea id="q" required maxlength="500" rows="2" placeholder="输入研究问题或关注主题"></textarea>
 <label>检索词<input type="text" id="keywords" maxlength="150" placeholder="本地按英文题名匹配，如 urban mobility"></label>
 <details><summary>数据字段与外部服务</summary>
 <input type="text" id="fields" maxlength="300" placeholder="可选字段名，以逗号分隔，不填原始数据">
 <label><input type="checkbox" id="online"> OpenAlex 在线检索</label><br>
 <label><input type="checkbox" id="ai"> DeepSeek 生成研究建议</label>
-<p class="muted">在线检索会发送检索词，留空时发送问题。生成建议会发送问题、字段名和题录，最多两次付费调用。未配置密钥的服务不可选。</p></details>
+<div class="line"><select id="strategy"><option value="adaptive">自适应协作</option><option value="single">单 Agent</option><option value="fixed">固定双子任务</option><option value="compare">三组对照</option></select>
+<label><input type="checkbox" id="memory">向模型附加画像与最近 5 条反馈（含采纳摘要）</label></div>
+<p class="muted">在线检索会发送检索词，留空时发送问题。生成建议会发送问题、字段名和题录，单组最多 5 次付费调用，三组对照最多 11 次。未配置密钥的服务不可选。</p></details>
 <div class="line"><small id="source"></small><button id="go">开始检索</button></div></form>
 <p id="msg" role="status"></p><div id="output"></div></article></section></main>
 <script>
@@ -23,9 +33,38 @@ $('week').onclick=()=>mode(true);$('direct').onclick=()=>mode(false)
 function info(){$('source').textContent=$('online').checked?'OpenAlex 在线':'本地题录 · 2026-12-21 快照 · 240 篇';$('go').textContent=$('ai').checked?'检索并生成':'开始检索'}
 $('online').onchange=$('ai').onchange=info
 function add(tag,value,parent=out){let el=document.createElement(tag);el.textContent=value;parent.append(el);return el}
+let assets=[]
+for(let i=0;i<24;i++)add('option',String(i),$('hour')).value=i
+Array.from('一二三四五六日').forEach((v,i)=>add('option','周'+v,$('weekday')).value=i)
+async function post(path,data){
+ let r=await fetch(path,{method:'POST',headers:{'Content-Type':'application/json','X-Atlas':'local'},body:JSON.stringify(data)})
+ if(!r.ok){let x=await r.json();throw Error(typeof x.detail==='string'?x.detail:'请检查输入')}
+}
+$('save').onclick=async()=>{
+ try{await post('/settings',{profile:$('profile').value,topic:$('topic').value,monitor:$('monitor').checked,hour:+$('hour').value,weekday:+$('weekday').value})
+ $('msg').textContent='设置已保存';await refresh()}catch(e){$('msg').textContent=e.message}}
 function show(r){
  out.replaceChildren();add('h2',r.task.query)
  add('small',(r.task.online?'在线':'本地快照')+' · '+(r.period||r.created)+' · '+r.papers.length+' 篇 · 仅题录')
+ if(r.digest)add('p',r.digest)
+ if(r.planning){
+  add('p',r.planning.goal+' · 共 '+r.calls+' 次模型请求')
+  let d=add('details','');add('summary','查看工具结果与子任务',d)
+  add('pre',JSON.stringify({tools:r.planning.tools,reviews:r.reviews},null,2),d)
+ }
+ if(r.comparison)for(let a of r.comparison){
+   let d=add('details','');d.className='panel'
+   add('summary',a.strategy+' · '+a.calls+' 次 · '+a.seconds+' 秒 · '+(a.summary?'草案待核验':'未交付'),d)
+   add('p',a.summary||a.error,d);add('pre',JSON.stringify({plan:a.plan,citations:a.citations,reviews:a.reviews,trace:a.trace},null,2),d)
+ }
+ let panel=add('div','');panel.className='panel'
+ let prev=assets.find(a=>a.id===r.id)
+ let note=add('textarea','',panel);note.placeholder='记录采纳理由、修改建议或拒绝原因';note.maxLength=500;note.value=prev?.note||''
+ for(let decision of ['采纳','修改','拒绝','移除']){
+   let b=add('button',decision==='移除'?'移除反馈':decision,panel)
+   if(prev?.decision===decision)b.className='active'
+   b.onclick=async()=>{try{await post('/feedback/'+r.id,{decision,note:note.value});await refresh();show(r);$('msg').textContent='已更新反馈'}catch(e){$('msg').textContent=e.message}}
+ }
  if(!r.papers.length)add('p','未找到文献。请更换英文检索词或切换在线检索。')
  if(r.error)add('p',r.error)
  if(r.summary){
@@ -36,16 +75,20 @@ function show(r){
  if(r.trace){let d=add('details','');add('summary','查看可行性检查 · '+r.trace.length+' 轮',d);add('pre',JSON.stringify(r.trace,null,2),d)}
  for(const p of r.papers){let row=add('div','');row.className='paper';let a=add('a',p.title,row);a.href=p.id;a.target='_blank';a.rel='noopener noreferrer';add('small',[r.citations?.includes(p.id)?'草案引用':'',p.venue,p.date].filter(Boolean).join(' · '),row)}
 }
-async function refresh(){
+async function refresh(init=false){
  let r=await (await fetch('/history')).json();$('ai').disabled=!r.model;$('online').disabled=!r.online
+ if(init)for(let [k,v] of Object.entries(r.settings)){if(k==='monitor')$(k).checked=v;else $(k).value=v}
+ $('jobs').textContent=r.jobs.map(x=>x.join(' · ')).join('\n')
+ assets=r.assets;$('assets').replaceChildren()
+ for(let a of assets){let b=add('button',a.decision+' · '+a.result.task.query,$('assets'));b.onclick=()=>show(a.result)}
  $('history').replaceChildren()
- for(let x of r.runs){let b=add('button',(x.task.weekly?'周报 · ':'')+x.task.query,$('history'));b.onclick=()=>{show(x);mode(x.task.weekly);$('q').value=x.task.query;$('keywords').value=x.task.keywords;$('fields').value=x.task.fields;$('msg').textContent='';$('ai').checked=$('online').checked=false;info()}}
+ for(let x of r.runs){let b=add('button',(x.scheduled?x.scheduled+' · ':x.task.weekly?'周报 · ':'')+x.task.query,$('history'));b.onclick=()=>{show(x);mode(x.task.weekly);$('q').value=x.task.query;$('keywords').value=x.task.keywords;$('fields').value=x.task.fields;$('msg').textContent='';$('memory').checked=$('ai').checked=$('online').checked=false;info()}}
 }
 $('new').onclick=()=>{document.querySelector('form').reset();mode(false);out.replaceChildren();$('msg').textContent='';info();$('q').focus()}
 document.querySelector('form').onsubmit=async e=>{
  e.preventDefault();$('go').disabled=true;$('msg').textContent='正在处理…';out.replaceChildren()
- try{let r=await fetch('/run',{method:'POST',headers:{'Content-Type':'application/json','X-Atlas':'local'},body:JSON.stringify({query:$('q').value,keywords:$('keywords').value,fields:$('fields').value,weekly,online:$('online').checked,analyze:$('ai').checked})})
+ try{let r=await fetch('/run',{method:'POST',headers:{'Content-Type':'application/json','X-Atlas':'local'},body:JSON.stringify({query:$('q').value,keywords:$('keywords').value,fields:$('fields').value,weekly,strategy:$('strategy').value,memory:$('memory').checked,online:$('online').checked,analyze:$('ai').checked})})
  let x=await r.json();if(!r.ok)throw Error(typeof x.detail==='string'?x.detail:'请检查输入');show(x);$('msg').textContent='';await refresh()}
  catch(err){$('msg').textContent=err.message}finally{$('go').disabled=false}}
-info();refresh().catch(()=>$('msg').textContent='无法连接本地服务')
+info();refresh(true).catch(()=>$('msg').textContent='无法连接本地服务');setInterval(()=>refresh().catch(()=>{}),60000)
 </script></html>
