@@ -1,8 +1,8 @@
 {
   "schema_version": "2.0.0",
   "feed_kind": "public_scholarly_evidence_only",
-  "retrieved_at_utc": "2026-12-21T00:58:39.897473+00:00",
-  "recent_window_start": "2026-10-22",
+  "retrieved_at_utc": "2026-12-28T01:58:26.727876+00:00",
+  "recent_window_start": "2026-10-29",
   "complete_publication_years": [
     2023,
     2024,
@@ -25,7 +25,7 @@
     "planning": {
       "configured": 12,
       "resolved": 10,
-      "sampled_papers": 263,
+      "sampled_papers": 271,
       "unresolved": [
         {
           "name": "Urban Studies",
@@ -40,7 +40,7 @@
     "methods": {
       "configured": 9,
       "resolved": 6,
-      "sampled_papers": 62,
+      "sampled_papers": 64,
       "unresolved": [
         {
           "name": "Advances in Neural Information Processing Systems",
@@ -62,41 +62,51 @@
       {
         "topic_id": "T10766",
         "name": "Urban Heat Island Mitigation",
-        "observed_recent_source_sample_count": 30
+        "observed_recent_source_sample_count": 33
       },
       {
         "topic_id": "T10298",
         "name": "Urban Transport and Accessibility",
-        "observed_recent_source_sample_count": 23
+        "observed_recent_source_sample_count": 24
       },
       {
         "topic_id": "T10692",
         "name": "Urban Green Space and Health",
-        "observed_recent_source_sample_count": 14
+        "observed_recent_source_sample_count": 12
       },
       {
         "topic_id": "T12325",
         "name": "Urban Design and Spatial Analysis",
-        "observed_recent_source_sample_count": 13
-      },
-      {
-        "topic_id": "T11980",
-        "name": "Human Mobility and Location-Based Analysis",
-        "observed_recent_source_sample_count": 8
-      },
-      {
-        "topic_id": "T10226",
-        "name": "Land Use and Ecosystem Services",
-        "observed_recent_source_sample_count": 7
-      },
-      {
-        "topic_id": "T11911",
-        "name": "Spatial and Panel Data Analysis",
-        "observed_recent_source_sample_count": 5
+        "observed_recent_source_sample_count": 11
       },
       {
         "topic_id": "T11014",
         "name": "Agglomeration and Urban Systems",
+        "observed_recent_source_sample_count": 9
+      },
+      {
+        "topic_id": "T11980",
+        "name": "Human Mobility and Location-Based Analysis",
+        "observed_recent_source_sample_count": 7
+      },
+      {
+        "topic_id": "T10226",
+        "name": "Land Use and Ecosystem Services",
+        "observed_recent_source_sample_count": 6
+      },
+      {
+        "topic_id": "T10698",
+        "name": "Transportation Planning and Optimization",
+        "observed_recent_source_sample_count": 6
+      },
+      {
+        "topic_id": "T11911",
+        "name": "Spatial and Panel Data Analysis",
+        "observed_recent_source_sample_count": 6
+      },
+      {
+        "topic_id": "T12502",
+        "name": "Urbanization and City Planning",
         "observed_recent_source_sample_count": 5
       },
       {
@@ -105,18 +115,13 @@
         "observed_recent_source_sample_count": 5
       },
       {
-        "topic_id": "T12502",
-        "name": "Urbanization and City Planning",
-        "observed_recent_source_sample_count": 4
-      },
-      {
-        "topic_id": "T10698",
-        "name": "Transportation Planning and Optimization",
-        "observed_recent_source_sample_count": 4
-      },
-      {
         "topic_id": "T10574",
         "name": "Crime Patterns and Interventions",
+        "observed_recent_source_sample_count": 4
+      },
+      {
+        "topic_id": "T10239",
+        "name": "Urban Planning and Governance",
         "observed_recent_source_sample_count": 4
       },
       {
@@ -125,28 +130,33 @@
         "observed_recent_source_sample_count": 4
       },
       {
-        "topic_id": "T11645",
-        "name": "Urban, Neighborhood, and Segregation Studies",
+        "topic_id": "T11244",
+        "name": "Climate Change and Health Impacts",
+        "observed_recent_source_sample_count": 4
+      },
+      {
+        "topic_id": "T10757",
+        "name": "Geographic Information Systems Studies",
+        "observed_recent_source_sample_count": 4
+      },
+      {
+        "topic_id": "T10632",
+        "name": "Housing Market and Economics",
         "observed_recent_source_sample_count": 3
       },
       {
-        "topic_id": "T10239",
-        "name": "Urban Planning and Governance",
+        "topic_id": "T12147",
+        "name": "Urban and Rural Development Challenges",
         "observed_recent_source_sample_count": 3
       },
       {
-        "topic_id": "T12259",
-        "name": "Environmental Justice and Health Disparities",
+        "topic_id": "T13920",
+        "name": "Urban Planning and Valuation",
         "observed_recent_source_sample_count": 3
       },
       {
         "topic_id": "T10487",
         "name": "Plant and animal studies",
-        "observed_recent_source_sample_count": 3
-      },
-      {
-        "topic_id": "T11344",
-        "name": "Traffic Prediction and Management Techniques",
         "observed_recent_source_sample_count": 3
       },
       {
@@ -160,33 +170,18 @@
         "observed_recent_source_sample_count": 3
       },
       {
-        "topic_id": "T10757",
-        "name": "Geographic Information Systems Studies",
-        "observed_recent_source_sample_count": 3
-      },
-      {
         "topic_id": "T13518",
         "name": "Architecture and Computational Design",
         "observed_recent_source_sample_count": 2
       },
       {
-        "topic_id": "T14509",
-        "name": "demographic modeling and climate adaptation",
+        "topic_id": "T11645",
+        "name": "Urban, Neighborhood, and Segregation Studies",
         "observed_recent_source_sample_count": 2
       },
       {
-        "topic_id": "T10632",
-        "name": "Housing Market and Economics",
-        "observed_recent_source_sample_count": 2
-      },
-      {
-        "topic_id": "T10648",
-        "name": "Virtual Reality Applications and Impacts",
-        "observed_recent_source_sample_count": 2
-      },
-      {
-        "topic_id": "T13920",
-        "name": "Urban Planning and Valuation",
+        "topic_id": "T13247",
+        "name": "Local Governance and Planning",
         "observed_recent_source_sample_count": 2
       },
       {
@@ -195,23 +190,13 @@
         "observed_recent_source_sample_count": 2
       },
       {
-        "topic_id": "T11479",
-        "name": "Smart Cities and Technologies",
+        "topic_id": "T13909",
+        "name": "Environmental Quality and Pollution",
         "observed_recent_source_sample_count": 2
       },
       {
-        "topic_id": "T10235",
-        "name": "Health disparities and outcomes",
-        "observed_recent_source_sample_count": 2
-      },
-      {
-        "topic_id": "T12147",
-        "name": "Urban and Rural Development Challenges",
-        "observed_recent_source_sample_count": 2
-      },
-      {
-        "topic_id": "T12306",
-        "name": "Urban and Freight Transport Logistics",
+        "topic_id": "T11344",
+        "name": "Traffic Prediction and Management Techniques",
         "observed_recent_source_sample_count": 2
       },
       {
@@ -220,8 +205,18 @@
         "observed_recent_source_sample_count": 2
       },
       {
+        "topic_id": "T11942",
+        "name": "Transportation and Mobility Innovations",
+        "observed_recent_source_sample_count": 2
+      },
+      {
         "topic_id": "T10689",
         "name": "Remote-Sensing Image Classification",
+        "observed_recent_source_sample_count": 2
+      },
+      {
+        "topic_id": "T10768",
+        "name": "Electric Vehicles and Infrastructure",
         "observed_recent_source_sample_count": 2
       },
       {
@@ -230,8 +225,13 @@
         "observed_recent_source_sample_count": 2
       },
       {
-        "topic_id": "T11276",
-        "name": "Solar Radiation and Photovoltaics",
+        "topic_id": "T10119",
+        "name": "Sustainability and Climate Change Governance",
+        "observed_recent_source_sample_count": 2
+      },
+      {
+        "topic_id": "T10190",
+        "name": "Air Quality and Health Impacts",
         "observed_recent_source_sample_count": 2
       },
       {
@@ -240,18 +240,8 @@
         "observed_recent_source_sample_count": 2
       },
       {
-        "topic_id": "T11371",
-        "name": "Wind and Air Flow Studies",
-        "observed_recent_source_sample_count": 2
-      },
-      {
-        "topic_id": "T10119",
-        "name": "Sustainability and Climate Change Governance",
-        "observed_recent_source_sample_count": 2
-      },
-      {
-        "topic_id": "T11244",
-        "name": "Climate Change and Health Impacts",
+        "topic_id": "T10235",
+        "name": "Health disparities and outcomes",
         "observed_recent_source_sample_count": 2
       },
       {
@@ -263,6 +253,16 @@
         "topic_id": "T11817",
         "name": "Housing, Finance, and Neoliberalism",
         "observed_recent_source_sample_count": 2
+      },
+      {
+        "topic_id": "T13398",
+        "name": "Data Analysis with R",
+        "observed_recent_source_sample_count": 1
+      },
+      {
+        "topic_id": "T14509",
+        "name": "demographic modeling and climate adaptation",
+        "observed_recent_source_sample_count": 1
       },
       {
         "topic_id": "T12546",
@@ -285,6 +285,51 @@
         "observed_recent_source_sample_count": 1
       },
       {
+        "topic_id": "T10370",
+        "name": "Traffic and Road Safety",
+        "observed_recent_source_sample_count": 1
+      },
+      {
+        "topic_id": "T10055",
+        "name": "Diverse Aspects of Tourism Research",
+        "observed_recent_source_sample_count": 1
+      },
+      {
+        "topic_id": "T11705",
+        "name": "Gambling Behavior and Treatments",
+        "observed_recent_source_sample_count": 1
+      },
+      {
+        "topic_id": "T10801",
+        "name": "Synthetic Aperture Radar (SAR) Applications and Techniques",
+        "observed_recent_source_sample_count": 1
+      },
+      {
+        "topic_id": "T11479",
+        "name": "Smart Cities and Technologies",
+        "observed_recent_source_sample_count": 1
+      },
+      {
+        "topic_id": "T12095",
+        "name": "Vehicle emissions and performance",
+        "observed_recent_source_sample_count": 1
+      },
+      {
+        "topic_id": "T13520",
+        "name": "Architectural and Urban Studies",
+        "observed_recent_source_sample_count": 1
+      },
+      {
+        "topic_id": "T10747",
+        "name": "Disaster Management and Resilience",
+        "observed_recent_source_sample_count": 1
+      },
+      {
+        "topic_id": "T11838",
+        "name": "Crime, Illicit Activities, and Governance",
+        "observed_recent_source_sample_count": 1
+      },
+      {
         "topic_id": "T10068",
         "name": "Technology Adoption and User Behaviour",
         "observed_recent_source_sample_count": 1
@@ -300,8 +345,8 @@
         "observed_recent_source_sample_count": 1
       },
       {
-        "topic_id": "T13247",
-        "name": "Local Governance and Planning",
+        "topic_id": "T12259",
+        "name": "Environmental Justice and Health Disparities",
         "observed_recent_source_sample_count": 1
       },
       {
@@ -310,53 +355,8 @@
         "observed_recent_source_sample_count": 1
       },
       {
-        "topic_id": "T11963",
-        "name": "Impact of Light on Environment and Health",
-        "observed_recent_source_sample_count": 1
-      },
-      {
-        "topic_id": "T12995",
-        "name": "Urban Development and Cultural Heritage",
-        "observed_recent_source_sample_count": 1
-      },
-      {
-        "topic_id": "T13066",
-        "name": "Information Society and Technology Trends",
-        "observed_recent_source_sample_count": 1
-      },
-      {
-        "topic_id": "T14232",
-        "name": "Water Resource Management and Quality",
-        "observed_recent_source_sample_count": 1
-      },
-      {
-        "topic_id": "T14208",
-        "name": "Death, Funerary Practices, and Mourning",
-        "observed_recent_source_sample_count": 1
-      },
-      {
-        "topic_id": "T12392",
-        "name": "Sharing Economy and Platforms",
-        "observed_recent_source_sample_count": 1
-      },
-      {
-        "topic_id": "T12253",
-        "name": "Urban Agriculture and Sustainability",
-        "observed_recent_source_sample_count": 1
-      },
-      {
-        "topic_id": "T10349",
-        "name": "Migration and Labor Dynamics",
-        "observed_recent_source_sample_count": 1
-      },
-      {
         "topic_id": "T11500",
         "name": "Evacuation and Crowd Dynamics",
-        "observed_recent_source_sample_count": 1
-      },
-      {
-        "topic_id": "T12143",
-        "name": "Place Attachment and Urban Studies",
         "observed_recent_source_sample_count": 1
       }
     ],
@@ -364,31 +364,26 @@
       {
         "topic_id": "T10036",
         "name": "Advanced Neural Network Applications",
-        "observed_recent_source_sample_count": 4
-      },
-      {
-        "topic_id": "T10637",
-        "name": "Advanced Clustering Algorithms Research",
-        "observed_recent_source_sample_count": 4
-      },
-      {
-        "topic_id": "T10028",
-        "name": "Topic Modeling",
-        "observed_recent_source_sample_count": 3
-      },
-      {
-        "topic_id": "T11019",
-        "name": "Image Enhancement Techniques",
-        "observed_recent_source_sample_count": 3
-      },
-      {
-        "topic_id": "T12535",
-        "name": "Machine Learning and Data Classification",
-        "observed_recent_source_sample_count": 2
+        "observed_recent_source_sample_count": 6
       },
       {
         "topic_id": "T11689",
         "name": "Adversarial Robustness in Machine Learning",
+        "observed_recent_source_sample_count": 5
+      },
+      {
+        "topic_id": "T11714",
+        "name": "Multimodal Machine Learning Applications",
+        "observed_recent_source_sample_count": 5
+      },
+      {
+        "topic_id": "T10764",
+        "name": "Privacy-Preserving Technologies in Data",
+        "observed_recent_source_sample_count": 3
+      },
+      {
+        "topic_id": "T10531",
+        "name": "Advanced Vision and Imaging",
         "observed_recent_source_sample_count": 2
       },
       {
@@ -397,23 +392,33 @@
         "observed_recent_source_sample_count": 2
       },
       {
-        "topic_id": "T11307",
-        "name": "Domain Adaptation and Few-Shot Learning",
+        "topic_id": "T10462",
+        "name": "Reinforcement Learning in Robotics",
         "observed_recent_source_sample_count": 2
       },
       {
-        "topic_id": "T10775",
-        "name": "Generative Adversarial Networks and Image Synthesis",
+        "topic_id": "T10028",
+        "name": "Topic Modeling",
         "observed_recent_source_sample_count": 2
       },
       {
-        "topic_id": "T11105",
-        "name": "Advanced Image Processing Techniques",
+        "topic_id": "T12535",
+        "name": "Machine Learning and Data Classification",
         "observed_recent_source_sample_count": 2
       },
       {
-        "topic_id": "T10764",
-        "name": "Privacy-Preserving Technologies in Data",
+        "topic_id": "T10637",
+        "name": "Advanced Clustering Algorithms Research",
+        "observed_recent_source_sample_count": 2
+      },
+      {
+        "topic_id": "T10876",
+        "name": "Fault Detection and Control Systems",
+        "observed_recent_source_sample_count": 2
+      },
+      {
+        "topic_id": "T11019",
+        "name": "Image Enhancement Techniques",
         "observed_recent_source_sample_count": 2
       },
       {
@@ -432,13 +437,33 @@
         "observed_recent_source_sample_count": 1
       },
       {
-        "topic_id": "T11714",
-        "name": "Multimodal Machine Learning Applications",
+        "topic_id": "T10653",
+        "name": "Robot Manipulation and Learning",
         "observed_recent_source_sample_count": 1
       },
       {
-        "topic_id": "T10531",
-        "name": "Advanced Vision and Imaging",
+        "topic_id": "T12205",
+        "name": "Time Series Analysis and Forecasting",
+        "observed_recent_source_sample_count": 1
+      },
+      {
+        "topic_id": "T12357",
+        "name": "Digital Media Forensic Detection",
+        "observed_recent_source_sample_count": 1
+      },
+      {
+        "topic_id": "T12380",
+        "name": "Authorship Attribution and Profiling",
+        "observed_recent_source_sample_count": 1
+      },
+      {
+        "topic_id": "T11659",
+        "name": "Advanced Image Fusion Techniques",
+        "observed_recent_source_sample_count": 1
+      },
+      {
+        "topic_id": "T11550",
+        "name": "Text and Document Classification Technologies",
         "observed_recent_source_sample_count": 1
       },
       {
@@ -462,28 +487,13 @@
         "observed_recent_source_sample_count": 1
       },
       {
-        "topic_id": "T10860",
-        "name": "Speech and Audio Processing",
+        "topic_id": "T10223",
+        "name": "Microgrid Control and Optimization",
         "observed_recent_source_sample_count": 1
       },
       {
-        "topic_id": "T10181",
-        "name": "Natural Language Processing Techniques",
-        "observed_recent_source_sample_count": 1
-      },
-      {
-        "topic_id": "T11303",
-        "name": "Bayesian Modeling and Causal Inference",
-        "observed_recent_source_sample_count": 1
-      },
-      {
-        "topic_id": "T10719",
-        "name": "3D Shape Modeling and Analysis",
-        "observed_recent_source_sample_count": 1
-      },
-      {
-        "topic_id": "T11612",
-        "name": "Stochastic Gradient Optimization Techniques",
+        "topic_id": "T13114",
+        "name": "Image Processing Techniques and Applications",
         "observed_recent_source_sample_count": 1
       },
       {
@@ -494,6 +504,11 @@
       {
         "topic_id": "T10931",
         "name": "Direction-of-Arrival Estimation Techniques",
+        "observed_recent_source_sample_count": 1
+      },
+      {
+        "topic_id": "T11105",
+        "name": "Advanced Image Processing Techniques",
         "observed_recent_source_sample_count": 1
       },
       {
@@ -512,11 +527,6 @@
         "observed_recent_source_sample_count": 1
       },
       {
-        "topic_id": "T10876",
-        "name": "Fault Detection and Control Systems",
-        "observed_recent_source_sample_count": 1
-      },
-      {
         "topic_id": "T11372",
         "name": "Hydraulic and Pneumatic Systems",
         "observed_recent_source_sample_count": 1
@@ -524,11 +534,6 @@
       {
         "topic_id": "T10220",
         "name": "Machine Fault Diagnosis Techniques",
-        "observed_recent_source_sample_count": 1
-      },
-      {
-        "topic_id": "T10462",
-        "name": "Reinforcement Learning in Robotics",
         "observed_recent_source_sample_count": 1
       },
       {
@@ -550,21 +555,6 @@
         "topic_id": "T10241",
         "name": "Functional Brain Connectivity Studies",
         "observed_recent_source_sample_count": 1
-      },
-      {
-        "topic_id": "T10502",
-        "name": "Advanced Memory and Neural Computing",
-        "observed_recent_source_sample_count": 1
-      },
-      {
-        "topic_id": "T10689",
-        "name": "Remote-Sensing Image Classification",
-        "observed_recent_source_sample_count": 1
-      },
-      {
-        "topic_id": "T10653",
-        "name": "Robot Manipulation and Learning",
-        "observed_recent_source_sample_count": 1
       }
     ]
   },
@@ -573,20 +563,20 @@
       "topic_id": "T10766",
       "name": "Urban Heat Island Mitigation",
       "observed_stream": "planning",
-      "sampled_recent_papers": 30,
+      "sampled_recent_papers": 33,
       "sample_paper_ids": [
         "https://openalex.org/W7252030903",
+        "https://openalex.org/W7253320280",
         "https://openalex.org/W7252438666",
-        "https://openalex.org/W7252079681",
-        "https://openalex.org/W7250709885",
-        "https://openalex.org/W7250229913"
+        "https://openalex.org/W7253975235",
+        "https://openalex.org/W7254144059"
       ],
       "annual_counts": {
-        "2023": 4189,
-        "2024": 4931,
-        "2025": 7190
+        "2023": 4203,
+        "2024": 4951,
+        "2025": 7218
       },
-      "latest_full_year_growth_pct": 45.81,
+      "latest_full_year_growth_pct": 45.79,
       "evidence_status": "measured",
       "selection_basis": "recent_primary_topic_frequency_in_curated_source_sample"
     },
@@ -594,20 +584,20 @@
       "topic_id": "T10298",
       "name": "Urban Transport and Accessibility",
       "observed_stream": "planning",
-      "sampled_recent_papers": 23,
+      "sampled_recent_papers": 24,
       "sample_paper_ids": [
-        "https://openalex.org/W7253059696",
-        "https://openalex.org/W7252891681",
-        "https://openalex.org/W7252936204",
-        "https://openalex.org/W7225652072",
-        "https://openalex.org/W7252669129"
+        "https://openalex.org/W7254213517",
+        "https://openalex.org/W7254262582",
+        "https://openalex.org/W7253959379",
+        "https://openalex.org/W7167514378",
+        "https://openalex.org/W7253059696"
       ],
       "annual_counts": {
-        "2023": 4232,
-        "2024": 5042,
-        "2025": 5868
+        "2023": 4252,
+        "2024": 5061,
+        "2025": 5897
       },
-      "latest_full_year_growth_pct": 16.38,
+      "latest_full_year_growth_pct": 16.52,
       "evidence_status": "measured",
       "selection_basis": "recent_primary_topic_frequency_in_curated_source_sample"
     },
@@ -615,20 +605,20 @@
       "topic_id": "T10692",
       "name": "Urban Green Space and Health",
       "observed_stream": "planning",
-      "sampled_recent_papers": 14,
+      "sampled_recent_papers": 12,
       "sample_paper_ids": [
         "https://openalex.org/W7225298345",
-        "https://openalex.org/W7252423503",
+        "https://openalex.org/W7253860278",
+        "https://openalex.org/W7254309762",
         "https://openalex.org/W7252688519",
-        "https://openalex.org/W7252544659",
-        "https://openalex.org/W7250729892"
+        "https://openalex.org/W7252544659"
       ],
       "annual_counts": {
-        "2023": 3169,
-        "2024": 3960,
-        "2025": 4766
+        "2023": 3183,
+        "2024": 3978,
+        "2025": 4808
       },
-      "latest_full_year_growth_pct": 20.35,
+      "latest_full_year_growth_pct": 20.86,
       "evidence_status": "measured",
       "selection_basis": "recent_primary_topic_frequency_in_curated_source_sample"
     },
@@ -636,7 +626,7 @@
       "topic_id": "T12325",
       "name": "Urban Design and Spatial Analysis",
       "observed_stream": "planning",
-      "sampled_recent_papers": 13,
+      "sampled_recent_papers": 11,
       "sample_paper_ids": [
         "https://openalex.org/W7135058695",
         "https://openalex.org/W7250722919",
@@ -645,74 +635,11 @@
         "https://openalex.org/W7252896872"
       ],
       "annual_counts": {
-        "2023": 2020,
-        "2024": 2259,
-        "2025": 2604
+        "2023": 2022,
+        "2024": 2263,
+        "2025": 2616
       },
-      "latest_full_year_growth_pct": 15.27,
-      "evidence_status": "measured",
-      "selection_basis": "recent_primary_topic_frequency_in_curated_source_sample"
-    },
-    {
-      "topic_id": "T11980",
-      "name": "Human Mobility and Location-Based Analysis",
-      "observed_stream": "planning",
-      "sampled_recent_papers": 8,
-      "sample_paper_ids": [
-        "https://openalex.org/W7242578639",
-        "https://openalex.org/W7240256126",
-        "https://openalex.org/W7240077365",
-        "https://openalex.org/W7242480678",
-        "https://openalex.org/W7239438831"
-      ],
-      "annual_counts": {
-        "2023": 1101,
-        "2024": 1074,
-        "2025": 1164
-      },
-      "latest_full_year_growth_pct": 8.38,
-      "evidence_status": "measured",
-      "selection_basis": "recent_primary_topic_frequency_in_curated_source_sample"
-    },
-    {
-      "topic_id": "T10226",
-      "name": "Land Use and Ecosystem Services",
-      "observed_stream": "planning",
-      "sampled_recent_papers": 7,
-      "sample_paper_ids": [
-        "https://openalex.org/W7241596965",
-        "https://openalex.org/W7252691648",
-        "https://openalex.org/W7250268424",
-        "https://openalex.org/W7241570007",
-        "https://openalex.org/W7225468434"
-      ],
-      "annual_counts": {
-        "2023": 5906,
-        "2024": 6683,
-        "2025": 8255
-      },
-      "latest_full_year_growth_pct": 23.52,
-      "evidence_status": "measured",
-      "selection_basis": "recent_primary_topic_frequency_in_curated_source_sample"
-    },
-    {
-      "topic_id": "T11911",
-      "name": "Spatial and Panel Data Analysis",
-      "observed_stream": "planning",
-      "sampled_recent_papers": 5,
-      "sample_paper_ids": [
-        "https://openalex.org/W7224992132",
-        "https://openalex.org/W7252584705",
-        "https://openalex.org/W7242530032",
-        "https://openalex.org/W7225632468",
-        "https://openalex.org/W7224528832"
-      ],
-      "annual_counts": {
-        "2023": 1371,
-        "2024": 1323,
-        "2025": 1632
-      },
-      "latest_full_year_growth_pct": 23.36,
+      "latest_full_year_growth_pct": 15.6,
       "evidence_status": "measured",
       "selection_basis": "recent_primary_topic_frequency_in_curated_source_sample"
     },
@@ -720,41 +647,104 @@
       "topic_id": "T11014",
       "name": "Agglomeration and Urban Systems",
       "observed_stream": "planning",
-      "sampled_recent_papers": 5,
+      "sampled_recent_papers": 9,
       "sample_paper_ids": [
-        "https://openalex.org/W7223674086",
+        "https://openalex.org/W7253148686",
+        "https://openalex.org/W7253882145",
+        "https://openalex.org/W7253901321",
         "https://openalex.org/W7164061629",
-        "https://openalex.org/W7252726095",
-        "https://openalex.org/W7250729306",
-        "https://openalex.org/W7239439095"
+        "https://openalex.org/W7254578141"
       ],
       "annual_counts": {
-        "2023": 2445,
-        "2024": 2650,
-        "2025": 3170
+        "2023": 2435,
+        "2024": 2635,
+        "2025": 3165
       },
-      "latest_full_year_growth_pct": 19.62,
+      "latest_full_year_growth_pct": 20.11,
       "evidence_status": "measured",
       "selection_basis": "recent_primary_topic_frequency_in_curated_source_sample"
     },
     {
-      "topic_id": "T10930",
-      "name": "Flood Risk Assessment and Management",
+      "topic_id": "T11980",
+      "name": "Human Mobility and Location-Based Analysis",
       "observed_stream": "planning",
-      "sampled_recent_papers": 5,
+      "sampled_recent_papers": 7,
       "sample_paper_ids": [
-        "https://openalex.org/W7239401213",
-        "https://openalex.org/W7235029858",
-        "https://openalex.org/W7249849281",
-        "https://openalex.org/W7250258998",
-        "https://openalex.org/W7225144847"
+        "https://openalex.org/W7242578639",
+        "https://openalex.org/W7240256126",
+        "https://openalex.org/W7242480678",
+        "https://openalex.org/W7239438831",
+        "https://openalex.org/W7225231863"
       ],
       "annual_counts": {
-        "2023": 5665,
-        "2024": 6647,
-        "2025": 8645
+        "2023": 1103,
+        "2024": 1077,
+        "2025": 1170
       },
-      "latest_full_year_growth_pct": 30.06,
+      "latest_full_year_growth_pct": 8.64,
+      "evidence_status": "measured",
+      "selection_basis": "recent_primary_topic_frequency_in_curated_source_sample"
+    },
+    {
+      "topic_id": "T10226",
+      "name": "Land Use and Ecosystem Services",
+      "observed_stream": "planning",
+      "sampled_recent_papers": 6,
+      "sample_paper_ids": [
+        "https://openalex.org/W7241596965",
+        "https://openalex.org/W7250268424",
+        "https://openalex.org/W7241570007",
+        "https://openalex.org/W7254189859",
+        "https://openalex.org/W7253863300"
+      ],
+      "annual_counts": {
+        "2023": 5911,
+        "2024": 6677,
+        "2025": 8283
+      },
+      "latest_full_year_growth_pct": 24.05,
+      "evidence_status": "measured",
+      "selection_basis": "recent_primary_topic_frequency_in_curated_source_sample"
+    },
+    {
+      "topic_id": "T10698",
+      "name": "Transportation Planning and Optimization",
+      "observed_stream": "planning",
+      "sampled_recent_papers": 6,
+      "sample_paper_ids": [
+        "https://openalex.org/W7236993577",
+        "https://openalex.org/W7253843578",
+        "https://openalex.org/W7252682971",
+        "https://openalex.org/W7252418635",
+        "https://openalex.org/W7241603890"
+      ],
+      "annual_counts": {
+        "2023": 5146,
+        "2024": 5599,
+        "2025": 6792
+      },
+      "latest_full_year_growth_pct": 21.31,
+      "evidence_status": "measured",
+      "selection_basis": "recent_primary_topic_frequency_in_curated_source_sample"
+    },
+    {
+      "topic_id": "T11911",
+      "name": "Spatial and Panel Data Analysis",
+      "observed_stream": "planning",
+      "sampled_recent_papers": 6,
+      "sample_paper_ids": [
+        "https://openalex.org/W7224992132",
+        "https://openalex.org/W7253904544",
+        "https://openalex.org/W7252584705",
+        "https://openalex.org/W7242530032",
+        "https://openalex.org/W7225632468"
+      ],
+      "annual_counts": {
+        "2023": 1371,
+        "2024": 1321,
+        "2025": 1635
+      },
+      "latest_full_year_growth_pct": 23.77,
       "evidence_status": "measured",
       "selection_basis": "recent_primary_topic_frequency_in_curated_source_sample"
     },
@@ -762,95 +752,20 @@
       "topic_id": "T10036",
       "name": "Advanced Neural Network Applications",
       "observed_stream": "methods",
-      "sampled_recent_papers": 4,
+      "sampled_recent_papers": 6,
       "sample_paper_ids": [
         "https://openalex.org/W7224307461",
-        "https://openalex.org/W4387074722",
-        "https://openalex.org/W7250218843",
-        "https://openalex.org/W7131426694"
+        "https://openalex.org/W7254246756",
+        "https://openalex.org/W7254183547",
+        "https://openalex.org/W7253857524",
+        "https://openalex.org/W4387074722"
       ],
       "annual_counts": {
-        "2023": 20743,
-        "2024": 26002,
-        "2025": 32060
+        "2023": 20863,
+        "2024": 26145,
+        "2025": 32216
       },
-      "latest_full_year_growth_pct": 23.3,
-      "evidence_status": "measured",
-      "selection_basis": "recent_primary_topic_frequency_in_curated_source_sample"
-    },
-    {
-      "topic_id": "T10637",
-      "name": "Advanced Clustering Algorithms Research",
-      "observed_stream": "methods",
-      "sampled_recent_papers": 4,
-      "sample_paper_ids": [
-        "https://openalex.org/W7252265032",
-        "https://openalex.org/W7242579337",
-        "https://openalex.org/W7242612437",
-        "https://openalex.org/W7252432679"
-      ],
-      "annual_counts": {
-        "2023": 2646,
-        "2024": 2824,
-        "2025": 3043
-      },
-      "latest_full_year_growth_pct": 7.75,
-      "evidence_status": "measured",
-      "selection_basis": "recent_primary_topic_frequency_in_curated_source_sample"
-    },
-    {
-      "topic_id": "T10028",
-      "name": "Topic Modeling",
-      "observed_stream": "methods",
-      "sampled_recent_papers": 3,
-      "sample_paper_ids": [
-        "https://openalex.org/W4406734791",
-        "https://openalex.org/W7242622089",
-        "https://openalex.org/W7241973302"
-      ],
-      "annual_counts": {
-        "2023": 10420,
-        "2024": 16319,
-        "2025": 24564
-      },
-      "latest_full_year_growth_pct": 50.52,
-      "evidence_status": "measured",
-      "selection_basis": "recent_primary_topic_frequency_in_curated_source_sample"
-    },
-    {
-      "topic_id": "T11019",
-      "name": "Image Enhancement Techniques",
-      "observed_stream": "methods",
-      "sampled_recent_papers": 3,
-      "sample_paper_ids": [
-        "https://openalex.org/W7249715619",
-        "https://openalex.org/W7252681075",
-        "https://openalex.org/W7252414266"
-      ],
-      "annual_counts": {
-        "2023": 3126,
-        "2024": 3746,
-        "2025": 4221
-      },
-      "latest_full_year_growth_pct": 12.68,
-      "evidence_status": "measured",
-      "selection_basis": "recent_primary_topic_frequency_in_curated_source_sample"
-    },
-    {
-      "topic_id": "T12535",
-      "name": "Machine Learning and Data Classification",
-      "observed_stream": "methods",
-      "sampled_recent_papers": 2,
-      "sample_paper_ids": [
-        "https://openalex.org/W7252080563",
-        "https://openalex.org/W7252428241"
-      ],
-      "annual_counts": {
-        "2023": 1717,
-        "2024": 1821,
-        "2025": 2179
-      },
-      "latest_full_year_growth_pct": 19.66,
+      "latest_full_year_growth_pct": 23.22,
       "evidence_status": "measured",
       "selection_basis": "recent_primary_topic_frequency_in_curated_source_sample"
     },
@@ -858,17 +773,78 @@
       "topic_id": "T11689",
       "name": "Adversarial Robustness in Machine Learning",
       "observed_stream": "methods",
-      "sampled_recent_papers": 2,
+      "sampled_recent_papers": 5,
       "sample_paper_ids": [
+        "https://openalex.org/W7238689197",
+        "https://openalex.org/W7117316742",
         "https://openalex.org/W4403578375",
-        "https://openalex.org/W7250200384"
+        "https://openalex.org/W7250200384",
+        "https://openalex.org/W7253963962"
       ],
       "annual_counts": {
-        "2023": 4733,
-        "2024": 6534,
-        "2025": 9549
+        "2023": 4762,
+        "2024": 6548,
+        "2025": 9568
       },
-      "latest_full_year_growth_pct": 46.14,
+      "latest_full_year_growth_pct": 46.12,
+      "evidence_status": "measured",
+      "selection_basis": "recent_primary_topic_frequency_in_curated_source_sample"
+    },
+    {
+      "topic_id": "T11714",
+      "name": "Multimodal Machine Learning Applications",
+      "observed_stream": "methods",
+      "sampled_recent_papers": 5,
+      "sample_paper_ids": [
+        "https://openalex.org/W7253958336",
+        "https://openalex.org/W7253960812",
+        "https://openalex.org/W4416057664",
+        "https://openalex.org/W7162399011",
+        "https://openalex.org/W7252877505"
+      ],
+      "annual_counts": {
+        "2023": 5135,
+        "2024": 7910,
+        "2025": 12660
+      },
+      "latest_full_year_growth_pct": 60.05,
+      "evidence_status": "measured",
+      "selection_basis": "recent_primary_topic_frequency_in_curated_source_sample"
+    },
+    {
+      "topic_id": "T10764",
+      "name": "Privacy-Preserving Technologies in Data",
+      "observed_stream": "methods",
+      "sampled_recent_papers": 3,
+      "sample_paper_ids": [
+        "https://openalex.org/W7238641493",
+        "https://openalex.org/W7252744317",
+        "https://openalex.org/W7242608255"
+      ],
+      "annual_counts": {
+        "2023": 7691,
+        "2024": 10547,
+        "2025": 14469
+      },
+      "latest_full_year_growth_pct": 37.19,
+      "evidence_status": "measured",
+      "selection_basis": "recent_primary_topic_frequency_in_curated_source_sample"
+    },
+    {
+      "topic_id": "T10531",
+      "name": "Advanced Vision and Imaging",
+      "observed_stream": "methods",
+      "sampled_recent_papers": 2,
+      "sample_paper_ids": [
+        "https://openalex.org/W4415030184",
+        "https://openalex.org/W7252617034"
+      ],
+      "annual_counts": {
+        "2023": 2594,
+        "2024": 2662,
+        "2025": 2983
+      },
+      "latest_full_year_growth_pct": 12.06,
       "evidence_status": "measured",
       "selection_basis": "recent_primary_topic_frequency_in_curated_source_sample"
     },
@@ -878,20 +854,2107 @@
       "observed_stream": "methods",
       "sampled_recent_papers": 2,
       "sample_paper_ids": [
-        "https://openalex.org/W7148954046",
-        "https://openalex.org/W4416440173"
+        "https://openalex.org/W7163073847",
+        "https://openalex.org/W7148954046"
       ],
       "annual_counts": {
-        "2023": 4480,
-        "2024": 5428,
-        "2025": 6719
+        "2023": 4513,
+        "2024": 5444,
+        "2025": 6745
       },
-      "latest_full_year_growth_pct": 23.78,
+      "latest_full_year_growth_pct": 23.9,
+      "evidence_status": "measured",
+      "selection_basis": "recent_primary_topic_frequency_in_curated_source_sample"
+    },
+    {
+      "topic_id": "T10462",
+      "name": "Reinforcement Learning in Robotics",
+      "observed_stream": "methods",
+      "sampled_recent_papers": 2,
+      "sample_paper_ids": [
+        "https://openalex.org/W7253906995",
+        "https://openalex.org/W7242591270"
+      ],
+      "annual_counts": {
+        "2023": 6336,
+        "2024": 7318,
+        "2025": 9918
+      },
+      "latest_full_year_growth_pct": 35.53,
       "evidence_status": "measured",
       "selection_basis": "recent_primary_topic_frequency_in_curated_source_sample"
     }
   ],
   "recent_papers": [
+    {
+      "openalex_id": "https://openalex.org/W7254773091",
+      "doi": "https://doi.org/10.1177/23998083261518744",
+      "title": "An R and Python toolkit for South Korean census data: tidycensuskr and pycensuskr",
+      "publication_date": "2026-12-26",
+      "work_type": "article",
+      "authors": [
+        "Hyesop Shin",
+        "Sohyun Park",
+        "Insang Song"
+      ],
+      "venue": "Environment and Planning B: Urban Analytics and City Science",
+      "primary_topic_id": "T13398",
+      "primary_topic": "Data Analysis with R",
+      "stream": "planning",
+      "evidence_level": "metadata_only",
+      "streams": [
+        "planning"
+      ]
+    },
+    {
+      "openalex_id": "https://openalex.org/W7254786936",
+      "doi": "https://doi.org/10.1016/j.cities.2026.107973",
+      "title": "Pattern mining of fatal micromobility-related crashes in the U.S.: Comparative typologies under dark and daylight conditions",
+      "publication_date": "2026-12-26",
+      "work_type": "article",
+      "authors": [
+        "Sharif Ahmed Rafat",
+        "Md Monzurul Islam",
+        "Arka Chakraborty",
+        "Subasish Das"
+      ],
+      "venue": "Cities",
+      "primary_topic_id": "T10370",
+      "primary_topic": "Traffic and Road Safety",
+      "stream": "planning",
+      "evidence_level": "metadata_only",
+      "streams": [
+        "planning"
+      ]
+    },
+    {
+      "openalex_id": "https://openalex.org/W7254805838",
+      "doi": "https://doi.org/10.1016/j.uclim.2026.103283",
+      "title": "Where heat is felt and by whom: A comparative study of the interactions between urban morphology and human vulnerability in Germany",
+      "publication_date": "2026-12-26",
+      "work_type": "article",
+      "authors": [
+        "Marvin Ravan",
+        "Nimra Iqbal",
+        "Joern Birkmann",
+        "Denise Hertwig",
+        "Zina Mitraka",
+        "Nektarios Chrysoulakis"
+      ],
+      "venue": "Urban Climate",
+      "primary_topic_id": "T10766",
+      "primary_topic": "Urban Heat Island Mitigation",
+      "stream": "planning",
+      "evidence_level": "metadata_only",
+      "streams": [
+        "planning"
+      ]
+    },
+    {
+      "openalex_id": "https://openalex.org/W7254490364",
+      "doi": "https://doi.org/10.1016/j.apgeog.2026.104291",
+      "title": "From facility coverage to functional matching: Explaining intergenerational gaps in rural housing satisfaction in China",
+      "publication_date": "2026-12-25",
+      "work_type": "article",
+      "authors": [
+        "Yaofu Huang",
+        "Xun Li",
+        "Xianyu Hou",
+        "Luan Chen",
+        "Suhao Chen",
+        "Hongou Zhang"
+      ],
+      "venue": "Applied Geography",
+      "primary_topic_id": "T12147",
+      "primary_topic": "Urban and Rural Development Challenges",
+      "stream": "planning",
+      "evidence_level": "metadata_only",
+      "streams": [
+        "planning"
+      ]
+    },
+    {
+      "openalex_id": "https://openalex.org/W7254578141",
+      "doi": "https://doi.org/10.1016/j.apgeog.2026.104297",
+      "title": "External knowledge linkages of the region in a sanction era: Evidence from Chinese semiconductor industry",
+      "publication_date": "2026-12-25",
+      "work_type": "article",
+      "authors": [
+        "Xudong Zhang",
+        "Shengjun Zhu",
+        "Wenqing Li",
+        "Wenwan Jin"
+      ],
+      "venue": "Applied Geography",
+      "primary_topic_id": "T11014",
+      "primary_topic": "Agglomeration and Urban Systems",
+      "stream": "planning",
+      "evidence_level": "metadata_only",
+      "streams": [
+        "planning"
+      ]
+    },
+    {
+      "openalex_id": "https://openalex.org/W7254711295",
+      "doi": "https://doi.org/10.1016/j.apgeog.2026.104281",
+      "title": "Beyond residential neighborhoods: How mobility-based environmental exposures explain socioeconomic gradients in mental health in Guangzhou, China",
+      "publication_date": "2026-12-25",
+      "work_type": "article",
+      "authors": [
+        "Lin Zhang",
+        "Suhong Zhou",
+        "Mei‐Po Kwan"
+      ],
+      "venue": "Applied Geography",
+      "primary_topic_id": "T10235",
+      "primary_topic": "Health disparities and outcomes",
+      "stream": "planning",
+      "evidence_level": "metadata_only",
+      "streams": [
+        "planning"
+      ]
+    },
+    {
+      "openalex_id": "https://openalex.org/W7254260452",
+      "doi": "https://doi.org/10.1016/j.uclim.2026.103279",
+      "title": "Crowdsourced data for assessing behavior-mediated urban exposure to extreme heat and flooding: a review",
+      "publication_date": "2026-12-25",
+      "work_type": "review",
+      "authors": [
+        "Jangho Lee",
+        "Sun Young Park",
+        "Abhinav Wadhwa",
+        "TC Chakraborty",
+        "Aaron I. Packman",
+        "Stephen W. Nesbitt"
+      ],
+      "venue": "Urban Climate",
+      "primary_topic_id": "T11244",
+      "primary_topic": "Climate Change and Health Impacts",
+      "stream": "planning",
+      "evidence_level": "metadata_only",
+      "streams": [
+        "planning"
+      ]
+    },
+    {
+      "openalex_id": "https://openalex.org/W7254310488",
+      "doi": "https://doi.org/10.1016/j.uclim.2026.103278",
+      "title": "Converging goals in diverging contexts? Comparing urban heat Islands mitigation and adaptation in Barcelona and Kraków",
+      "publication_date": "2026-12-25",
+      "work_type": "article",
+      "authors": [
+        "Justyna Maliszewska-Nienartowicz",
+        "Joanna Modrzyńska",
+        "Agnieszka Szpak"
+      ],
+      "venue": "Urban Climate",
+      "primary_topic_id": "T10766",
+      "primary_topic": "Urban Heat Island Mitigation",
+      "stream": "planning",
+      "evidence_level": "metadata_only",
+      "streams": [
+        "planning"
+      ]
+    },
+    {
+      "openalex_id": "https://openalex.org/W7238689197",
+      "doi": "https://doi.org/10.5281/zenodo.25622709",
+      "title": "RECOVER: Reliable Detection of Unauthorized Data Usage in Text-to-Image Diffusion Models via Inversion Robustness",
+      "publication_date": "2026-12-25",
+      "work_type": "conference-paper",
+      "authors": [
+        "Yanhao Wei",
+        "Xiaokang Zhao",
+        "Boheng Li",
+        "Yang Zhang",
+        "Run Wang"
+      ],
+      "venue": "International Conference on Machine Learning",
+      "primary_topic_id": "T11689",
+      "primary_topic": "Adversarial Robustness in Machine Learning",
+      "stream": "methods",
+      "evidence_level": "metadata_only",
+      "streams": [
+        "methods"
+      ]
+    },
+    {
+      "openalex_id": "https://openalex.org/W4407873926",
+      "doi": "https://doi.org/10.1016/j.cities.2026.108014",
+      "title": "Public perceptions of local participatory urban planning under Saudi Arabia's vision 2030: An exploratory survey",
+      "publication_date": "2026-12-24",
+      "work_type": "article",
+      "authors": [
+        "Fouad Alasiri",
+        "Marcin Dąbrowski",
+        "Roberto Rocco",
+        "Claudiu Forgaci"
+      ],
+      "venue": "Cities",
+      "primary_topic_id": "T13247",
+      "primary_topic": "Local Governance and Planning",
+      "stream": "planning",
+      "evidence_level": "metadata_only",
+      "streams": [
+        "planning"
+      ]
+    },
+    {
+      "openalex_id": "https://openalex.org/W7165021790",
+      "doi": "https://doi.org/10.1016/j.cities.2026.108034",
+      "title": "Rethinking tourism crowding: Social media insights for urban planning and management",
+      "publication_date": "2026-12-24",
+      "work_type": "article",
+      "authors": [
+        "Daniela Buzova",
+        "María D. Álvarez",
+        "Silvia Sanz Blas"
+      ],
+      "venue": "Cities",
+      "primary_topic_id": "T10055",
+      "primary_topic": "Diverse Aspects of Tourism Research",
+      "stream": "planning",
+      "evidence_level": "metadata_only",
+      "streams": [
+        "planning"
+      ]
+    },
+    {
+      "openalex_id": "https://openalex.org/W7167519429",
+      "doi": "https://doi.org/10.1016/j.cities.2026.107926",
+      "title": "When gambling meets the bar. The socioeconomic geography of electronic gaming machines in cities",
+      "publication_date": "2026-12-24",
+      "work_type": "article",
+      "authors": [
+        "Priscila Espinosa",
+        "Fernando A. López Hernández"
+      ],
+      "venue": "Cities",
+      "primary_topic_id": "T11705",
+      "primary_topic": "Gambling Behavior and Treatments",
+      "stream": "planning",
+      "evidence_level": "metadata_only",
+      "streams": [
+        "planning"
+      ]
+    },
+    {
+      "openalex_id": "https://openalex.org/W7254262582",
+      "doi": "https://doi.org/10.1016/j.cities.2026.108018",
+      "title": "Which neighborhoods travel farther for food? Spatial and socioeconomic inequalities in excess grocery travel across New York City",
+      "publication_date": "2026-12-24",
+      "work_type": "article",
+      "authors": [
+        "Devina Wardhani Putri",
+        "Sangwan Lee",
+        "Sugie Lee"
+      ],
+      "venue": "Cities",
+      "primary_topic_id": "T10298",
+      "primary_topic": "Urban Transport and Accessibility",
+      "stream": "planning",
+      "evidence_level": "metadata_only",
+      "streams": [
+        "planning"
+      ]
+    },
+    {
+      "openalex_id": "https://openalex.org/W7254306870",
+      "doi": "https://doi.org/10.1016/j.cities.2026.108035",
+      "title": "When zoning is not enough: Governance gaps in Jakarta's groundwater-free zone policy",
+      "publication_date": "2026-12-24",
+      "work_type": "article",
+      "authors": [
+        "Yudi Setiawan",
+        "Prita Ayu Permatasari",
+        "Hadi Susilo Arifin",
+        "Joko Widodo",
+        "Rizki Fahma Sidik",
+        "Erbi Setiawan"
+      ],
+      "venue": "Cities",
+      "primary_topic_id": "T10801",
+      "primary_topic": "Synthetic Aperture Radar (SAR) Applications and Techniques",
+      "stream": "planning",
+      "evidence_level": "metadata_only",
+      "streams": [
+        "planning"
+      ]
+    },
+    {
+      "openalex_id": "https://openalex.org/W7254309762",
+      "doi": "https://doi.org/10.1016/j.landurbplan.2026.105871",
+      "title": "Global urban blue-green space mismatch and inequality: Contrasting land and population perspectives across 1037 cities",
+      "publication_date": "2026-12-24",
+      "work_type": "article",
+      "authors": [
+        "Zhenhuan Liu",
+        "Yueteng Chi",
+        "Lai Wei"
+      ],
+      "venue": "Landscape and Urban Planning",
+      "primary_topic_id": "T10692",
+      "primary_topic": "Urban Green Space and Health",
+      "stream": "planning",
+      "evidence_level": "metadata_only",
+      "streams": [
+        "planning"
+      ]
+    },
+    {
+      "openalex_id": "https://openalex.org/W7254291053",
+      "doi": "https://doi.org/10.1016/j.compenvurbsys.2026.102586",
+      "title": "A multiscale assessment of 311 drainage requests following heavy precipitation in six United States cities",
+      "publication_date": "2026-12-24",
+      "work_type": "article",
+      "authors": [
+        "Nuo CHEN"
+      ],
+      "venue": "Computers, Environment and Urban Systems",
+      "primary_topic_id": "T10930",
+      "primary_topic": "Flood Risk Assessment and Management",
+      "stream": "planning",
+      "evidence_level": "metadata_only",
+      "streams": [
+        "planning"
+      ]
+    },
+    {
+      "openalex_id": "https://openalex.org/W7166966979",
+      "doi": "https://doi.org/10.1016/j.jtrangeo.2026.104944",
+      "title": "Understanding electric vehicle charging infrastructure access for informed infrastructure planning",
+      "publication_date": "2026-12-24",
+      "work_type": "article",
+      "authors": [
+        "Ankit Aryal",
+        "Lisa Lorena Losada-Rojas",
+        "Su Zhang"
+      ],
+      "venue": "Journal of Transport Geography",
+      "primary_topic_id": "T10768",
+      "primary_topic": "Electric Vehicles and Infrastructure",
+      "stream": "planning",
+      "evidence_level": "metadata_only",
+      "streams": [
+        "planning"
+      ]
+    },
+    {
+      "openalex_id": "https://openalex.org/W7196922616",
+      "doi": "https://doi.org/10.1016/j.jtrangeo.2026.104939",
+      "title": "Railway transfer penalties and micromobility use: Evidence from Tokyo",
+      "publication_date": "2026-12-24",
+      "work_type": "article",
+      "authors": [
+        "Junya Kumagai",
+        "Hiroaki Sawada",
+        "Sunbin Yoo",
+        "Shunsuke Managi"
+      ],
+      "venue": "Journal of Transport Geography",
+      "primary_topic_id": "T11942",
+      "primary_topic": "Transportation and Mobility Innovations",
+      "stream": "planning",
+      "evidence_level": "metadata_only",
+      "streams": [
+        "planning"
+      ]
+    },
+    {
+      "openalex_id": "https://openalex.org/W7254246223",
+      "doi": "https://doi.org/10.1016/j.jtrangeo.2026.104945",
+      "title": "Why are bicycle owners not cycling? Unraveling associations with residential bike parking and taste heterogeneities in France",
+      "publication_date": "2026-12-24",
+      "work_type": "article",
+      "authors": [
+        "Philip Kofi Alimo",
+        "Mathieu Franceschini",
+        "Ouassim Manout",
+        "Louafi Bouzouina"
+      ],
+      "venue": "Journal of Transport Geography",
+      "primary_topic_id": "T10298",
+      "primary_topic": "Urban Transport and Accessibility",
+      "stream": "planning",
+      "evidence_level": "metadata_only",
+      "streams": [
+        "planning"
+      ]
+    },
+    {
+      "openalex_id": "https://openalex.org/W7254284990",
+      "doi": "https://doi.org/10.1016/j.jtrangeo.2026.104950",
+      "title": "Estimating network-wide truck loading patterns from sparse weigh-in-motion (WIM) sites on rural highways",
+      "publication_date": "2026-12-24",
+      "work_type": "article",
+      "authors": [
+        "Sina Abolhoseini",
+        "Jonathan D. Regehr",
+        "Babak Mehran"
+      ],
+      "venue": "Journal of Transport Geography",
+      "primary_topic_id": "T14304",
+      "primary_topic": "Transport Systems and Technology",
+      "stream": "planning",
+      "evidence_level": "metadata_only",
+      "streams": [
+        "planning"
+      ]
+    },
+    {
+      "openalex_id": "https://openalex.org/W7254272484",
+      "doi": "https://doi.org/10.1016/j.apgeog.2026.104285",
+      "title": "The assemblage logic of Northeast Asian geo-setting: An analytical framework for the regional geo-setting",
+      "publication_date": "2026-12-24",
+      "work_type": "article",
+      "authors": [
+        "Zhe Zhang",
+        "Zhiding Hu",
+        "Canfei He",
+        "Teng Ma",
+        "Yu Huang",
+        "Shuai Ye"
+      ],
+      "venue": "Applied Geography",
+      "primary_topic_id": "T12853",
+      "primary_topic": "Historical Geography and Geographical Thought",
+      "stream": "planning",
+      "evidence_level": "metadata_only",
+      "streams": [
+        "planning"
+      ]
+    },
+    {
+      "openalex_id": "https://openalex.org/W7254319398",
+      "doi": "https://doi.org/10.1016/j.apgeog.2026.104282",
+      "title": "Urban blue-green space improvements and health benefits: Exploring the role of age group mixtures",
+      "publication_date": "2026-12-24",
+      "work_type": "article",
+      "authors": [
+        "Yu Zhang",
+        "Longfeng Wu",
+        "Tao Liu"
+      ],
+      "venue": "Applied Geography",
+      "primary_topic_id": "T10692",
+      "primary_topic": "Urban Green Space and Health",
+      "stream": "planning",
+      "evidence_level": "metadata_only",
+      "streams": [
+        "planning"
+      ]
+    },
+    {
+      "openalex_id": "https://openalex.org/W7254298352",
+      "doi": "https://doi.org/10.1016/j.uclim.2026.103282",
+      "title": "How block-scale building-green space configurations shape the balance between vegetation carbon sequestration and cooling energy savings: Evidence from Hangzhou",
+      "publication_date": "2026-12-24",
+      "work_type": "article",
+      "authors": [
+        "Zhuoyao Wang"
+      ],
+      "venue": "Urban Climate",
+      "primary_topic_id": "T10766",
+      "primary_topic": "Urban Heat Island Mitigation",
+      "stream": "planning",
+      "evidence_level": "metadata_only",
+      "streams": [
+        "planning"
+      ]
+    },
+    {
+      "openalex_id": "https://openalex.org/W4415030184",
+      "doi": "https://doi.org/10.1109/tpami.2026.3767590",
+      "title": "A Birotation Solution for Relative Pose Problems",
+      "publication_date": "2026-12-24",
+      "work_type": "article",
+      "authors": [
+        "Hongbo Zhao",
+        "Ziwei Long",
+        "Mengtan Zhang",
+        "Hanli Wang",
+        "Qijun Chen",
+        "Rui Fan"
+      ],
+      "venue": "IEEE Transactions on Pattern Analysis and Machine Intelligence",
+      "primary_topic_id": "T10531",
+      "primary_topic": "Advanced Vision and Imaging",
+      "stream": "methods",
+      "evidence_level": "metadata_only",
+      "streams": [
+        "methods"
+      ]
+    },
+    {
+      "openalex_id": "https://openalex.org/W7161032074",
+      "doi": "https://doi.org/10.1109/tpami.2026.3767665",
+      "title": "Learning Action Manifold With Multi-View Latent Priors for Robotic Manipulation",
+      "publication_date": "2026-12-24",
+      "work_type": "article",
+      "authors": [
+        "Junjin Xiao",
+        "Dongyang Li",
+        "Yandan Yang",
+        "Shuang Zeng",
+        "Tong Lin",
+        "Xinyuan Chang"
+      ],
+      "venue": "IEEE Transactions on Pattern Analysis and Machine Intelligence",
+      "primary_topic_id": "T10653",
+      "primary_topic": "Robot Manipulation and Learning",
+      "stream": "methods",
+      "evidence_level": "metadata_only",
+      "streams": [
+        "methods"
+      ]
+    },
+    {
+      "openalex_id": "https://openalex.org/W7163073847",
+      "doi": "https://doi.org/10.1109/tpami.2026.3767637",
+      "title": "Can BEV Perception Gracefully Degrade Under Sensor Failures?",
+      "publication_date": "2026-12-24",
+      "work_type": "article",
+      "authors": [
+        "Haifa Zhang",
+        "Yijing Wang",
+        "Zhiqiang Zuo",
+        "Zheng Li",
+        "Zhiqiang Zuo"
+      ],
+      "venue": "IEEE Transactions on Pattern Analysis and Machine Intelligence",
+      "primary_topic_id": "T11099",
+      "primary_topic": "Autonomous Vehicle Technology and Safety",
+      "stream": "methods",
+      "evidence_level": "metadata_only",
+      "streams": [
+        "methods"
+      ]
+    },
+    {
+      "openalex_id": "https://openalex.org/W7254246756",
+      "doi": "https://doi.org/10.1109/tpami.2026.3765730",
+      "title": "Adaptive Parametric Activation: Unifying and Generalising Activation Functions Across Tasks",
+      "publication_date": "2026-12-24",
+      "work_type": "article",
+      "authors": [
+        "Konstantinos Panagiotis Alexandridis",
+        "Jiankang Deng",
+        "Anh Nguyen",
+        "Shan Luo"
+      ],
+      "venue": "IEEE Transactions on Pattern Analysis and Machine Intelligence",
+      "primary_topic_id": "T10036",
+      "primary_topic": "Advanced Neural Network Applications",
+      "stream": "methods",
+      "evidence_level": "metadata_only",
+      "streams": [
+        "methods"
+      ]
+    },
+    {
+      "openalex_id": "https://openalex.org/W7254213517",
+      "doi": "https://doi.org/10.1177/23998083261518952",
+      "title": "Which amenities matter, and where? Residence-centered amenity density and neighborhood satisfaction in Shanghai",
+      "publication_date": "2026-12-23",
+      "work_type": "article",
+      "authors": [
+        "Chi Zhang",
+        "Zhuoni Zhang"
+      ],
+      "venue": "Environment and Planning B: Urban Analytics and City Science",
+      "primary_topic_id": "T10298",
+      "primary_topic": "Urban Transport and Accessibility",
+      "stream": "planning",
+      "evidence_level": "metadata_only",
+      "streams": [
+        "planning"
+      ]
+    },
+    {
+      "openalex_id": "https://openalex.org/W7254147177",
+      "doi": "https://doi.org/10.1016/j.cities.2026.107987",
+      "title": "Recognition in suspension: Structural exclusion in the informal settlements of a Pakistani secondary City",
+      "publication_date": "2026-12-23",
+      "work_type": "article",
+      "authors": [
+        "Zoraiz Tahir Chaudhry",
+        "Asma Yunus",
+        "Shahzad Khaver Mushtaq",
+        "Zaryab Fatima"
+      ],
+      "venue": "Cities",
+      "primary_topic_id": "T12147",
+      "primary_topic": "Urban and Rural Development Challenges",
+      "stream": "planning",
+      "evidence_level": "metadata_only",
+      "streams": [
+        "planning"
+      ]
+    },
+    {
+      "openalex_id": "https://openalex.org/W7254161946",
+      "doi": "https://doi.org/10.1016/j.cities.2026.107898",
+      "title": "Interaction matters: Understanding the effects of accessibility, congestion, and air pollution on housing prices in Suzhou, China",
+      "publication_date": "2026-12-23",
+      "work_type": "article",
+      "authors": [
+        "Xiaohan Yu",
+        "Tiantian Chen",
+        "Yunmi Park",
+        "Hongliang Ding",
+        "Hyungchul Chung"
+      ],
+      "venue": "Cities",
+      "primary_topic_id": "T10632",
+      "primary_topic": "Housing Market and Economics",
+      "stream": "planning",
+      "evidence_level": "metadata_only",
+      "streams": [
+        "planning"
+      ]
+    },
+    {
+      "openalex_id": "https://openalex.org/W7254189859",
+      "doi": "https://doi.org/10.1016/j.compenvurbsys.2026.102583",
+      "title": "Decoding spatial competition in urban agglomerations: a framework integrating land-use suitability for multi-scenario simulation and functional pattern assessment",
+      "publication_date": "2026-12-23",
+      "work_type": "article",
+      "authors": [
+        "Yanqi Zhang",
+        "Yongjiu Feng",
+        "Yuhao Wang",
+        "Changjiang Xiao",
+        "Jiannan Cai",
+        "Jianbo Tang"
+      ],
+      "venue": "Computers, Environment and Urban Systems",
+      "primary_topic_id": "T10226",
+      "primary_topic": "Land Use and Ecosystem Services",
+      "stream": "planning",
+      "evidence_level": "metadata_only",
+      "streams": [
+        "planning"
+      ]
+    },
+    {
+      "openalex_id": "https://openalex.org/W7254180280",
+      "doi": "https://doi.org/10.1016/j.jtrangeo.2026.104927",
+      "title": "Place still matters: Decomposing dynamic transit accessibility with longitudinal smartphone GPS data in Los Angeles",
+      "publication_date": "2026-12-23",
+      "work_type": "article",
+      "authors": [
+        "Yuquan Zhou"
+      ],
+      "venue": "Journal of Transport Geography",
+      "primary_topic_id": "T10298",
+      "primary_topic": "Urban Transport and Accessibility",
+      "stream": "planning",
+      "evidence_level": "metadata_only",
+      "streams": [
+        "planning"
+      ]
+    },
+    {
+      "openalex_id": "https://openalex.org/W7253975235",
+      "doi": "https://doi.org/10.1016/j.scs.2026.108226",
+      "title": "Spatial concentrations of urban development and surface urban heat islands in the Yangtze River Delta: Lagged and nonlinear associations",
+      "publication_date": "2026-12-23",
+      "work_type": "article",
+      "authors": [
+        "Tianle Xu",
+        "Tianji Wu",
+        "Fengyun Sun",
+        "Yue Che"
+      ],
+      "venue": "Sustainable Cities and Society",
+      "primary_topic_id": "T10766",
+      "primary_topic": "Urban Heat Island Mitigation",
+      "stream": "planning",
+      "evidence_level": "metadata_only",
+      "streams": [
+        "planning"
+      ]
+    },
+    {
+      "openalex_id": "https://openalex.org/W7254144059",
+      "doi": "https://doi.org/10.1016/j.scs.2026.108247",
+      "title": "Can urban heat models travel? Climate-aware transfer and conformal uncertainty across 21 cities",
+      "publication_date": "2026-12-23",
+      "work_type": "article",
+      "authors": [
+        "Emmanuel Yeboah",
+        "Jiajun Qiao",
+        "Qiankun Zhu",
+        "Isaac Sarfo",
+        "Augustine O. K. N. Mensah",
+        "George Darko"
+      ],
+      "venue": "Sustainable Cities and Society",
+      "primary_topic_id": "T10766",
+      "primary_topic": "Urban Heat Island Mitigation",
+      "stream": "planning",
+      "evidence_level": "metadata_only",
+      "streams": [
+        "planning"
+      ]
+    },
+    {
+      "openalex_id": "https://openalex.org/W7254155137",
+      "doi": "https://doi.org/10.1016/j.scs.2026.108248",
+      "title": "Vitality or resilience? Mismatches revealed by long-term dynamic observations of human activity: evidence from Wuhan, China",
+      "publication_date": "2026-12-23",
+      "work_type": "article",
+      "authors": [
+        "Qinghao Zhang",
+        "Tong Zhang",
+        "Hui He",
+        "Han Zhang",
+        "Xinyue Zhao"
+      ],
+      "venue": "Sustainable Cities and Society",
+      "primary_topic_id": "T12325",
+      "primary_topic": "Urban Design and Spatial Analysis",
+      "stream": "planning",
+      "evidence_level": "metadata_only",
+      "streams": [
+        "planning"
+      ]
+    },
+    {
+      "openalex_id": "https://openalex.org/W7254161512",
+      "doi": "https://doi.org/10.1016/j.scs.2026.108232",
+      "title": "A hybrid environmental city index integrating geospatial and waste management indicators for sustainable urban assessment",
+      "publication_date": "2026-12-23",
+      "work_type": "article",
+      "authors": [
+        "Veena Bhajantri",
+        "Utkarsh Baranwal",
+        "Meera Sara Cherin",
+        "Shubham More",
+        "Shreya Dixit",
+        "Ashootosh Mandpe"
+      ],
+      "venue": "Sustainable Cities and Society",
+      "primary_topic_id": "T13909",
+      "primary_topic": "Environmental Quality and Pollution",
+      "stream": "planning",
+      "evidence_level": "metadata_only",
+      "streams": [
+        "planning"
+      ]
+    },
+    {
+      "openalex_id": "https://openalex.org/W7254211790",
+      "doi": "https://doi.org/10.1016/j.scs.2026.108220",
+      "title": "Demand-responsive transport and accessibility equity: A data-driven assessment",
+      "publication_date": "2026-12-23",
+      "work_type": "article",
+      "authors": [
+        "Mohamed Ourahou",
+        "Mohamed Abouelela",
+        "Andrea Giuseppe Araldo",
+        "Louis Zigrand",
+        "Aline Carneiro Viana",
+        "Constantinos Antoniou"
+      ],
+      "venue": "Sustainable Cities and Society",
+      "primary_topic_id": "T10698",
+      "primary_topic": "Transportation Planning and Optimization",
+      "stream": "planning",
+      "evidence_level": "metadata_only",
+      "streams": [
+        "planning"
+      ]
+    },
+    {
+      "openalex_id": "https://openalex.org/W7254168268",
+      "doi": "https://doi.org/10.1016/j.apgeog.2026.104295",
+      "title": "How developer heterogeneity shapes the urban land use of Tauranga, New Zealand",
+      "publication_date": "2026-12-23",
+      "work_type": "article",
+      "authors": [
+        "Wenyi Li",
+        "Xinyu Fu",
+        "Iain White",
+        "Irfan Ahmad Rana",
+        "Jiping Cao"
+      ],
+      "venue": "Applied Geography",
+      "primary_topic_id": "T13920",
+      "primary_topic": "Urban Planning and Valuation",
+      "stream": "planning",
+      "evidence_level": "metadata_only",
+      "streams": [
+        "planning"
+      ]
+    },
+    {
+      "openalex_id": "https://openalex.org/W7254171256",
+      "doi": "https://doi.org/10.1016/j.apgeog.2026.104289",
+      "title": "Can local government governance goal adjustment reduce carbon emission intensity? Threshold and spatial spillover evidence from Chinese cities",
+      "publication_date": "2026-12-23",
+      "work_type": "article",
+      "authors": [
+        "Xiangqian Tao",
+        "Songpei Zhang",
+        "Dawei Cai",
+        "Bo Huang"
+      ],
+      "venue": "Applied Geography",
+      "primary_topic_id": "T10438",
+      "primary_topic": "Energy, Environment, Economic Growth",
+      "stream": "planning",
+      "evidence_level": "metadata_only",
+      "streams": [
+        "planning"
+      ]
+    },
+    {
+      "openalex_id": "https://openalex.org/W7254174405",
+      "doi": "https://doi.org/10.1016/j.apgeog.2026.104288",
+      "title": "From physical cooling to social realization: Reframing park cooling service evaluation through social media and interpretable machine learning",
+      "publication_date": "2026-12-23",
+      "work_type": "article",
+      "authors": [
+        "Yu Zhu",
+        "Qiaoting Fu",
+        "Qianhui He",
+        "Tianshun Gu",
+        "Jinyi Wang",
+        "Shijie Sun"
+      ],
+      "venue": "Applied Geography",
+      "primary_topic_id": "T10766",
+      "primary_topic": "Urban Heat Island Mitigation",
+      "stream": "planning",
+      "evidence_level": "metadata_only",
+      "streams": [
+        "planning"
+      ]
+    },
+    {
+      "openalex_id": "https://openalex.org/W7254199794",
+      "doi": "https://doi.org/10.1016/j.apgeog.2026.104293",
+      "title": "Effects of pilot free trade zones on innovative firm agglomeration and spatial heterogeneity: Evidence from the Yangtze River Delta",
+      "publication_date": "2026-12-23",
+      "work_type": "article",
+      "authors": [
+        "Hao Wu",
+        "梁双波",
+        "Hanyu Xi"
+      ],
+      "venue": "Applied Geography",
+      "primary_topic_id": "T13473",
+      "primary_topic": "Economic Zones and Regional Development",
+      "stream": "planning",
+      "evidence_level": "metadata_only",
+      "streams": [
+        "planning"
+      ]
+    },
+    {
+      "openalex_id": "https://openalex.org/W7253991854",
+      "doi": "https://doi.org/10.1016/j.uclim.2026.103284",
+      "title": "Urban heat resilience index and its association with acute heat-related illnesses in Taiwan",
+      "publication_date": "2026-12-23",
+      "work_type": "article",
+      "authors": [
+        "Bo‐Yu Hsiao",
+        "Yao-Yuan Wang",
+        "Hsiao-Yu Yang"
+      ],
+      "venue": "Urban Climate",
+      "primary_topic_id": "T11244",
+      "primary_topic": "Climate Change and Health Impacts",
+      "stream": "planning",
+      "evidence_level": "metadata_only",
+      "streams": [
+        "planning"
+      ]
+    },
+    {
+      "openalex_id": "https://openalex.org/W7254150640",
+      "doi": "https://doi.org/10.1016/j.uclim.2026.103281",
+      "title": "Spatial planning of urban vegetation for climate resilience: A sensitivity analysis of prioritization indicators in Phoenix, Arizona",
+      "publication_date": "2026-12-23",
+      "work_type": "article",
+      "authors": [
+        "Mahin Rahman",
+        "Sara Meerow",
+        "Macharia Consolata",
+        "Olga V. Wilhelmi",
+        "Cenlin He",
+        "Aaron B. Flores"
+      ],
+      "venue": "Urban Climate",
+      "primary_topic_id": "T10766",
+      "primary_topic": "Urban Heat Island Mitigation",
+      "stream": "planning",
+      "evidence_level": "metadata_only",
+      "streams": [
+        "planning"
+      ]
+    },
+    {
+      "openalex_id": "https://openalex.org/W2982134235",
+      "doi": "https://doi.org/10.1177/0308518x261511826",
+      "title": "Migration of university graduates: Residential selectivity and earnings premiums by size of regional labour markets",
+      "publication_date": "2026-12-23",
+      "work_type": "article",
+      "authors": [
+        "Kent Eliasson",
+        "Olle Westerlund"
+      ],
+      "venue": "Environment and Planning A: Economy and Space",
+      "primary_topic_id": "T11014",
+      "primary_topic": "Agglomeration and Urban Systems",
+      "stream": "planning",
+      "evidence_level": "metadata_only",
+      "streams": [
+        "planning"
+      ]
+    },
+    {
+      "openalex_id": "https://openalex.org/W7254276902",
+      "doi": "https://doi.org/10.1177/0308518x261514613",
+      "title": "The war on Ebola: Financialization, militarization, and the first Ebola vaccine",
+      "publication_date": "2026-12-23",
+      "work_type": "article",
+      "authors": [
+        "Killian McCormack"
+      ],
+      "venue": "Environment and Planning A: Economy and Space",
+      "primary_topic_id": "T13055",
+      "primary_topic": "Global Security and Public Health",
+      "stream": "planning",
+      "evidence_level": "metadata_only",
+      "streams": [
+        "planning"
+      ]
+    },
+    {
+      "openalex_id": "https://openalex.org/W7254326393",
+      "doi": "https://doi.org/10.1177/0308518x261507014",
+      "title": "The price of competitiveness: Derisking, fiscal restraint, and the limits of Nordic green industrial policy",
+      "publication_date": "2026-12-23",
+      "work_type": "article",
+      "authors": [
+        "Viktor Skyrman",
+        "Ville Kellokumpu",
+        "Tomas Hostad Løding",
+        "Rune Møller Stahl"
+      ],
+      "venue": "Environment and Planning A: Economy and Space",
+      "primary_topic_id": "T10471",
+      "primary_topic": "Climate Change Policy and Economics",
+      "stream": "planning",
+      "evidence_level": "metadata_only",
+      "streams": [
+        "planning"
+      ]
+    },
+    {
+      "openalex_id": "https://openalex.org/W4415054954",
+      "doi": "https://doi.org/10.1109/tpami.2026.3767187",
+      "title": "ARIES: Relation Assessment and Model Recommendation for Deep Time Series Forecasting",
+      "publication_date": "2026-12-23",
+      "work_type": "article",
+      "authors": [
+        "Fei Wang",
+        "Yujie Li",
+        "Zezhi Shao",
+        "Chengqing Yu",
+        "Yisong Fu",
+        "Zhulin An"
+      ],
+      "venue": "IEEE Transactions on Pattern Analysis and Machine Intelligence",
+      "primary_topic_id": "T12205",
+      "primary_topic": "Time Series Analysis and Forecasting",
+      "stream": "methods",
+      "evidence_level": "metadata_only",
+      "streams": [
+        "methods"
+      ]
+    },
+    {
+      "openalex_id": "https://openalex.org/W7117316742",
+      "doi": "https://doi.org/10.1109/tpami.2026.3767485",
+      "title": "RoboSafe: Safeguarding Embodied Agents via Executable Safety Logic",
+      "publication_date": "2026-12-23",
+      "work_type": "article",
+      "authors": [
+        "Le Wang",
+        "Qiang Fu",
+        "Zonghao Ying",
+        "Xiao Yang",
+        "Quanchen Zou",
+        "Zhenfei Yin"
+      ],
+      "venue": "IEEE Transactions on Pattern Analysis and Machine Intelligence",
+      "primary_topic_id": "T11689",
+      "primary_topic": "Adversarial Robustness in Machine Learning",
+      "stream": "methods",
+      "evidence_level": "metadata_only",
+      "streams": [
+        "methods"
+      ]
+    },
+    {
+      "openalex_id": "https://openalex.org/W7254179413",
+      "doi": "https://doi.org/10.1109/tpami.2026.3766990",
+      "title": "Poison Detection and Purification: Face-Centric Backdoor Defense for Face Forgery Detection",
+      "publication_date": "2026-12-23",
+      "work_type": "article",
+      "authors": [
+        "Zonghui Guo",
+        "Yingjie Liu",
+        "Wenqing Ge",
+        "Dongrui Wu",
+        "Zhenwei Du",
+        "Jie Zhang"
+      ],
+      "venue": "IEEE Transactions on Pattern Analysis and Machine Intelligence",
+      "primary_topic_id": "T12357",
+      "primary_topic": "Digital Media Forensic Detection",
+      "stream": "methods",
+      "evidence_level": "metadata_only",
+      "streams": [
+        "methods"
+      ]
+    },
+    {
+      "openalex_id": "https://openalex.org/W7254183547",
+      "doi": "https://doi.org/10.1109/tpami.2026.3767436",
+      "title": "UFMDet: Unified Fourier Multi-shape Detection for Blob-like and Line-like Objects in Natural Scenes",
+      "publication_date": "2026-12-23",
+      "work_type": "article",
+      "authors": [
+        "Jin Liu",
+        "Huan Li",
+        "Zhenfeng Shao",
+        "Biyin Zhang",
+        "Mi Wang"
+      ],
+      "venue": "IEEE Transactions on Pattern Analysis and Machine Intelligence",
+      "primary_topic_id": "T10036",
+      "primary_topic": "Advanced Neural Network Applications",
+      "stream": "methods",
+      "evidence_level": "metadata_only",
+      "streams": [
+        "methods"
+      ]
+    },
+    {
+      "openalex_id": "https://openalex.org/W7254150532",
+      "doi": "https://doi.org/10.1109/tnnls.2026.3759955",
+      "title": "An Open Stackelberg Game Framework With Physics-Fusion Continual Learning and Its Application to Microgrid Clusters",
+      "publication_date": "2026-12-23",
+      "work_type": "article",
+      "authors": [
+        "Wei Peng Zhou",
+        "Jingang Lai",
+        "Zhigang Zeng"
+      ],
+      "venue": "IEEE Transactions on Neural Networks and Learning Systems",
+      "primary_topic_id": "T10223",
+      "primary_topic": "Microgrid Control and Optimization",
+      "stream": "methods",
+      "evidence_level": "metadata_only",
+      "streams": [
+        "methods"
+      ]
+    },
+    {
+      "openalex_id": "https://openalex.org/W7254168683",
+      "doi": "https://doi.org/10.1109/tnnls.2026.3760025",
+      "title": "Explainable Fault Diagnosis Using Invertible Neural Networks—A Right Manifold-Based Solution",
+      "publication_date": "2026-12-23",
+      "work_type": "article",
+      "authors": [
+        "Hongtian Chen",
+        "Zhiwei Wan",
+        "Xi Chen",
+        "Wenxin Sun",
+        "Bin Jiang"
+      ],
+      "venue": "IEEE Transactions on Neural Networks and Learning Systems",
+      "primary_topic_id": "T10876",
+      "primary_topic": "Fault Detection and Control Systems",
+      "stream": "methods",
+      "evidence_level": "metadata_only",
+      "streams": [
+        "methods"
+      ]
+    },
+    {
+      "openalex_id": "https://openalex.org/W7254185643",
+      "doi": "https://doi.org/10.1109/tnnls.2026.3751286",
+      "title": "A Triple-Store Visual Memory-Inspired Graph Neural Network for Highly Imbalanced Image Classification",
+      "publication_date": "2026-12-23",
+      "work_type": "article",
+      "authors": [
+        "Yudi Zhao",
+        "Xinping Guan"
+      ],
+      "venue": "IEEE Transactions on Neural Networks and Learning Systems",
+      "primary_topic_id": "T10036",
+      "primary_topic": "Advanced Neural Network Applications",
+      "stream": "methods",
+      "evidence_level": "metadata_only",
+      "streams": [
+        "methods"
+      ]
+    },
+    {
+      "openalex_id": "https://openalex.org/W7252810586",
+      "doi": "https://doi.org/10.1177/23998083261518902",
+      "title": "Where homes, people and vacancy diverge in Scotland’s neighbourhoods",
+      "publication_date": "2026-12-22",
+      "work_type": "article",
+      "authors": [
+        "杨一介",
+        "Xinyi Yuan",
+        "Mingshu Wang"
+      ],
+      "venue": "Environment and Planning B: Urban Analytics and City Science",
+      "primary_topic_id": "T12502",
+      "primary_topic": "Urbanization and City Planning",
+      "stream": "planning",
+      "evidence_level": "metadata_only",
+      "streams": [
+        "planning"
+      ]
+    },
+    {
+      "openalex_id": "https://openalex.org/W7253938165",
+      "doi": "https://doi.org/10.1016/j.cities.2026.108011",
+      "title": "Who plans the algorithm? Human agency, algorithmic governance, and the future of urban planning education",
+      "publication_date": "2026-12-22",
+      "work_type": "article",
+      "authors": [
+        "Alì Soltani"
+      ],
+      "venue": "Cities",
+      "primary_topic_id": "T11479",
+      "primary_topic": "Smart Cities and Technologies",
+      "stream": "planning",
+      "evidence_level": "metadata_only",
+      "streams": [
+        "planning"
+      ]
+    },
+    {
+      "openalex_id": "https://openalex.org/W7253951537",
+      "doi": "https://doi.org/10.1016/j.cities.2026.107995",
+      "title": "Co-benefits of smart parking: Reducing air pollution and carbon emissions in China",
+      "publication_date": "2026-12-22",
+      "work_type": "article",
+      "authors": [
+        "Xiaolei Zhao",
+        "Xuemei Li"
+      ],
+      "venue": "Cities",
+      "primary_topic_id": "T12095",
+      "primary_topic": "Vehicle emissions and performance",
+      "stream": "planning",
+      "evidence_level": "metadata_only",
+      "streams": [
+        "planning"
+      ]
+    },
+    {
+      "openalex_id": "https://openalex.org/W7253952582",
+      "doi": "https://doi.org/10.1016/j.cities.2026.108006",
+      "title": "Reconceptualising urban mosques as sociopreneurship-based business spaces in compact cities",
+      "publication_date": "2026-12-22",
+      "work_type": "article",
+      "authors": [
+        "Amaliyah",
+        "Nangkula Utaberta",
+        "Nur Emma Suriani",
+        "Wahyu Firmandani",
+        "Rindah Febriana Suryawati"
+      ],
+      "venue": "Cities",
+      "primary_topic_id": "T13520",
+      "primary_topic": "Architectural and Urban Studies",
+      "stream": "planning",
+      "evidence_level": "metadata_only",
+      "streams": [
+        "planning"
+      ]
+    },
+    {
+      "openalex_id": "https://openalex.org/W7253959379",
+      "doi": "https://doi.org/10.1016/j.cities.2026.107953",
+      "title": "Intra-urban patterns of residential and employment relocation and their nonlinear relationships with the built environment",
+      "publication_date": "2026-12-22",
+      "work_type": "article",
+      "authors": [
+        "Xuexin Yan",
+        "Jinwen Li",
+        "Qiang Niu",
+        "Luliang Tang"
+      ],
+      "venue": "Cities",
+      "primary_topic_id": "T10298",
+      "primary_topic": "Urban Transport and Accessibility",
+      "stream": "planning",
+      "evidence_level": "metadata_only",
+      "streams": [
+        "planning"
+      ]
+    },
+    {
+      "openalex_id": "https://openalex.org/W7253882145",
+      "doi": "https://doi.org/10.1016/j.compenvurbsys.2026.102585",
+      "title": "40 years of sprawl in the USA – Falling density, rising footprint complexity",
+      "publication_date": "2026-12-22",
+      "work_type": "article",
+      "authors": [
+        "Kerry Schiel",
+        "Mirjam Schindler",
+        "Geoffrey Caruso"
+      ],
+      "venue": "Computers, Environment and Urban Systems",
+      "primary_topic_id": "T11014",
+      "primary_topic": "Agglomeration and Urban Systems",
+      "stream": "planning",
+      "evidence_level": "metadata_only",
+      "streams": [
+        "planning"
+      ]
+    },
+    {
+      "openalex_id": "https://openalex.org/W7253843578",
+      "doi": "https://doi.org/10.1016/j.jtrangeo.2026.104947",
+      "title": "Estimating the mobility of care in travel surveys: An indirect classification approach",
+      "publication_date": "2026-12-22",
+      "work_type": "article",
+      "authors": [
+        "Juliane Érika Cavalcante Bender",
+        "Marina Leite de Barros Baltar",
+        "Matheus Henrique de Sousa Oliveira",
+        "Rafael Ribeiro Falcão Da Silva"
+      ],
+      "venue": "Journal of Transport Geography",
+      "primary_topic_id": "T10698",
+      "primary_topic": "Transportation Planning and Optimization",
+      "stream": "planning",
+      "evidence_level": "metadata_only",
+      "streams": [
+        "planning"
+      ]
+    },
+    {
+      "openalex_id": "https://openalex.org/W7253961031",
+      "doi": "https://doi.org/10.1016/j.jtrangeo.2026.104941",
+      "title": "Selling access to transit: how mobility cultures shape the social acceptance of new infrastructure",
+      "publication_date": "2026-12-22",
+      "work_type": "article",
+      "authors": [
+        "Madison Lore",
+        "Holly Caggiano",
+        "Geoff Boeing",
+        "Julia Gabriele Harten"
+      ],
+      "venue": "Journal of Transport Geography",
+      "primary_topic_id": "T10298",
+      "primary_topic": "Urban Transport and Accessibility",
+      "stream": "planning",
+      "evidence_level": "metadata_only",
+      "streams": [
+        "planning"
+      ]
+    },
+    {
+      "openalex_id": "https://openalex.org/W7253960333",
+      "doi": "https://doi.org/10.1016/j.uclim.2026.103277",
+      "title": "Environmental and socioeconomic predictors of respiratory hospital admissions: An explainable machine learning approach",
+      "publication_date": "2026-12-22",
+      "work_type": "article",
+      "authors": [
+        "Gabriel Yoshikazu Oukawa",
+        "Eva Maria Mollinedo",
+        "Patricia Krecl",
+        "Caradee Yael Wright",
+        "Admir Créso Targino"
+      ],
+      "venue": "Urban Climate",
+      "primary_topic_id": "T10190",
+      "primary_topic": "Air Quality and Health Impacts",
+      "stream": "planning",
+      "evidence_level": "metadata_only",
+      "streams": [
+        "planning"
+      ]
+    },
+    {
+      "openalex_id": "https://openalex.org/W7238641493",
+      "doi": "https://doi.org/10.26196/vuir.vu.edu.au.00050565",
+      "title": "LMCleaner: Efficient and Certified Online Unlearning via Influence Propagation Truncation",
+      "publication_date": "2026-12-22",
+      "work_type": "conference-paper",
+      "authors": [
+        "Jie Xu",
+        "Zihan Wu",
+        "Wenbo Pan",
+        "Jiao Yin",
+        "Yong-Feng Ge",
+        "Hua Wang"
+      ],
+      "venue": "International Conference on Machine Learning",
+      "primary_topic_id": "T10764",
+      "primary_topic": "Privacy-Preserving Technologies in Data",
+      "stream": "methods",
+      "evidence_level": "metadata_only",
+      "streams": [
+        "methods"
+      ]
+    },
+    {
+      "openalex_id": "https://openalex.org/W7162312420",
+      "doi": "https://doi.org/10.1109/tpami.2026.3766972",
+      "title": "Hidden Human-Like Nature of Machine-Generated Texts: Theory and Detection Enhancement",
+      "publication_date": "2026-12-22",
+      "work_type": "article",
+      "authors": [
+        "Chenwang Wu",
+        "Yiu-ming Cheung",
+        "Bo Han",
+        "Defu Lian"
+      ],
+      "venue": "IEEE Transactions on Pattern Analysis and Machine Intelligence",
+      "primary_topic_id": "T12380",
+      "primary_topic": "Authorship Attribution and Profiling",
+      "stream": "methods",
+      "evidence_level": "metadata_only",
+      "streams": [
+        "methods"
+      ]
+    },
+    {
+      "openalex_id": "https://openalex.org/W7253958336",
+      "doi": "https://doi.org/10.1109/tpami.2026.3766721",
+      "title": "KERVL: Knowledge-Evidenced Remote Vision-Language Reasoning for Evidence-Aware Earth Observation",
+      "publication_date": "2026-12-22",
+      "work_type": "article",
+      "authors": [
+        "Qian Li",
+        "Yaheng Wang",
+        "Yifan Wu",
+        "Shangguang Wang"
+      ],
+      "venue": "IEEE Transactions on Pattern Analysis and Machine Intelligence",
+      "primary_topic_id": "T11714",
+      "primary_topic": "Multimodal Machine Learning Applications",
+      "stream": "methods",
+      "evidence_level": "metadata_only",
+      "streams": [
+        "methods"
+      ]
+    },
+    {
+      "openalex_id": "https://openalex.org/W7253960812",
+      "doi": "https://doi.org/10.1109/tpami.2026.3766770",
+      "title": "LongVLM++: Structure-Aware Hierarchical Compression for Long Video Understanding",
+      "publication_date": "2026-12-22",
+      "work_type": "article",
+      "authors": [
+        "Yulu Zhou",
+        "Sihao Lin",
+        "Yifan Ge",
+        "Mingfei Han",
+        "Xiaojun Chang",
+        "Bohan Zhuang"
+      ],
+      "venue": "IEEE Transactions on Pattern Analysis and Machine Intelligence",
+      "primary_topic_id": "T11714",
+      "primary_topic": "Multimodal Machine Learning Applications",
+      "stream": "methods",
+      "evidence_level": "metadata_only",
+      "streams": [
+        "methods"
+      ]
+    },
+    {
+      "openalex_id": "https://openalex.org/W7253963962",
+      "doi": "https://doi.org/10.1109/tnnls.2026.3764361",
+      "title": "Certifiable Robust Defense for Trustworthy Autonomous Driving via Smoothed Adversarial Reinforcement Learning",
+      "publication_date": "2026-12-22",
+      "work_type": "article",
+      "authors": [
+        "Xiangkun He",
+        "Yuan Chu",
+        "Chen Lv"
+      ],
+      "venue": "IEEE Transactions on Neural Networks and Learning Systems",
+      "primary_topic_id": "T11689",
+      "primary_topic": "Adversarial Robustness in Machine Learning",
+      "stream": "methods",
+      "evidence_level": "metadata_only",
+      "streams": [
+        "methods"
+      ]
+    },
+    {
+      "openalex_id": "https://openalex.org/W7167514378",
+      "doi": "https://doi.org/10.1016/j.cities.2026.107985",
+      "title": "Beyond green mobility: A planning framework for socially sustainable urban transport in rapidly urbanising cities",
+      "publication_date": "2026-12-21",
+      "work_type": "article",
+      "authors": [
+        "Mohammad Naim Thaher"
+      ],
+      "venue": "Cities",
+      "primary_topic_id": "T10298",
+      "primary_topic": "Urban Transport and Accessibility",
+      "stream": "planning",
+      "evidence_level": "metadata_only",
+      "streams": [
+        "planning"
+      ]
+    },
+    {
+      "openalex_id": "https://openalex.org/W7253854313",
+      "doi": "https://doi.org/10.1016/j.cities.2026.108002",
+      "title": "Governance configuration and uneven urban resilience outcomes: A qualitative cross-case comparison of five cities",
+      "publication_date": "2026-12-21",
+      "work_type": "article",
+      "authors": [
+        "Andi Jam’an",
+        "Faihatuz Zuhairoh"
+      ],
+      "venue": "Cities",
+      "primary_topic_id": "T10747",
+      "primary_topic": "Disaster Management and Resilience",
+      "stream": "planning",
+      "evidence_level": "metadata_only",
+      "streams": [
+        "planning"
+      ]
+    },
+    {
+      "openalex_id": "https://openalex.org/W7253860278",
+      "doi": "https://doi.org/10.1016/j.cities.2026.108025",
+      "title": "Operational challenges for implementing the 3–30-300 rule under urban inequality: A socio-environmental justice assessment in a Brazilian metropolis",
+      "publication_date": "2026-12-21",
+      "work_type": "article",
+      "authors": [
+        "Francisco De Assis Lima",
+        "Rogério Bobrowski",
+        "Everaldo Marques de Lima Neto"
+      ],
+      "venue": "Cities",
+      "primary_topic_id": "T10692",
+      "primary_topic": "Urban Green Space and Health",
+      "stream": "planning",
+      "evidence_level": "metadata_only",
+      "streams": [
+        "planning"
+      ]
+    },
+    {
+      "openalex_id": "https://openalex.org/W7253867299",
+      "doi": "https://doi.org/10.1016/j.cities.2026.107591",
+      "title": "Unravelling the complexity of access to services in enclave-structured cities",
+      "publication_date": "2026-12-21",
+      "work_type": "article",
+      "authors": [
+        "M.J.H.M. Hendrikx"
+      ],
+      "venue": "Cities",
+      "primary_topic_id": "T10239",
+      "primary_topic": "Urban Planning and Governance",
+      "stream": "planning",
+      "evidence_level": "metadata_only",
+      "streams": [
+        "planning"
+      ]
+    },
+    {
+      "openalex_id": "https://openalex.org/W7253901321",
+      "doi": "https://doi.org/10.1016/j.jtrangeo.2026.104946",
+      "title": "Beyond accessibility gains: Multi-scale socio-spatial effects of high bridge investment in Mountainous Western China",
+      "publication_date": "2026-12-21",
+      "work_type": "article",
+      "authors": [
+        "Zilin Deng",
+        "Linna Li",
+        "Jiayuan Cai",
+        "Xibo Wang"
+      ],
+      "venue": "Journal of Transport Geography",
+      "primary_topic_id": "T11014",
+      "primary_topic": "Agglomeration and Urban Systems",
+      "stream": "planning",
+      "evidence_level": "metadata_only",
+      "streams": [
+        "planning"
+      ]
+    },
+    {
+      "openalex_id": "https://openalex.org/W7253852045",
+      "doi": "https://doi.org/10.1016/j.scs.2026.108215",
+      "title": "Microclimatic responses to sea breezes and long-term changes in ERA5-derived occurrence probability in Singapore",
+      "publication_date": "2026-12-21",
+      "work_type": "article",
+      "authors": [
+        "Dalin Liu",
+        "Ruohan Xu",
+        "Nyuk Hien Wong"
+      ],
+      "venue": "Sustainable Cities and Society",
+      "primary_topic_id": "T10766",
+      "primary_topic": "Urban Heat Island Mitigation",
+      "stream": "planning",
+      "evidence_level": "metadata_only",
+      "streams": [
+        "planning"
+      ]
+    },
+    {
+      "openalex_id": "https://openalex.org/W7253893806",
+      "doi": "https://doi.org/10.1016/j.scs.2026.108227",
+      "title": "Integration of fuzzy logic and multi-criteria decision analysis with GIS for solid waste disposal site selection in Nowshera City, Pakistan",
+      "publication_date": "2026-12-21",
+      "work_type": "article",
+      "authors": [
+        "Ameer Hamza",
+        "Saad Ashfaq",
+        "Muhammad Tufail",
+        "Muhammad Ubaidullah Anwar"
+      ],
+      "venue": "Sustainable Cities and Society",
+      "primary_topic_id": "T11108",
+      "primary_topic": "Municipal Solid Waste Management",
+      "stream": "planning",
+      "evidence_level": "metadata_only",
+      "streams": [
+        "planning"
+      ]
+    },
+    {
+      "openalex_id": "https://openalex.org/W7253905840",
+      "doi": "https://doi.org/10.1016/j.scs.2026.108231",
+      "title": "From generic to specific: A context-adaptive nested subclassification framework for local climate zones",
+      "publication_date": "2026-12-21",
+      "work_type": "article",
+      "authors": [
+        "Shifa Ma",
+        "Jiahui Ji",
+        "Dailuo Zhang",
+        "Hongquan Cheng",
+        "Xiwen Zhang",
+        "Jiayue Guo"
+      ],
+      "venue": "Sustainable Cities and Society",
+      "primary_topic_id": "T10766",
+      "primary_topic": "Urban Heat Island Mitigation",
+      "stream": "planning",
+      "evidence_level": "metadata_only",
+      "streams": [
+        "planning"
+      ]
+    },
+    {
+      "openalex_id": "https://openalex.org/W7253922565",
+      "doi": "https://doi.org/10.1016/j.scs.2026.108235",
+      "title": "Is urban green infrastructure development coordinated with urbanization in a “clean and green” country? Evidence from New Zealand cities",
+      "publication_date": "2026-12-21",
+      "work_type": "article",
+      "authors": [
+        "Enyang Hao",
+        "Minh Kieu",
+        "Mohsen Mohammadzadeh"
+      ],
+      "venue": "Sustainable Cities and Society",
+      "primary_topic_id": "T13801",
+      "primary_topic": "Urban Arborization and Environmental Studies",
+      "stream": "planning",
+      "evidence_level": "metadata_only",
+      "streams": [
+        "planning"
+      ]
+    },
+    {
+      "openalex_id": "https://openalex.org/W7253827742",
+      "doi": "https://doi.org/10.1016/j.apgeog.2026.104290",
+      "title": "Interpreting block-level urban resilience through flood-disrupted road network performance: Insights from an explainable graph-learning framework",
+      "publication_date": "2026-12-21",
+      "work_type": "article",
+      "authors": [
+        "Wenrui Wang",
+        "Wenshu Li",
+        "Yang Wang"
+      ],
+      "venue": "Applied Geography",
+      "primary_topic_id": "T11807",
+      "primary_topic": "Infrastructure Resilience and Vulnerability Analysis",
+      "stream": "planning",
+      "evidence_level": "metadata_only",
+      "streams": [
+        "planning"
+      ]
+    },
+    {
+      "openalex_id": "https://openalex.org/W7253863300",
+      "doi": "https://doi.org/10.1016/j.apgeog.2026.104286",
+      "title": "City-specific land-use indicator priorities in SDG association networks across China",
+      "publication_date": "2026-12-21",
+      "work_type": "article",
+      "authors": [
+        "Minyi Gao",
+        "Xia Li",
+        "Yuxia Wang",
+        "Chenxin Pan",
+        "Xiaojuan Liu",
+        "Xue Liu"
+      ],
+      "venue": "Applied Geography",
+      "primary_topic_id": "T10226",
+      "primary_topic": "Land Use and Ecosystem Services",
+      "stream": "planning",
+      "evidence_level": "metadata_only",
+      "streams": [
+        "planning"
+      ]
+    },
+    {
+      "openalex_id": "https://openalex.org/W7158977058",
+      "doi": "https://doi.org/10.1016/j.uclim.2026.103275",
+      "title": "UrbanDRL-CFD: A prospective framework for integrating computational fluid dynamics and deep reinforcement learning in urban heat island mitigation",
+      "publication_date": "2026-12-21",
+      "work_type": "article",
+      "authors": [
+        "Quang Van Tran",
+        "Farzad Hashemi",
+        "Fazel Khayatian",
+        "Kiran Bhaganagar",
+        "Tobi Eniolu Morakinyo"
+      ],
+      "venue": "Urban Climate",
+      "primary_topic_id": "T10766",
+      "primary_topic": "Urban Heat Island Mitigation",
+      "stream": "planning",
+      "evidence_level": "metadata_only",
+      "streams": [
+        "planning"
+      ]
+    },
+    {
+      "openalex_id": "https://openalex.org/W7213666697",
+      "doi": "https://doi.org/10.1016/j.uclim.2026.103269",
+      "title": "Diurnal land surface temperature variation and near-tree thermal gradients across peri-urban land-cover classes using UAV thermography in Kathmandu, Nepal",
+      "publication_date": "2026-12-21",
+      "work_type": "article",
+      "authors": [
+        "Sarthak Regmi",
+        "Sudin Adhikari",
+        "Sudeep Bista",
+        "Sujan Sapkota",
+        "Sarjun Khatri"
+      ],
+      "venue": "Urban Climate",
+      "primary_topic_id": "T10766",
+      "primary_topic": "Urban Heat Island Mitigation",
+      "stream": "planning",
+      "evidence_level": "metadata_only",
+      "streams": [
+        "planning"
+      ]
+    },
+    {
+      "openalex_id": "https://openalex.org/W7253860189",
+      "doi": "https://doi.org/10.1016/j.uclim.2026.103270",
+      "title": "Disentangling key factors of surface urban Heat Island across cities: an application to six Italian cities",
+      "publication_date": "2026-12-21",
+      "work_type": "article",
+      "authors": [
+        "Antonio Esposito",
+        "Gianluca Pappaccogli",
+        "Andrea Zonato",
+        "Fabio Bozzeda",
+        "Riccardo Buccolieri"
+      ],
+      "venue": "Urban Climate",
+      "primary_topic_id": "T10766",
+      "primary_topic": "Urban Heat Island Mitigation",
+      "stream": "planning",
+      "evidence_level": "metadata_only",
+      "streams": [
+        "planning"
+      ]
+    },
+    {
+      "openalex_id": "https://openalex.org/W7253879769",
+      "doi": "https://doi.org/10.1016/j.uclim.2026.103276",
+      "title": "From satellite observations to actionable urban flood intelligence: An integrated earth observation and machine learning framework for Nairobi, Kenya",
+      "publication_date": "2026-12-21",
+      "work_type": "article",
+      "authors": [
+        "Jephter Ongige Ondieki",
+        "Giovanni Laneve",
+        "Richard Mwangi",
+        "Giancarlo Santilli",
+        "David Muriithi"
+      ],
+      "venue": "Urban Climate",
+      "primary_topic_id": "T10930",
+      "primary_topic": "Flood Risk Assessment and Management",
+      "stream": "planning",
+      "evidence_level": "metadata_only",
+      "streams": [
+        "planning"
+      ]
+    },
+    {
+      "openalex_id": "https://openalex.org/W7253900822",
+      "doi": "https://doi.org/10.1016/j.uclim.2026.103266",
+      "title": "Hidden indoor cold exposure and health in population surveys: Evidence from Australia and the United Kingdom",
+      "publication_date": "2026-12-21",
+      "work_type": "article",
+      "authors": [
+        "Sijin Wang",
+        "Emma Baker",
+        "Amy Clair",
+        "Anton van den Hengel",
+        "Zhibin Liao"
+      ],
+      "venue": "Urban Climate",
+      "primary_topic_id": "T11244",
+      "primary_topic": "Climate Change and Health Impacts",
+      "stream": "planning",
+      "evidence_level": "metadata_only",
+      "streams": [
+        "planning"
+      ]
+    },
+    {
+      "openalex_id": "https://openalex.org/W7253827138",
+      "doi": "https://doi.org/10.1080/13658816.2026.2774285",
+      "title": "State of the art in IndoorGML applications and developments",
+      "publication_date": "2026-12-21",
+      "work_type": "article",
+      "authors": [
+        "Ziwei Xiang",
+        "Sisi Zlatanova",
+        "Ruihang Xie",
+        "Abdullah Alattas",
+        "Abdoulaye Diakité",
+        "Taehoon Kim"
+      ],
+      "venue": "International Journal of Geographical Information Science",
+      "primary_topic_id": "T12698",
+      "primary_topic": "3D Modeling in Geospatial Applications",
+      "stream": "planning",
+      "evidence_level": "metadata_only",
+      "streams": [
+        "planning"
+      ]
+    },
+    {
+      "openalex_id": "https://openalex.org/W7253871613",
+      "doi": "https://doi.org/10.1080/13658816.2026.2772600",
+      "title": "Geographic information science in transition",
+      "publication_date": "2026-12-21",
+      "work_type": "editorial",
+      "authors": [
+        "May Yuan",
+        "Christophe Claramunt"
+      ],
+      "venue": "International Journal of Geographical Information Science",
+      "primary_topic_id": "T10757",
+      "primary_topic": "Geographic Information Systems Studies",
+      "stream": "planning",
+      "evidence_level": "metadata_only",
+      "streams": [
+        "planning"
+      ]
+    },
+    {
+      "openalex_id": "https://openalex.org/W7253904544",
+      "doi": "https://doi.org/10.1080/13658816.2026.2762096",
+      "title": "Geographically and vertically neural network weighted regression for three-dimensional spatial non-stationarity modeling",
+      "publication_date": "2026-12-21",
+      "work_type": "article",
+      "authors": [
+        "Yancheng Wu",
+        "Sensen Wu",
+        "Yijun Chen",
+        "Jin Qi",
+        "Bo Huang",
+        "Zhenhong Du"
+      ],
+      "venue": "International Journal of Geographical Information Science",
+      "primary_topic_id": "T11911",
+      "primary_topic": "Spatial and Panel Data Analysis",
+      "stream": "planning",
+      "evidence_level": "metadata_only",
+      "streams": [
+        "planning"
+      ]
+    },
+    {
+      "openalex_id": "https://openalex.org/W4416057664",
+      "doi": "https://doi.org/10.1109/tpami.2026.3766086",
+      "title": "See the Text: From Text Tokenization to Input-Side Visual Reading",
+      "publication_date": "2026-12-21",
+      "work_type": "article",
+      "authors": [
+        "Ling Xi Xing",
+        "Rui Yan",
+        "A F Wang",
+        "Zechao Li",
+        "Jinhui Tang"
+      ],
+      "venue": "IEEE Transactions on Pattern Analysis and Machine Intelligence",
+      "primary_topic_id": "T11714",
+      "primary_topic": "Multimodal Machine Learning Applications",
+      "stream": "methods",
+      "evidence_level": "metadata_only",
+      "streams": [
+        "methods"
+      ]
+    },
+    {
+      "openalex_id": "https://openalex.org/W7162399011",
+      "doi": "https://doi.org/10.1109/tpami.2026.3766163",
+      "title": "MAIL++: Multi-Modal Bi-directional Agent Layer for Vision-Language Models",
+      "publication_date": "2026-12-21",
+      "work_type": "article",
+      "authors": [
+        "Kaixiang Chen",
+        "Pengfei Fang",
+        "Hui Xue"
+      ],
+      "venue": "IEEE Transactions on Pattern Analysis and Machine Intelligence",
+      "primary_topic_id": "T11714",
+      "primary_topic": "Multimodal Machine Learning Applications",
+      "stream": "methods",
+      "evidence_level": "metadata_only",
+      "streams": [
+        "methods"
+      ]
+    },
+    {
+      "openalex_id": "https://openalex.org/W7171511323",
+      "doi": "https://doi.org/10.1109/tpami.2026.3766066",
+      "title": "BeyondFusion: Self-Aligned Latent Diffusion for Calibration-Free Infrared Super-Resolution and Infrared-Visible Fusion",
+      "publication_date": "2026-12-21",
+      "work_type": "article",
+      "authors": [
+        "Minchong Chen",
+        "Xiaoyun Yuan",
+        "Minyu Cao",
+        "Jianing Zhang",
+        "Jun Zhang",
+        "Shuyang Liu"
+      ],
+      "venue": "IEEE Transactions on Pattern Analysis and Machine Intelligence",
+      "primary_topic_id": "T11659",
+      "primary_topic": "Advanced Image Fusion Techniques",
+      "stream": "methods",
+      "evidence_level": "metadata_only",
+      "streams": [
+        "methods"
+      ]
+    },
+    {
+      "openalex_id": "https://openalex.org/W7253849368",
+      "doi": "https://doi.org/10.1109/tpami.2026.3765587",
+      "title": "View-Mask Perturbation Consistency for Incomplete Multi-View Multi-Label Learning",
+      "publication_date": "2026-12-21",
+      "work_type": "article",
+      "authors": [
+        "Xi Yang",
+        "Qi Zhang",
+        "Yadong Liu",
+        "Xiaohuan Lu",
+        "Qi Zhu",
+        "Xiaozhao Fang"
+      ],
+      "venue": "IEEE Transactions on Pattern Analysis and Machine Intelligence",
+      "primary_topic_id": "T11550",
+      "primary_topic": "Text and Document Classification Technologies",
+      "stream": "methods",
+      "evidence_level": "metadata_only",
+      "streams": [
+        "methods"
+      ]
+    },
+    {
+      "openalex_id": "https://openalex.org/W7253857524",
+      "doi": "https://doi.org/10.1109/tpami.2026.3765826",
+      "title": "UIS-Mamba++: Iterative Graph Scan and Hidden State Modulation for Robust Underwater Instance Segmentation",
+      "publication_date": "2026-12-21",
+      "work_type": "article",
+      "authors": [
+        "Zongji Yu",
+        "Hao Fang",
+        "Zhiyang Chen",
+        "Sam Tak Wu Kwong",
+        "Runmin Cong"
+      ],
+      "venue": "IEEE Transactions on Pattern Analysis and Machine Intelligence",
+      "primary_topic_id": "T10036",
+      "primary_topic": "Advanced Neural Network Applications",
+      "stream": "methods",
+      "evidence_level": "metadata_only",
+      "streams": [
+        "methods"
+      ]
+    },
+    {
+      "openalex_id": "https://openalex.org/W7253906995",
+      "doi": "https://doi.org/10.1109/tpami.2026.3766260",
+      "title": "Fast-CogNav: Efficient Cognitive Process Modeling for Object Goal Navigation with LLMs",
+      "publication_date": "2026-12-21",
+      "work_type": "article",
+      "authors": [
+        "Yihan Cao",
+        "Jiazhao Zhang",
+        "Zhinan Yu",
+        "Wengang Fan",
+        "Renjiao Yi",
+        "Chenyang Zhu"
+      ],
+      "venue": "IEEE Transactions on Pattern Analysis and Machine Intelligence",
+      "primary_topic_id": "T10462",
+      "primary_topic": "Reinforcement Learning in Robotics",
+      "stream": "methods",
+      "evidence_level": "metadata_only",
+      "streams": [
+        "methods"
+      ]
+    },
+    {
+      "openalex_id": "https://openalex.org/W7253867007",
+      "doi": "https://doi.org/10.1109/tnnls.2026.3761372",
+      "title": "Learning Shape-From-Focus Through Deep Weighted Least Squares",
+      "publication_date": "2026-12-21",
+      "work_type": "article",
+      "authors": [
+        "Khurram Ashfaq",
+        "Muhammad Tariq Mahmood"
+      ],
+      "venue": "IEEE Transactions on Neural Networks and Learning Systems",
+      "primary_topic_id": "T13114",
+      "primary_topic": "Image Processing Techniques and Applications",
+      "stream": "methods",
+      "evidence_level": "metadata_only",
+      "streams": [
+        "methods"
+      ]
+    },
+    {
+      "openalex_id": "https://openalex.org/W7128718223",
+      "doi": "https://doi.org/10.1016/j.cities.2026.107911",
+      "title": "Mapping non-contact drug trafficking across Chinese cities",
+      "publication_date": "2026-12-20",
+      "work_type": "article",
+      "authors": [
+        "Jialing Chang",
+        "Li Gang",
+        "Annan Jin",
+        "Lingling Li",
+        "Z. Lin",
+        "Qifan Nie"
+      ],
+      "venue": "Cities",
+      "primary_topic_id": "T11838",
+      "primary_topic": "Crime, Illicit Activities, and Governance",
+      "stream": "planning",
+      "evidence_level": "metadata_only",
+      "streams": [
+        "planning"
+      ]
+    },
+    {
+      "openalex_id": "https://openalex.org/W7253148686",
+      "doi": "https://doi.org/10.1016/j.cities.2026.107988",
+      "title": "How multifractal structure is associated with deviations from urban economic and environmental scaling laws",
+      "publication_date": "2026-12-20",
+      "work_type": "article",
+      "authors": [
+        "Jiaxin Wang",
+        "Guili Liu",
+        "Feng Lu",
+        "Shuo Liu"
+      ],
+      "venue": "Cities",
+      "primary_topic_id": "T11014",
+      "primary_topic": "Agglomeration and Urban Systems",
+      "stream": "planning",
+      "evidence_level": "metadata_only",
+      "streams": [
+        "planning"
+      ]
+    },
+    {
+      "openalex_id": "https://openalex.org/W7253320280",
+      "doi": "https://doi.org/10.1016/j.compenvurbsys.2026.102579",
+      "title": "Decoding spatiotemporal heterogeneity in street-level heat exposure using multi-source urban sensing and explainable machine learning",
+      "publication_date": "2026-12-20",
+      "work_type": "article",
+      "authors": [
+        "Bo Lan",
+        "Rui Qiao",
+        "Zheng Xian",
+        "Yi Sun"
+      ],
+      "venue": "Computers, Environment and Urban Systems",
+      "primary_topic_id": "T10766",
+      "primary_topic": "Urban Heat Island Mitigation",
+      "stream": "planning",
+      "evidence_level": "metadata_only",
+      "streams": [
+        "planning"
+      ]
+    },
+    {
+      "openalex_id": "https://openalex.org/W7253205096",
+      "doi": "https://doi.org/10.1016/j.scs.2026.108225",
+      "title": "A canopy-parameterized physics-informed neural network for high-resolution urban air-temperature reconstruction to support climate-resilient planning",
+      "publication_date": "2026-12-20",
+      "work_type": "article",
+      "authors": [
+        "Xiaoping Fu",
+        "Yueming Hu",
+        "Qingyan Meng",
+        "Lu Wang",
+        "Wei Chen",
+        "Chunpeng Ke"
+      ],
+      "venue": "Sustainable Cities and Society",
+      "primary_topic_id": "T10766",
+      "primary_topic": "Urban Heat Island Mitigation",
+      "stream": "planning",
+      "evidence_level": "metadata_only",
+      "streams": [
+        "planning"
+      ]
+    },
+    {
+      "openalex_id": "https://openalex.org/W7253595649",
+      "doi": "https://doi.org/10.1016/j.scs.2026.108233",
+      "title": "Quantifying the impacts of fintech on urban vitality in China: New insights from the geospatial explainable artificial intelligence framework",
+      "publication_date": "2026-12-20",
+      "work_type": "article",
+      "authors": [
+        "Yi Wang",
+        "左伟雪"
+      ],
+      "venue": "Sustainable Cities and Society",
+      "primary_topic_id": "T11995",
+      "primary_topic": "FinTech, Crowdfunding, Digital Finance",
+      "stream": "planning",
+      "evidence_level": "metadata_only",
+      "streams": [
+        "planning"
+      ]
+    },
     {
       "openalex_id": "https://openalex.org/W4412082970",
       "doi": "https://doi.org/10.1016/j.cities.2026.107971",
@@ -1264,92 +3327,6 @@
       ]
     },
     {
-      "openalex_id": "https://openalex.org/W7252904202",
-      "doi": "https://doi.org/10.1016/j.cities.2026.108017",
-      "title": "Daytime-oriented population signals in nighttime light: Rethinking how NTL represents urban population",
-      "publication_date": "2026-12-18",
-      "work_type": "article",
-      "authors": [
-        "Entong Ke",
-        "Xiaomeng Sun",
-        "Yan Zhang",
-        "Shaoqing Dai",
-        "Jiayu Liu",
-        "Shiliang Su"
-      ],
-      "venue": "Cities",
-      "primary_topic_id": "T11963",
-      "primary_topic": "Impact of Light on Environment and Health",
-      "stream": "planning",
-      "evidence_level": "metadata_only",
-      "streams": [
-        "planning"
-      ]
-    },
-    {
-      "openalex_id": "https://openalex.org/W7252922470",
-      "doi": "https://doi.org/10.1016/j.cities.2026.107989",
-      "title": "Can AI help citizens understand urban planning rules? Evidence from a comparative study of chatbot and search-based support",
-      "publication_date": "2026-12-18",
-      "work_type": "article",
-      "authors": [
-        "Milad Malekzadeh"
-      ],
-      "venue": "Cities",
-      "primary_topic_id": "T11479",
-      "primary_topic": "Smart Cities and Technologies",
-      "stream": "planning",
-      "evidence_level": "metadata_only",
-      "streams": [
-        "planning"
-      ]
-    },
-    {
-      "openalex_id": "https://openalex.org/W7252936204",
-      "doi": "https://doi.org/10.1016/j.cities.2026.107976",
-      "title": "Transit investments and displacement: The modifying role of existing safe bike infrastructure and parks",
-      "publication_date": "2026-12-18",
-      "work_type": "article",
-      "authors": [
-        "Alessandro Rigolon",
-        "Faria Afrin Zinia",
-        "John Luciano Renne",
-        "Nawshin Tabassum",
-        "Reid Ewing",
-        "Andy Hong"
-      ],
-      "venue": "Cities",
-      "primary_topic_id": "T10298",
-      "primary_topic": "Urban Transport and Accessibility",
-      "stream": "planning",
-      "evidence_level": "metadata_only",
-      "streams": [
-        "planning"
-      ]
-    },
-    {
-      "openalex_id": "https://openalex.org/W7252950338",
-      "doi": "https://doi.org/10.1016/j.cities.2026.107920",
-      "title": "Effects of participatory micro-regeneration on community mobility in high-density living environments: A quasi-experimental evaluation",
-      "publication_date": "2026-12-18",
-      "work_type": "article",
-      "authors": [
-        "Kar Him Mo",
-        "Wanying Liang",
-        "Danyang Lei",
-        "Izzy Yi Jian",
-        "Weixuan Chen"
-      ],
-      "venue": "Cities",
-      "primary_topic_id": "T12995",
-      "primary_topic": "Urban Development and Cultural Heritage",
-      "stream": "planning",
-      "evidence_level": "metadata_only",
-      "streams": [
-        "planning"
-      ]
-    },
-    {
       "openalex_id": "https://openalex.org/W7252669129",
       "doi": "https://doi.org/10.1016/j.compenvurbsys.2026.102577",
       "title": "Accessibility calculator: open-source QGIS plugin for transportation planning and analysis",
@@ -1360,7 +3337,7 @@
         "Igor Shusterman",
         "Aleksey Ogulenko"
       ],
-      "venue": "Computers Environment and Urban Systems",
+      "venue": "Computers, Environment and Urban Systems",
       "primary_topic_id": "T10298",
       "primary_topic": "Urban Transport and Accessibility",
       "stream": "planning",
@@ -1385,6 +3362,46 @@
       "venue": "Journal of Transport Geography",
       "primary_topic_id": "T10298",
       "primary_topic": "Urban Transport and Accessibility",
+      "stream": "planning",
+      "evidence_level": "metadata_only",
+      "streams": [
+        "planning"
+      ]
+    },
+    {
+      "openalex_id": "https://openalex.org/W7252850651",
+      "doi": "https://doi.org/10.1016/j.scs.2026.108200",
+      "title": "How does technological innovation drive urban sustainability? Insights from a coupled system dynamics and explainable machine learning approach",
+      "publication_date": "2026-12-18",
+      "work_type": "article",
+      "authors": [
+        "Jialin Li",
+        "Shujie Liu",
+        "Jinxiu Yu",
+        "Zhongyao Liang"
+      ],
+      "venue": "Sustainable Cities and Society",
+      "primary_topic_id": "T10119",
+      "primary_topic": "Sustainability and Climate Change Governance",
+      "stream": "planning",
+      "evidence_level": "metadata_only",
+      "streams": [
+        "planning"
+      ]
+    },
+    {
+      "openalex_id": "https://openalex.org/W7252862971",
+      "doi": "https://doi.org/10.1016/j.scs.2026.108228",
+      "title": "Knowledge-enhanced spatial machine learning for pathway-specific urban rainstorm risk assessment by integrating citizen reports, historical cases, and spatial data",
+      "publication_date": "2026-12-18",
+      "work_type": "article",
+      "authors": [
+        "Zhao-ge Liu",
+        "Li-min QIAO"
+      ],
+      "venue": "Sustainable Cities and Society",
+      "primary_topic_id": "T10930",
+      "primary_topic": "Flood Risk Assessment and Management",
       "stream": "planning",
       "evidence_level": "metadata_only",
       "streams": [
@@ -1480,67 +3497,6 @@
       "evidence_level": "metadata_only",
       "streams": [
         "methods"
-      ]
-    },
-    {
-      "openalex_id": "https://openalex.org/W7252676863",
-      "doi": "https://doi.org/10.1016/j.cities.2026.107997",
-      "title": "Identifying digital profiles in the age of artificial intelligence: Multidimensional structure and regional context in South Korea",
-      "publication_date": "2026-12-17",
-      "work_type": "article",
-      "authors": [
-        "박재원",
-        "Donghyun Kim"
-      ],
-      "venue": "Cities",
-      "primary_topic_id": "T13066",
-      "primary_topic": "Information Society and Technology Trends",
-      "stream": "planning",
-      "evidence_level": "metadata_only",
-      "streams": [
-        "planning"
-      ]
-    },
-    {
-      "openalex_id": "https://openalex.org/W7252691648",
-      "doi": "https://doi.org/10.1016/j.cities.2026.107980",
-      "title": "Transforming intercity ecological governance through enclave cooperation: A pathway toward sustainable regional development",
-      "publication_date": "2026-12-17",
-      "work_type": "article",
-      "authors": [
-        "Ben Pei",
-        "Yulong He",
-        "Bin Yang",
-        "Shulin Chen",
-        "Hui Zhang"
-      ],
-      "venue": "Cities",
-      "primary_topic_id": "T10226",
-      "primary_topic": "Land Use and Ecosystem Services",
-      "stream": "planning",
-      "evidence_level": "metadata_only",
-      "streams": [
-        "planning"
-      ]
-    },
-    {
-      "openalex_id": "https://openalex.org/W7252707761",
-      "doi": "https://doi.org/10.1016/j.cities.2026.107481",
-      "title": "Urban scale and the health paradox of social networks: Evidence from China's elderly migrants",
-      "publication_date": "2026-12-17",
-      "work_type": "article",
-      "authors": [
-        "Wenjing Huang",
-        "Fangxin Yi",
-        "Pengyu Zhu"
-      ],
-      "venue": "Cities",
-      "primary_topic_id": "T10235",
-      "primary_topic": "Health disparities and outcomes",
-      "stream": "planning",
-      "evidence_level": "metadata_only",
-      "streams": [
-        "planning"
       ]
     },
     {
@@ -1648,6 +3604,26 @@
       "venue": "Journal of Transport Geography",
       "primary_topic_id": "T10298",
       "primary_topic": "Urban Transport and Accessibility",
+      "stream": "planning",
+      "evidence_level": "metadata_only",
+      "streams": [
+        "planning"
+      ]
+    },
+    {
+      "openalex_id": "https://openalex.org/W7252701885",
+      "doi": "https://doi.org/10.1016/j.scs.2026.108224",
+      "title": "Spatial effects of regional heat islands in the Chang-Zhu-Tan urban agglomeration: built-up morphology and overlap of heat island footprints",
+      "publication_date": "2026-12-17",
+      "work_type": "article",
+      "authors": [
+        "Z. J. Sun",
+        "Bohong Zheng",
+        "Fei Yuan"
+      ],
+      "venue": "Sustainable Cities and Society",
+      "primary_topic_id": "T10766",
+      "primary_topic": "Urban Heat Island Mitigation",
       "stream": "planning",
       "evidence_level": "metadata_only",
       "streams": [
@@ -1779,171 +3755,6 @@
       ]
     },
     {
-      "openalex_id": "https://openalex.org/W7154127589",
-      "doi": "https://doi.org/10.1016/j.cities.2026.107972",
-      "title": "Exploring the population and characteristics of deregulated non-residential conversions in England",
-      "publication_date": "2026-12-16",
-      "work_type": "article",
-      "authors": [
-        "Dulce E. Alarcón‐Yaquetto",
-        "Helen Pineo",
-        "Mina SufiNeyestani",
-        "Ben P. Clifford",
-        "Robert William Aldridge"
-      ],
-      "venue": "Cities",
-      "primary_topic_id": "T12147",
-      "primary_topic": "Urban and Rural Development Challenges",
-      "stream": "planning",
-      "evidence_level": "metadata_only",
-      "streams": [
-        "planning"
-      ]
-    },
-    {
-      "openalex_id": "https://openalex.org/W7160384556",
-      "doi": "https://doi.org/10.1016/j.cities.2026.107981",
-      "title": "Do green space investments drive evictions? Evidence from Houston and Chicago",
-      "publication_date": "2026-12-16",
-      "work_type": "article",
-      "authors": [
-        "S. C. Shin",
-        "Alessandro Rigolon",
-        "Timothy W. Collins"
-      ],
-      "venue": "Cities",
-      "primary_topic_id": "T12259",
-      "primary_topic": "Environmental Justice and Health Disparities",
-      "stream": "planning",
-      "evidence_level": "metadata_only",
-      "streams": [
-        "planning"
-      ]
-    },
-    {
-      "openalex_id": "https://openalex.org/W7161034128",
-      "doi": "https://doi.org/10.1016/j.cities.2026.107924",
-      "title": "Exploring retail competition and consumer behaviour: An agent-based model of metropolitan retail centres",
-      "publication_date": "2026-12-16",
-      "work_type": "article",
-      "authors": [
-        "Akos Balog",
-        "Ron Mahabir",
-        "Les Dolega",
-        "Gabriele Filomena"
-      ],
-      "venue": "Cities",
-      "primary_topic_id": "T12306",
-      "primary_topic": "Urban and Freight Transport Logistics",
-      "stream": "planning",
-      "evidence_level": "metadata_only",
-      "streams": [
-        "planning"
-      ]
-    },
-    {
-      "openalex_id": "https://openalex.org/W7252590054",
-      "doi": "https://doi.org/10.1016/j.cities.2026.107760",
-      "title": "How social interactions shape activity-space choice: Interpreting behavioral mechanisms underlying urban segregation",
-      "publication_date": "2026-12-16",
-      "work_type": "article",
-      "authors": [
-        "Jiexin XUE",
-        "Zhong Zheng",
-        "Runpin Liu"
-      ],
-      "venue": "Cities",
-      "primary_topic_id": "T11645",
-      "primary_topic": "Urban, Neighborhood, and Segregation Studies",
-      "stream": "planning",
-      "evidence_level": "metadata_only",
-      "streams": [
-        "planning"
-      ]
-    },
-    {
-      "openalex_id": "https://openalex.org/W7252592610",
-      "doi": "https://doi.org/10.1016/j.cities.2026.107974",
-      "title": "Household adoption of piped water supply in urban Cameroon: Does women's intra-household decision-making power matter?",
-      "publication_date": "2026-12-16",
-      "work_type": "article",
-      "authors": [
-        "Totouom Armand",
-        "Marius Kamdem",
-        "Issaka Diaonadji"
-      ],
-      "venue": "Cities",
-      "primary_topic_id": "T14232",
-      "primary_topic": "Water Resource Management and Quality",
-      "stream": "planning",
-      "evidence_level": "metadata_only",
-      "streams": [
-        "planning"
-      ]
-    },
-    {
-      "openalex_id": "https://openalex.org/W7252600658",
-      "doi": "https://doi.org/10.1016/j.cities.2026.107925",
-      "title": "Measuring residential visual quality from indoor and outdoor perspectives",
-      "publication_date": "2026-12-16",
-      "work_type": "article",
-      "authors": [
-        "Yingjing Huang",
-        "Yuqing Wang",
-        "Ce Hou",
-        "Yanhua Yao",
-        "Fábio Duarte",
-        "Fan Zhang"
-      ],
-      "venue": "Cities",
-      "primary_topic_id": "T12325",
-      "primary_topic": "Urban Design and Spatial Analysis",
-      "stream": "planning",
-      "evidence_level": "metadata_only",
-      "streams": [
-        "planning"
-      ]
-    },
-    {
-      "openalex_id": "https://openalex.org/W7252615134",
-      "doi": "https://doi.org/10.1016/j.cities.2026.107979",
-      "title": "Disconnected burial records and grave plots as an urban governance problem: Evidence from Kinondoni, Dar Es Salaam",
-      "publication_date": "2026-12-16",
-      "work_type": "article",
-      "authors": [
-        "Nelly John Babere",
-        "Venance Simon",
-        "John Mpemba Lukenangula"
-      ],
-      "venue": "Cities",
-      "primary_topic_id": "T14208",
-      "primary_topic": "Death, Funerary Practices, and Mourning",
-      "stream": "planning",
-      "evidence_level": "metadata_only",
-      "streams": [
-        "planning"
-      ]
-    },
-    {
-      "openalex_id": "https://openalex.org/W7252631179",
-      "doi": "https://doi.org/10.1016/j.cities.2026.107992",
-      "title": "From policy ambition to implementation: Governing sharing economy initiatives in a Swedish urban testbed",
-      "publication_date": "2026-12-16",
-      "work_type": "article",
-      "authors": [
-        "Jenny Palm",
-        "Lilly Diamant"
-      ],
-      "venue": "Cities",
-      "primary_topic_id": "T12392",
-      "primary_topic": "Sharing Economy and Platforms",
-      "stream": "planning",
-      "evidence_level": "metadata_only",
-      "streams": [
-        "planning"
-      ]
-    },
-    {
       "openalex_id": "https://openalex.org/W7252544659",
       "doi": "https://doi.org/10.1016/j.landurbplan.2026.105869",
       "title": "When can street-view imagery support reliable urban greenery assessment? evidence from 29 Chinese cities",
@@ -1955,6 +3766,26 @@
       "venue": "Landscape and Urban Planning",
       "primary_topic_id": "T10692",
       "primary_topic": "Urban Green Space and Health",
+      "stream": "planning",
+      "evidence_level": "metadata_only",
+      "streams": [
+        "planning"
+      ]
+    },
+    {
+      "openalex_id": "https://openalex.org/W7252583737",
+      "doi": "https://doi.org/10.1016/j.scs.2026.108216",
+      "title": "Exploring the influence of greenspace on land surface temperature of built-up local climatic zones: An explainable machine learning approach",
+      "publication_date": "2026-12-16",
+      "work_type": "article",
+      "authors": [
+        "Shikhar Saxena",
+        "Sonam Agrawal",
+        "Debolina Basu"
+      ],
+      "venue": "Sustainable Cities and Society",
+      "primary_topic_id": "T10766",
+      "primary_topic": "Urban Heat Island Mitigation",
       "stream": "planning",
       "evidence_level": "metadata_only",
       "streams": [
@@ -2027,67 +3858,6 @@
       ]
     },
     {
-      "openalex_id": "https://openalex.org/W7128605797",
-      "doi": "https://doi.org/10.1016/j.cities.2026.107715",
-      "title": "Is sharing caring? Interrogating landscapes of urban food sharing for food security",
-      "publication_date": "2026-12-15",
-      "work_type": "article",
-      "authors": [
-        "Hyunji Cho",
-        "Anna Davies"
-      ],
-      "venue": "Cities",
-      "primary_topic_id": "T12253",
-      "primary_topic": "Urban Agriculture and Sustainability",
-      "stream": "planning",
-      "evidence_level": "metadata_only",
-      "streams": [
-        "planning"
-      ]
-    },
-    {
-      "openalex_id": "https://openalex.org/W7252387206",
-      "doi": "https://doi.org/10.1016/j.cities.2026.107975",
-      "title": "Cruel urbanism: translocal householding and aspirational attachment among internal migrants in Ghana",
-      "publication_date": "2026-12-15",
-      "work_type": "article",
-      "authors": [
-        "Daniel Kwame Blija",
-        "Raphael Anammasiya Ayambire",
-        "Michael Osei Asibey",
-        "Owusu Amponsah"
-      ],
-      "venue": "Cities",
-      "primary_topic_id": "T10349",
-      "primary_topic": "Migration and Labor Dynamics",
-      "stream": "planning",
-      "evidence_level": "metadata_only",
-      "streams": [
-        "planning"
-      ]
-    },
-    {
-      "openalex_id": "https://openalex.org/W7252423503",
-      "doi": "https://doi.org/10.1016/j.cities.2026.107977",
-      "title": "Neighborhood environment, activity duration in public spaces, and loneliness among older adults in a high-density urban context",
-      "publication_date": "2026-12-15",
-      "work_type": "article",
-      "authors": [
-        "Yongchen Zou",
-        "Melvin Wong",
-        "Pauline van den Berg",
-        "Astrid D. A. M. Kemperman"
-      ],
-      "venue": "Cities",
-      "primary_topic_id": "T10692",
-      "primary_topic": "Urban Green Space and Health",
-      "stream": "planning",
-      "evidence_level": "metadata_only",
-      "streams": [
-        "planning"
-      ]
-    },
-    {
       "openalex_id": "https://openalex.org/W7252438666",
       "doi": "https://doi.org/10.1016/j.compenvurbsys.2026.102582",
       "title": "Self-governed or neighbor-dependent? A theory-guided graph neural network for parcel-level urban land surface temperature prediction",
@@ -2100,7 +3870,7 @@
         "Jiawang Du",
         "Cai Wu"
       ],
-      "venue": "Computers Environment and Urban Systems",
+      "venue": "Computers, Environment and Urban Systems",
       "primary_topic_id": "T10766",
       "primary_topic": "Urban Heat Island Mitigation",
       "stream": "planning",
@@ -2216,7 +3986,7 @@
       "publication_date": "2026-12-15",
       "work_type": "article",
       "authors": [
-        "Gregory D. Breetzke",
+        "Gregory Dennis Breetzke",
         "René Stander",
         "Jiří Pánek",
         "Inger Fabris‐Rotelli"
@@ -2628,7 +4398,7 @@
       "work_type": "article",
       "authors": [
         "Siwei Wang",
-        "F. Wang",
+        "Fangdi Wang",
         "Qing Liao",
         "Kunlun He",
         "Xinwang Liu",
@@ -2805,7 +4575,7 @@
         "Rui An",
         "Kaihang Zheng"
       ],
-      "venue": "Computers Environment and Urban Systems",
+      "venue": "Computers, Environment and Urban Systems",
       "primary_topic_id": "T11344",
       "primary_topic": "Traffic Prediction and Management Techniques",
       "stream": "planning",
@@ -2958,7 +4728,7 @@
         "Jinwoo Park",
         "Soe Win Myint"
       ],
-      "venue": "Computers Environment and Urban Systems",
+      "venue": "Computers, Environment and Urban Systems",
       "primary_topic_id": "T11502",
       "primary_topic": "Facility Location and Emergency Management",
       "stream": "planning",
@@ -2981,7 +4751,7 @@
         "Yukun Chen",
         "Xuan Zhou"
       ],
-      "venue": "Computers Environment and Urban Systems",
+      "venue": "Computers, Environment and Urban Systems",
       "primary_topic_id": "T13282",
       "primary_topic": "Automated Road and Building Extraction",
       "stream": "planning",
@@ -3164,7 +4934,7 @@
         "Yingrui Zhao",
         "Kathleen Stewart"
       ],
-      "venue": "Computers Environment and Urban Systems",
+      "venue": "Computers, Environment and Urban Systems",
       "primary_topic_id": "T10664",
       "primary_topic": "Sentiment Analysis and Opinion Mining",
       "stream": "planning",
@@ -3278,26 +5048,6 @@
       ]
     },
     {
-      "openalex_id": "https://openalex.org/W7250259947",
-      "doi": "https://doi.org/10.1016/j.scs.2026.108201",
-      "title": "Nonlinear associations of internal park composition and visitor activity with in-park particulate matter concentrations",
-      "publication_date": "2026-12-11",
-      "work_type": "article",
-      "authors": [
-        "Seungjoo Baek",
-        "Bonyu Koo",
-        "Heeyeun Yoon"
-      ],
-      "venue": "Sustainable Cities and Society",
-      "primary_topic_id": "T10692",
-      "primary_topic": "Urban Green Space and Health",
-      "stream": "planning",
-      "evidence_level": "metadata_only",
-      "streams": [
-        "planning"
-      ]
-    },
-    {
       "openalex_id": "https://openalex.org/W4403578375",
       "doi": "https://doi.org/10.1109/tpami.2026.3762767",
       "title": "The Bayesian Confidence (BACON) Estimator for Deep Neural Networks",
@@ -3328,71 +5078,6 @@
       "venue": "Landscape and Urban Planning",
       "primary_topic_id": "",
       "primary_topic": null,
-      "stream": "planning",
-      "evidence_level": "metadata_only",
-      "streams": [
-        "planning"
-      ]
-    },
-    {
-      "openalex_id": "https://openalex.org/W7250203103",
-      "doi": "https://doi.org/10.1016/j.scs.2026.108203",
-      "title": "Urban heat island and heat stress responses to rooftop interventions across local climate zones in a dense subtropical megacity",
-      "publication_date": "2026-12-10",
-      "work_type": "article",
-      "authors": [
-        "Siyuan Ren",
-        "Zhiqiang Zhou",
-        "Yu Huang",
-        "Yukai Zou",
-        "Siwei Lou",
-        "Dawei Xia"
-      ],
-      "venue": "Sustainable Cities and Society",
-      "primary_topic_id": "T10766",
-      "primary_topic": "Urban Heat Island Mitigation",
-      "stream": "planning",
-      "evidence_level": "metadata_only",
-      "streams": [
-        "planning"
-      ]
-    },
-    {
-      "openalex_id": "https://openalex.org/W7250217358",
-      "doi": "https://doi.org/10.1016/j.scs.2026.108205",
-      "title": "Warming-modulated aridification and urban water security in a semi-arid Mesopotamian metropolis: magnitude, detectability and the balance to 2050",
-      "publication_date": "2026-12-10",
-      "work_type": "article",
-      "authors": [
-        "Abdurrahman Oktay YAŞAR",
-        "Mehmet Fatih Dilekoğlu"
-      ],
-      "venue": "Sustainable Cities and Society",
-      "primary_topic_id": "T11186",
-      "primary_topic": "Hydrology and Drought Analysis",
-      "stream": "planning",
-      "evidence_level": "metadata_only",
-      "streams": [
-        "planning"
-      ]
-    },
-    {
-      "openalex_id": "https://openalex.org/W7250275530",
-      "doi": "https://doi.org/10.1016/j.scs.2026.108204",
-      "title": "Physics-informed graph learning for transferable rooftop solar mapping across dense cities",
-      "publication_date": "2026-12-10",
-      "work_type": "article",
-      "authors": [
-        "Rui Miao",
-        "Tengyue Yang",
-        "Yige Zhang",
-        "Peter Russell",
-        "He Qi",
-        "Yi Zhang"
-      ],
-      "venue": "Sustainable Cities and Society",
-      "primary_topic_id": "T11276",
-      "primary_topic": "Solar Radiation and Photovoltaics",
       "stream": "planning",
       "evidence_level": "metadata_only",
       "streams": [
@@ -3529,29 +5214,6 @@
       ]
     },
     {
-      "openalex_id": "https://openalex.org/W7250218843",
-      "doi": "https://doi.org/10.1109/tpami.2026.3759443",
-      "title": "MonoAGP: Perspective Geometry-Guided Monocular 3D Object Detection",
-      "publication_date": "2026-12-10",
-      "work_type": "article",
-      "authors": [
-        "Ruobin Gao",
-        "Yu Zhang",
-        "Yan Zhang",
-        "Jiangfan Zhang",
-        "Zhiguang Shi",
-        "Longguang Wang"
-      ],
-      "venue": "IEEE Transactions on Pattern Analysis and Machine Intelligence",
-      "primary_topic_id": "T10036",
-      "primary_topic": "Advanced Neural Network Applications",
-      "stream": "methods",
-      "evidence_level": "metadata_only",
-      "streams": [
-        "methods"
-      ]
-    },
-    {
       "openalex_id": "https://openalex.org/W7250101908",
       "doi": "https://doi.org/10.1016/j.jtrangeo.2026.104928",
       "title": "Containerization and insular ports: Network restructuring and divergent trajectories in Macaronesia (1977–2019)",
@@ -3564,49 +5226,6 @@
       "venue": "Journal of Transport Geography",
       "primary_topic_id": "T11223",
       "primary_topic": "Maritime Ports and Logistics",
-      "stream": "planning",
-      "evidence_level": "metadata_only",
-      "streams": [
-        "planning"
-      ]
-    },
-    {
-      "openalex_id": "https://openalex.org/W7249376851",
-      "doi": "https://doi.org/10.1016/j.scs.2026.108197",
-      "title": "Distribution-sensitive associations between three-dimensional building morphology and intra-urban CO2 emissions",
-      "publication_date": "2026-12-09",
-      "work_type": "article",
-      "authors": [
-        "世明 陳",
-        "Min Huang",
-        "Daohong Gong",
-        "Yuheng Fu",
-        "Li Zhang",
-        "Hui Lin"
-      ],
-      "venue": "Sustainable Cities and Society",
-      "primary_topic_id": "T12325",
-      "primary_topic": "Urban Design and Spatial Analysis",
-      "stream": "planning",
-      "evidence_level": "metadata_only",
-      "streams": [
-        "planning"
-      ]
-    },
-    {
-      "openalex_id": "https://openalex.org/W7249702360",
-      "doi": "https://doi.org/10.1016/j.scs.2026.108199",
-      "title": "A multi-model geospatial framework for assessing urban vegetation, surface heat dynamics, and cooling priorities in Sylhet City Corporation, Bangladesh",
-      "publication_date": "2026-12-09",
-      "work_type": "article",
-      "authors": [
-        "Fokhoruzzaman Folik",
-        "Md. Mominul Islam",
-        "Md. Salman Syed Sani"
-      ],
-      "venue": "Sustainable Cities and Society",
-      "primary_topic_id": "T10766",
-      "primary_topic": "Urban Heat Island Mitigation",
       "stream": "planning",
       "evidence_level": "metadata_only",
       "streams": [
@@ -3656,119 +5275,6 @@
       ]
     },
     {
-      "openalex_id": "https://openalex.org/W7106669673",
-      "doi": "https://doi.org/10.1109/tpami.2026.3761391",
-      "title": "Multimodal Continual Learning With MLLMs From Multi-Scenario Perspectives",
-      "publication_date": "2026-12-09",
-      "work_type": "article",
-      "authors": [
-        "Kai Jiang",
-        "Siqi Huang",
-        "Xiangyu Chen",
-        "Jiawei Shao",
-        "Hongyuan Zhang",
-        "Ping Luo"
-      ],
-      "venue": "IEEE Transactions on Pattern Analysis and Machine Intelligence",
-      "primary_topic_id": "T11307",
-      "primary_topic": "Domain Adaptation and Few-Shot Learning",
-      "stream": "methods",
-      "evidence_level": "metadata_only",
-      "streams": [
-        "methods"
-      ]
-    },
-    {
-      "openalex_id": "https://openalex.org/W7131426694",
-      "doi": "https://doi.org/10.1109/tpami.2026.3761303",
-      "title": "A Replicate-and-Quantize Strategy for Plug-and-Play Load Balancing of Sparse Mixture-of-Experts LLMs",
-      "publication_date": "2026-12-09",
-      "work_type": "article",
-      "authors": [
-        "Zijie Liu",
-        "Jie Peng",
-        "Jinhao Duan",
-        "Zirui Liu",
-        "Kaixiong Zhou",
-        "Mingfu Liang"
-      ],
-      "venue": "IEEE Transactions on Pattern Analysis and Machine Intelligence",
-      "primary_topic_id": "T10036",
-      "primary_topic": "Advanced Neural Network Applications",
-      "stream": "methods",
-      "evidence_level": "metadata_only",
-      "streams": [
-        "methods"
-      ]
-    },
-    {
-      "openalex_id": "https://openalex.org/W7249471398",
-      "doi": "https://doi.org/10.1109/tpami.2026.3761794",
-      "title": "Painting Generation from Classical Chinese: Dataset, Metric and Method",
-      "publication_date": "2026-12-09",
-      "work_type": "article",
-      "authors": [
-        "Guanghui Ye",
-        "Huan Zhao",
-        "Zhihua Jiang",
-        "and Keqin Li"
-      ],
-      "venue": "IEEE Transactions on Pattern Analysis and Machine Intelligence",
-      "primary_topic_id": "T10775",
-      "primary_topic": "Generative Adversarial Networks and Image Synthesis",
-      "stream": "methods",
-      "evidence_level": "metadata_only",
-      "streams": [
-        "methods"
-      ]
-    },
-    {
-      "openalex_id": "https://openalex.org/W7249715619",
-      "doi": "https://doi.org/10.1109/tpami.2026.3761789",
-      "title": "Towards Event Enhancement: A Unified Framework for Event Denoising and Completion",
-      "publication_date": "2026-12-09",
-      "work_type": "article",
-      "authors": [
-        "Yuxing Duan",
-        "Xiaoran Zhang",
-        "Shihan Peng",
-        "Yi Chang",
-        "Haoyue Liu",
-        "Hanyu Zhou"
-      ],
-      "venue": "IEEE Transactions on Pattern Analysis and Machine Intelligence",
-      "primary_topic_id": "T11019",
-      "primary_topic": "Image Enhancement Techniques",
-      "stream": "methods",
-      "evidence_level": "metadata_only",
-      "streams": [
-        "methods"
-      ]
-    },
-    {
-      "openalex_id": "https://openalex.org/W7249927304",
-      "doi": "https://doi.org/10.1109/tpami.2026.3761821",
-      "title": "VISTA: Visually Guided Acoustic Transfer Filtering for 360-Degree Video-to-Spatial-Audio Generation",
-      "publication_date": "2026-12-09",
-      "work_type": "article",
-      "authors": [
-        "Guanjun Li",
-        "Zhengqi Wen",
-        "Jianhua Tao",
-        "Jiangyan Yi",
-        "Bin Liu",
-        "Ruibo Fu"
-      ],
-      "venue": "IEEE Transactions on Pattern Analysis and Machine Intelligence",
-      "primary_topic_id": "T10860",
-      "primary_topic": "Speech and Audio Processing",
-      "stream": "methods",
-      "evidence_level": "metadata_only",
-      "streams": [
-        "methods"
-      ]
-    },
-    {
       "openalex_id": "https://openalex.org/W7248856123",
       "doi": "https://doi.org/10.1016/j.compenvurbsys.2026.102569",
       "title": "Modeling perceived cycling safety with identified situational risks and self-collected cyclist-perspective images: An MLLM-enabled methodology",
@@ -3780,7 +5286,7 @@
         "Yan Li",
         "Ying Long"
       ],
-      "venue": "Computers Environment and Urban Systems",
+      "venue": "Computers, Environment and Urban Systems",
       "primary_topic_id": "T10298",
       "primary_topic": "Urban Transport and Accessibility",
       "stream": "planning",
@@ -3884,25 +5390,6 @@
       "venue": "Journal of Transport Geography",
       "primary_topic_id": "T11830",
       "primary_topic": "Point processes and geometric inequalities",
-      "stream": "planning",
-      "evidence_level": "metadata_only",
-      "streams": [
-        "planning"
-      ]
-    },
-    {
-      "openalex_id": "https://openalex.org/W7247808192",
-      "doi": "https://doi.org/10.1016/j.scs.2026.108195",
-      "title": "Toward urban heat justice: a spatial diagnosis of cooling services gaps in blue-green infrastructure for targeted intervention",
-      "publication_date": "2026-12-07",
-      "work_type": "article",
-      "authors": [
-        "Hao Sun",
-        "Tao Feng"
-      ],
-      "venue": "Sustainable Cities and Society",
-      "primary_topic_id": "T10766",
-      "primary_topic": "Urban Heat Island Mitigation",
       "stream": "planning",
       "evidence_level": "metadata_only",
       "streams": [
@@ -4042,70 +5529,6 @@
       ]
     },
     {
-      "openalex_id": "https://openalex.org/W7246204633",
-      "doi": "https://doi.org/10.1016/j.scs.2026.108192",
-      "title": "Retrieval-augmented generation-enabled knowledge graph as a decision-support tool for smart net-zero cities development",
-      "publication_date": "2026-12-06",
-      "work_type": "article",
-      "authors": [
-        "Farzaneh Jouzdani",
-        "Vahid Javidroozi",
-        "Hanifa Shah",
-        "Muhammad Afzal",
-        "Mónica Mateo García"
-      ],
-      "venue": "Sustainable Cities and Society",
-      "primary_topic_id": "T11479",
-      "primary_topic": "Smart Cities and Technologies",
-      "stream": "planning",
-      "evidence_level": "metadata_only",
-      "streams": [
-        "planning"
-      ]
-    },
-    {
-      "openalex_id": "https://openalex.org/W7246315153",
-      "doi": "https://doi.org/10.1016/j.scs.2026.108191",
-      "title": "Is greener always better? 3D landscape thresholds linked to favorable cooling–air-quality spatial associations in urban forest parks",
-      "publication_date": "2026-12-06",
-      "work_type": "article",
-      "authors": [
-        "Saixin Cao",
-        "Lingli Peng",
-        "Yinghui Huang",
-        "Xi Shu",
-        "Kai Li",
-        "Dongpu Lin"
-      ],
-      "venue": "Sustainable Cities and Society",
-      "primary_topic_id": "T10766",
-      "primary_topic": "Urban Heat Island Mitigation",
-      "stream": "planning",
-      "evidence_level": "metadata_only",
-      "streams": [
-        "planning"
-      ]
-    },
-    {
-      "openalex_id": "https://openalex.org/W7246609728",
-      "doi": "https://doi.org/10.1016/j.scs.2026.108194",
-      "title": "Spatiotemporal structural evolution and expansion mechanisms of heat island networks in urban agglomerations under rapid urban expansion: A case study of the Chengdu-Chongqing urban agglomeration",
-      "publication_date": "2026-12-06",
-      "work_type": "article",
-      "authors": [
-        "Hao Yin",
-        "Mingyuan Zhang"
-      ],
-      "venue": "Sustainable Cities and Society",
-      "primary_topic_id": "T10766",
-      "primary_topic": "Urban Heat Island Mitigation",
-      "stream": "planning",
-      "evidence_level": "metadata_only",
-      "streams": [
-        "planning"
-      ]
-    },
-    {
       "openalex_id": "https://openalex.org/W7244638308",
       "doi": "https://doi.org/10.1177/23998083261513194",
       "title": "Seeing like a developer: Data-driven regionalisation of new housing markets in the Lyon and Toulouse metropolitan areas",
@@ -4141,49 +5564,6 @@
       "venue": "Journal of Transport Geography",
       "primary_topic_id": "T10674",
       "primary_topic": "School Choice and Performance",
-      "stream": "planning",
-      "evidence_level": "metadata_only",
-      "streams": [
-        "planning"
-      ]
-    },
-    {
-      "openalex_id": "https://openalex.org/W7243966784",
-      "doi": "https://doi.org/10.1016/j.scs.2026.108183",
-      "title": "A proposed distribution-based framework for estimating airborne infection risk and quanta generation rate for indoor transmission control",
-      "publication_date": "2026-12-05",
-      "work_type": "article",
-      "authors": [
-        "Ali Asghar Sedighi",
-        "Edward A. Nardell",
-        "Fuzhan Nasiri",
-        "Haghighat Fariborz"
-      ],
-      "venue": "Sustainable Cities and Society",
-      "primary_topic_id": "T10990",
-      "primary_topic": "Infection Control and Ventilation",
-      "stream": "planning",
-      "evidence_level": "metadata_only",
-      "streams": [
-        "planning"
-      ]
-    },
-    {
-      "openalex_id": "https://openalex.org/W7244162752",
-      "doi": "https://doi.org/10.1016/j.scs.2026.108177",
-      "title": "Urban underground digital twins for air quality management: Sparse field reconstruction using conditional graph diffusion",
-      "publication_date": "2026-12-05",
-      "work_type": "article",
-      "authors": [
-        "绪强 邵",
-        "Xuchen Zhang",
-        "Ziye Zhao",
-        "Ze Wu",
-        "Mingyu Li"
-      ],
-      "venue": "Sustainable Cities and Society",
-      "primary_topic_id": "T11206",
-      "primary_topic": "Model Reduction and Neural Networks",
       "stream": "planning",
       "evidence_level": "metadata_only",
       "streams": [
@@ -4238,7 +5618,7 @@
         "Nina Siu Ngan Lam",
         "Yingjie Hu"
       ],
-      "venue": "Computers Environment and Urban Systems",
+      "venue": "Computers, Environment and Urban Systems",
       "primary_topic_id": "T11980",
       "primary_topic": "Human Mobility and Location-Based Analysis",
       "stream": "planning",
@@ -4261,7 +5641,7 @@
         "Wei Tu",
         "Carlo Ratti"
       ],
-      "venue": "Computers Environment and Urban Systems",
+      "venue": "Computers, Environment and Urban Systems",
       "primary_topic_id": "T11942",
       "primary_topic": "Transportation and Mobility Innovations",
       "stream": "planning",
@@ -4279,7 +5659,7 @@
       "authors": [
         "Mohammed Almusidi"
       ],
-      "venue": "Computers Environment and Urban Systems",
+      "venue": "Computers, Environment and Urban Systems",
       "primary_topic_id": "T10298",
       "primary_topic": "Urban Transport and Accessibility",
       "stream": "planning",
@@ -4295,73 +5675,9 @@
       "publication_date": "2026-12-04",
       "work_type": "paratext",
       "authors": [],
-      "venue": "Computers Environment and Urban Systems",
+      "venue": "Computers, Environment and Urban Systems",
       "primary_topic_id": "",
       "primary_topic": null,
-      "stream": "planning",
-      "evidence_level": "metadata_only",
-      "streams": [
-        "planning"
-      ]
-    },
-    {
-      "openalex_id": "https://openalex.org/W7155564557",
-      "doi": "https://doi.org/10.1016/j.scs.2026.108182",
-      "title": "Using mobile phone data to understand the role of Blue-Green Infrastructure as heat retreat locations",
-      "publication_date": "2026-12-04",
-      "work_type": "article",
-      "authors": [
-        "Isabela Burattini Freire",
-        "Lucas Gobatti",
-        "Martin Behnisch",
-        "João P. Leitão"
-      ],
-      "venue": "Sustainable Cities and Society",
-      "primary_topic_id": "T10766",
-      "primary_topic": "Urban Heat Island Mitigation",
-      "stream": "planning",
-      "evidence_level": "metadata_only",
-      "streams": [
-        "planning"
-      ]
-    },
-    {
-      "openalex_id": "https://openalex.org/W7242567251",
-      "doi": "https://doi.org/10.1016/j.scs.2026.108190",
-      "title": "Beyond urban canyon: identifying contributions of complex morphology and topography to wind speed prediction through a hybrid urban canopy model-machine learning framework",
-      "publication_date": "2026-12-04",
-      "work_type": "article",
-      "authors": [
-        "Gigih Rahmandhani Setyantho",
-        "Jee Heon Rhee",
-        "Steve Hung Lam Yim",
-        "Yeonsook Heo"
-      ],
-      "venue": "Sustainable Cities and Society",
-      "primary_topic_id": "T11371",
-      "primary_topic": "Wind and Air Flow Studies",
-      "stream": "planning",
-      "evidence_level": "metadata_only",
-      "streams": [
-        "planning"
-      ]
-    },
-    {
-      "openalex_id": "https://openalex.org/W7242597033",
-      "doi": "https://doi.org/10.1016/j.scs.2026.108188",
-      "title": "Beyond linear assumptions: Exploring the nonlinear mechanisms of multi-source blue-green exposure on mental health among urban middle-aged and older adults in park settings",
-      "publication_date": "2026-12-04",
-      "work_type": "article",
-      "authors": [
-        "Xinying Wang",
-        "Huiran Han",
-        "Chengfeng Yang",
-        "Jingjing Tang",
-        "Shanju Bao"
-      ],
-      "venue": "Sustainable Cities and Society",
-      "primary_topic_id": "T10692",
-      "primary_topic": "Urban Green Space and Health",
       "stream": "planning",
       "evidence_level": "metadata_only",
       "streams": [
@@ -4405,72 +5721,6 @@
       "evidence_level": "metadata_only",
       "streams": [
         "planning"
-      ]
-    },
-    {
-      "openalex_id": "https://openalex.org/W7242579337",
-      "doi": "https://doi.org/10.1109/tpami.2026.3760628",
-      "title": "Causal Information Minimization for Robust Multi-View Clustering",
-      "publication_date": "2026-12-04",
-      "work_type": "article",
-      "authors": [
-        "Shanghui Deng",
-        "Xiao Zheng",
-        "Chang Tang",
-        "Yuanyuan Liu",
-        "Kun Sun",
-        "Jianhuan Zhuo"
-      ],
-      "venue": "IEEE Transactions on Pattern Analysis and Machine Intelligence",
-      "primary_topic_id": "T10637",
-      "primary_topic": "Advanced Clustering Algorithms Research",
-      "stream": "methods",
-      "evidence_level": "metadata_only",
-      "streams": [
-        "methods"
-      ]
-    },
-    {
-      "openalex_id": "https://openalex.org/W7242612437",
-      "doi": "https://doi.org/10.1109/tpami.2026.3760644",
-      "title": "Scalable Anchor Graph Clustering with Size-Constrained Assignments",
-      "publication_date": "2026-12-04",
-      "work_type": "article",
-      "authors": [
-        "Mingyu Zhao",
-        "Feiping Nie",
-        "Xuelong Li"
-      ],
-      "venue": "IEEE Transactions on Pattern Analysis and Machine Intelligence",
-      "primary_topic_id": "T10637",
-      "primary_topic": "Advanced Clustering Algorithms Research",
-      "stream": "methods",
-      "evidence_level": "metadata_only",
-      "streams": [
-        "methods"
-      ]
-    },
-    {
-      "openalex_id": "https://openalex.org/W7242622089",
-      "doi": "https://doi.org/10.1109/tpami.2026.3760691",
-      "title": "Sam-ELO: Stable Annotator Modeling ELO for Arena-Based LLM Evaluation",
-      "publication_date": "2026-12-04",
-      "work_type": "article",
-      "authors": [
-        "Zirui Liu",
-        "Daoyu Wang",
-        "Qi Liu",
-        "Yan Zhuang",
-        "Xianquan Wang",
-        "Jiatong Li"
-      ],
-      "venue": "IEEE Transactions on Pattern Analysis and Machine Intelligence",
-      "primary_topic_id": "T10028",
-      "primary_topic": "Topic Modeling",
-      "stream": "methods",
-      "evidence_level": "metadata_only",
-      "streams": [
-        "methods"
       ]
     },
     {
@@ -4572,7 +5822,7 @@
         "He Haitao",
         "Weiming Huang"
       ],
-      "venue": "Computers Environment and Urban Systems",
+      "venue": "Computers, Environment and Urban Systems",
       "primary_topic_id": "T12325",
       "primary_topic": "Urban Design and Spatial Analysis",
       "stream": "planning",
@@ -4673,1266 +5923,6 @@
       "venue": "International Journal of Geographical Information Science",
       "primary_topic_id": "T13920",
       "primary_topic": "Urban Planning and Valuation",
-      "stream": "planning",
-      "evidence_level": "metadata_only",
-      "streams": [
-        "planning"
-      ]
-    },
-    {
-      "openalex_id": "https://openalex.org/W7242530032",
-      "doi": "https://doi.org/10.1080/13658816.2026.2769469",
-      "title": "Modeling nonlinear spatial regimes: a systematic benchmark of classical and XAI-driven approaches",
-      "publication_date": "2026-12-03",
-      "work_type": "article",
-      "authors": [
-        "Chuan Chen",
-        "Peng Luo",
-        "Liqiu Meng"
-      ],
-      "venue": "International Journal of Geographical Information Science",
-      "primary_topic_id": "T11911",
-      "primary_topic": "Spatial and Panel Data Analysis",
-      "stream": "planning",
-      "evidence_level": "metadata_only",
-      "streams": [
-        "planning"
-      ]
-    },
-    {
-      "openalex_id": "https://openalex.org/W7154502741",
-      "doi": "https://doi.org/10.1109/tpami.2026.3760310",
-      "title": "Image-to-Image Translation Framework Embedded with Rotation Symmetry Priors",
-      "publication_date": "2026-12-03",
-      "work_type": "article",
-      "authors": [
-        "Feiyu Tan",
-        "Heran Yang",
-        "Qihong Duan",
-        "Kai Ye",
-        "Qi Xie",
-        "Deyu Meng"
-      ],
-      "venue": "IEEE Transactions on Pattern Analysis and Machine Intelligence",
-      "primary_topic_id": "T10775",
-      "primary_topic": "Generative Adversarial Networks and Image Synthesis",
-      "stream": "methods",
-      "evidence_level": "metadata_only",
-      "streams": [
-        "methods"
-      ]
-    },
-    {
-      "openalex_id": "https://openalex.org/W7242426607",
-      "doi": "https://doi.org/10.1109/tpami.2026.3760225",
-      "title": "CurrIR: Task Curriculum Learning for All-in-One Image Restoration",
-      "publication_date": "2026-12-03",
-      "work_type": "article",
-      "authors": [
-        "Chenyang Wang",
-        "Junjun Jiang",
-        "Xingyu Hu",
-        "Xianming Liu",
-        "Liqiang Nie"
-      ],
-      "venue": "IEEE Transactions on Pattern Analysis and Machine Intelligence",
-      "primary_topic_id": "T11105",
-      "primary_topic": "Advanced Image Processing Techniques",
-      "stream": "methods",
-      "evidence_level": "metadata_only",
-      "streams": [
-        "methods"
-      ]
-    },
-    {
-      "openalex_id": "https://openalex.org/W7242434595",
-      "doi": "https://doi.org/10.1109/tpami.2026.3760001",
-      "title": "Understanding Multilingualism in Mixture-of-Experts Large Language Models",
-      "publication_date": "2026-12-03",
-      "work_type": "article",
-      "authors": [
-        "Yuxin Chen",
-        "Zhengzhou Cai",
-        "Xiangtian Ji",
-        "Weixiang Zhao",
-        "An Zhang",
-        "Xiang Wang"
-      ],
-      "venue": "IEEE Transactions on Pattern Analysis and Machine Intelligence",
-      "primary_topic_id": "T10181",
-      "primary_topic": "Natural Language Processing Techniques",
-      "stream": "methods",
-      "evidence_level": "metadata_only",
-      "streams": [
-        "methods"
-      ]
-    },
-    {
-      "openalex_id": "https://openalex.org/W7242455919",
-      "doi": "https://doi.org/10.1109/tpami.2026.3760005",
-      "title": "Generalizing Multi-Modal Learning with Causal Complete Cause Discovery",
-      "publication_date": "2026-12-03",
-      "work_type": "article",
-      "authors": [
-        "Jingyao Wang",
-        "Wenwen Qiang",
-        "Jiahuan Zhou",
-        "Changwen Zheng",
-        "Hui Xiong",
-        "Gang Hua"
-      ],
-      "venue": "IEEE Transactions on Pattern Analysis and Machine Intelligence",
-      "primary_topic_id": "T11303",
-      "primary_topic": "Bayesian Modeling and Causal Inference",
-      "stream": "methods",
-      "evidence_level": "metadata_only",
-      "streams": [
-        "methods"
-      ]
-    },
-    {
-      "openalex_id": "https://openalex.org/W7242295860",
-      "doi": "https://doi.org/10.1016/j.apgeog.2026.104271",
-      "title": "Global geography of urban built growth and population change: Population-built area decoupling across 3683 cities, with a focus on 336 shrinking cities, 1975-2025",
-      "publication_date": "2026-12-02",
-      "work_type": "article",
-      "authors": [
-        "Farasath Hasan",
-        "Xintao Liu"
-      ],
-      "venue": "Applied Geography",
-      "primary_topic_id": "T12502",
-      "primary_topic": "Urbanization and City Planning",
-      "stream": "planning",
-      "evidence_level": "metadata_only",
-      "streams": [
-        "planning"
-      ]
-    },
-    {
-      "openalex_id": "https://openalex.org/W7242331853",
-      "doi": "https://doi.org/10.1016/j.apgeog.2026.104272",
-      "title": "Associations between ecosystem services, actual human well-being, and well-being target gaps across scales in China",
-      "publication_date": "2026-12-02",
-      "work_type": "article",
-      "authors": [
-        "Fengchen Liu",
-        "Deyong Yu"
-      ],
-      "venue": "Applied Geography",
-      "primary_topic_id": "T10226",
-      "primary_topic": "Land Use and Ecosystem Services",
-      "stream": "planning",
-      "evidence_level": "metadata_only",
-      "streams": [
-        "planning"
-      ]
-    },
-    {
-      "openalex_id": "https://openalex.org/W4416440173",
-      "doi": "https://doi.org/10.1109/tpami.2026.3758891",
-      "title": "UniLION: Towards Unified Autonomous Driving Model With Linear Group RNNs",
-      "publication_date": "2026-12-02",
-      "work_type": "article",
-      "authors": [
-        "Jefferson Zhe Liu",
-        "Jinghua Hou",
-        "Xiaoqing Ye",
-        "Jingdong Wang",
-        "Hengshuang Zhao",
-        "Xiang Bai"
-      ],
-      "venue": "IEEE Transactions on Pattern Analysis and Machine Intelligence",
-      "primary_topic_id": "T11099",
-      "primary_topic": "Autonomous Vehicle Technology and Safety",
-      "stream": "methods",
-      "evidence_level": "metadata_only",
-      "streams": [
-        "methods"
-      ]
-    },
-    {
-      "openalex_id": "https://openalex.org/W7204901408",
-      "doi": "https://doi.org/10.1109/tpami.2026.3758822",
-      "title": "Chat-Edit-3D ++: Interactive 3D and 4D Scene Editing via Large Language Models",
-      "publication_date": "2026-12-02",
-      "work_type": "article",
-      "authors": [
-        "Shuangkang Fang",
-        "Yufeng Wang",
-        "Yi-Hsuan Tsai",
-        "Wenrui Ding",
-        "Yi Yang",
-        "Shuchang Zhou"
-      ],
-      "venue": "IEEE Transactions on Pattern Analysis and Machine Intelligence",
-      "primary_topic_id": "T10719",
-      "primary_topic": "3D Shape Modeling and Analysis",
-      "stream": "methods",
-      "evidence_level": "metadata_only",
-      "streams": [
-        "methods"
-      ]
-    },
-    {
-      "openalex_id": "https://openalex.org/W7241997787",
-      "doi": "https://doi.org/10.1109/tpami.2026.3759479",
-      "title": "Unknown-Aware Dual-Temperature Open-Set Contrastive Graph Domain Adaptation",
-      "publication_date": "2026-12-02",
-      "work_type": "article",
-      "authors": [
-        "Zhihao Chen",
-        "Xiao Shen",
-        "Xiao Wang",
-        "Qingfeng Wang",
-        "Xi Zhou"
-      ],
-      "venue": "IEEE Transactions on Pattern Analysis and Machine Intelligence",
-      "primary_topic_id": "T11307",
-      "primary_topic": "Domain Adaptation and Few-Shot Learning",
-      "stream": "methods",
-      "evidence_level": "metadata_only",
-      "streams": [
-        "methods"
-      ]
-    },
-    {
-      "openalex_id": "https://openalex.org/W7242122865",
-      "doi": "https://doi.org/10.1109/tpami.2026.3759829",
-      "title": "Adaptive Symbolic Gradient Fields: First-Order Optimization with Dynamic Constraint Enforcement",
-      "publication_date": "2026-12-02",
-      "work_type": "article",
-      "authors": [
-        "Mohamed S. Amer",
-        "Nada Essam",
-        "Yasmine Zeineldin",
-        "Ahmed Bayoumy Zaky"
-      ],
-      "venue": "IEEE Transactions on Pattern Analysis and Machine Intelligence",
-      "primary_topic_id": "T11612",
-      "primary_topic": "Stochastic Gradient Optimization Techniques",
-      "stream": "methods",
-      "evidence_level": "metadata_only",
-      "streams": [
-        "methods"
-      ]
-    },
-    {
-      "openalex_id": "https://openalex.org/W7242077676",
-      "doi": "https://doi.org/10.1109/tnnls.2026.3753340",
-      "title": "Cross-Stimulus Disentangled Representation Learning for Depression Screening With a High-Quality Public Benchmark",
-      "publication_date": "2026-12-02",
-      "work_type": "article",
-      "authors": [
-        "Yajun Gao",
-        "Hanliang Wei",
-        "Yuqing Ma",
-        "Chujie Xu",
-        "Xiaotong Zhu",
-        "Kai Yuan"
-      ],
-      "venue": "IEEE Transactions on Neural Networks and Learning Systems",
-      "primary_topic_id": "T10667",
-      "primary_topic": "Emotion and Mood Recognition",
-      "stream": "methods",
-      "evidence_level": "metadata_only",
-      "streams": [
-        "methods"
-      ]
-    },
-    {
-      "openalex_id": "https://openalex.org/W7242148562",
-      "doi": "https://doi.org/10.1109/tnnls.2026.3755829",
-      "title": "Pseudo Is Real: Mining Reliable Pseudo-Anomalies From Unlabeled Nodes for Semi-Supervised Graph Anomaly Detection",
-      "publication_date": "2026-12-02",
-      "work_type": "article",
-      "authors": [
-        "Huiliang Zhai",
-        "Xiangyi Teng",
-        "Jing Liu"
-      ],
-      "venue": "IEEE Transactions on Neural Networks and Learning Systems",
-      "primary_topic_id": "T11512",
-      "primary_topic": "Anomaly Detection Techniques and Applications",
-      "stream": "methods",
-      "evidence_level": "metadata_only",
-      "streams": [
-        "methods"
-      ]
-    },
-    {
-      "openalex_id": "https://openalex.org/W7249375221",
-      "doi": "https://doi.org/10.1016/j.landurbplan.2026.105846",
-      "title": "Strengthening scholarly contribution in a changing publishing landscape",
-      "publication_date": "2026-12-01",
-      "work_type": "editorial",
-      "authors": [
-        "Christian Albert",
-        "Iryna Dronova",
-        "Weiqi Zhou"
-      ],
-      "venue": "Landscape and Urban Planning",
-      "primary_topic_id": "T13516",
-      "primary_topic": "Publishing and Scholarly Communication",
-      "stream": "planning",
-      "evidence_level": "metadata_only",
-      "streams": [
-        "planning"
-      ]
-    },
-    {
-      "openalex_id": "https://openalex.org/W7241999109",
-      "doi": "https://doi.org/10.1016/j.compenvurbsys.2026.102562",
-      "title": "Data center spatial suitability analysis in Texas: a GIS-based multi-criteria decision analysis integrating energy, water, hazards, and infrastructure",
-      "publication_date": "2026-12-01",
-      "work_type": "article",
-      "authors": [
-        "Edna Rodriguez Calzado",
-        "Mariam Arzumanyan",
-        "Ning Lin",
-        "Vaibhav Bahadur",
-        "Jani Das",
-        "Lucy ‘Tingwei’ Ko"
-      ],
-      "venue": "Computers Environment and Urban Systems",
-      "primary_topic_id": "T13058",
-      "primary_topic": "Soil and Land Suitability Analysis",
-      "stream": "planning",
-      "evidence_level": "metadata_only",
-      "streams": [
-        "planning"
-      ]
-    },
-    {
-      "openalex_id": "https://openalex.org/W7164061629",
-      "doi": "https://doi.org/10.1016/j.jtrangeo.2026.104919",
-      "title": "From urban opportunities to realized commuting: Opportunity-normalized residence-workplace matching across cities and employment-centered fields",
-      "publication_date": "2026-12-01",
-      "work_type": "article",
-      "authors": [
-        "Mingzhi Xiao",
-        "Yuki Takayama"
-      ],
-      "venue": "Journal of Transport Geography",
-      "primary_topic_id": "T11014",
-      "primary_topic": "Agglomeration and Urban Systems",
-      "stream": "planning",
-      "evidence_level": "metadata_only",
-      "streams": [
-        "planning"
-      ]
-    },
-    {
-      "openalex_id": "https://openalex.org/W7241585008",
-      "doi": "https://doi.org/10.1016/j.jtrangeo.2026.104918",
-      "title": "Spatial inequality in urban healthcare utilization: a behavior-based analysis of supply–demand mismatch in Shenzhen",
-      "publication_date": "2026-12-01",
-      "work_type": "article",
-      "authors": [
-        "Xiaohui Ma",
-        "Hiroatsu Fukuda",
-        "Li Zhang"
-      ],
-      "venue": "Journal of Transport Geography",
-      "primary_topic_id": "T10298",
-      "primary_topic": "Urban Transport and Accessibility",
-      "stream": "planning",
-      "evidence_level": "metadata_only",
-      "streams": [
-        "planning"
-      ]
-    },
-    {
-      "openalex_id": "https://openalex.org/W7241603890",
-      "doi": "https://doi.org/10.1016/j.jtrangeo.2026.104917",
-      "title": "Regional heterogeneity in vehicle miles traveled and the context-dependent role of work from home: Evidence from California metropolitan planning organizations, 2005–2022",
-      "publication_date": "2026-12-01",
-      "work_type": "article",
-      "authors": [
-        "Tianjun Lu",
-        "Priya Silwal",
-        "Parveen Chhetri",
-        "Fynnwin Prager",
-        "Jian-Yu Ke",
-        "José N. Martínez"
-      ],
-      "venue": "Journal of Transport Geography",
-      "primary_topic_id": "T10698",
-      "primary_topic": "Transportation Planning and Optimization",
-      "stream": "planning",
-      "evidence_level": "metadata_only",
-      "streams": [
-        "planning"
-      ]
-    },
-    {
-      "openalex_id": "https://openalex.org/W7241637087",
-      "doi": "https://doi.org/10.1016/j.jtrangeo.2026.104906",
-      "title": "From route overlap to retained accessibility: Road-time first-wave opportunities after airport loss in multi-airport regions",
-      "publication_date": "2026-12-01",
-      "work_type": "article",
-      "authors": [
-        "Yanhong Lu",
-        "Zhaoxin Chen",
-        "Yuxian Du",
-        "Tao Wen"
-      ],
-      "venue": "Journal of Transport Geography",
-      "primary_topic_id": "T11599",
-      "primary_topic": "Aviation Industry Analysis and Trends",
-      "stream": "planning",
-      "evidence_level": "metadata_only",
-      "streams": [
-        "planning"
-      ]
-    },
-    {
-      "openalex_id": "https://openalex.org/W7241974875",
-      "doi": "https://doi.org/10.1016/j.jtrangeo.2026.104915",
-      "title": "The geography of volume and time: Estimating spatio-temporal traffic profiles via spatial machine learning",
-      "publication_date": "2026-12-01",
-      "work_type": "article",
-      "authors": [
-        "Qian Wang"
-      ],
-      "venue": "Journal of Transport Geography",
-      "primary_topic_id": "T11344",
-      "primary_topic": "Traffic Prediction and Management Techniques",
-      "stream": "planning",
-      "evidence_level": "metadata_only",
-      "streams": [
-        "planning"
-      ]
-    },
-    {
-      "openalex_id": "https://openalex.org/W4414254649",
-      "doi": "https://doi.org/10.1016/j.uclim.2026.103223",
-      "title": "Intensifying extreme heat in urban agglomerations: Evidence from cities across climate zones in China",
-      "publication_date": "2026-12-01",
-      "work_type": "article",
-      "authors": [
-        "Junjie Bian",
-        "Ke Peng",
-        "Chaosu Li",
-        "Zeyun Deng"
-      ],
-      "venue": "Urban Climate",
-      "primary_topic_id": "T10766",
-      "primary_topic": "Urban Heat Island Mitigation",
-      "stream": "planning",
-      "evidence_level": "metadata_only",
-      "streams": [
-        "planning"
-      ]
-    },
-    {
-      "openalex_id": "https://openalex.org/W7162075548",
-      "doi": "https://doi.org/10.1016/j.uclim.2026.103260",
-      "title": "Influence of thermal source area size on modelling urban heat island intensity and land cover relationships across Local Climate Zones",
-      "publication_date": "2026-12-01",
-      "work_type": "article",
-      "authors": [
-        "Percy Yvon Rakoto",
-        "Amy L. Griffin",
-        "Alan Both"
-      ],
-      "venue": "Urban Climate",
-      "primary_topic_id": "T10766",
-      "primary_topic": "Urban Heat Island Mitigation",
-      "stream": "planning",
-      "evidence_level": "metadata_only",
-      "streams": [
-        "planning"
-      ]
-    },
-    {
-      "openalex_id": "https://openalex.org/W7212284323",
-      "doi": "https://doi.org/10.1016/j.uclim.2026.103256",
-      "title": "Seasonal outdoor thermal comfort thresholds for public outdoor spaces in Shanghai: The role of thermal and non-thermal factors",
-      "publication_date": "2026-12-01",
-      "work_type": "article",
-      "authors": [
-        "Xinyi Zhu",
-        "Zijun Lin",
-        "Chenfeng Li",
-        "Fujie Rao",
-        "Wenqi Qian",
-        "Dayi Lai"
-      ],
-      "venue": "Urban Climate",
-      "primary_topic_id": "T10766",
-      "primary_topic": "Urban Heat Island Mitigation",
-      "stream": "planning",
-      "evidence_level": "metadata_only",
-      "streams": [
-        "planning"
-      ]
-    },
-    {
-      "openalex_id": "https://openalex.org/W7241951890",
-      "doi": "https://doi.org/10.1016/j.uclim.2026.103247",
-      "title": "Investigating winter temperature flips with spatial synoptic classification: A case study in Hong Kong",
-      "publication_date": "2026-12-01",
-      "work_type": "article",
-      "authors": [
-        "Shuang Liu",
-        "Chao Ren"
-      ],
-      "venue": "Urban Climate",
-      "primary_topic_id": "T10029",
-      "primary_topic": "Climate variability and models",
-      "stream": "planning",
-      "evidence_level": "metadata_only",
-      "streams": [
-        "planning"
-      ]
-    },
-    {
-      "openalex_id": "https://openalex.org/W7242209470",
-      "doi": "https://doi.org/10.1016/j.uclim.2026.103258",
-      "title": "Predictive mapping of perceived thermal sensation through volunteered geographic information and machine learning",
-      "publication_date": "2026-12-01",
-      "work_type": "article",
-      "authors": [
-        "Jin-Kyu Min",
-        "Jeong-Hee Eum"
-      ],
-      "venue": "Urban Climate",
-      "primary_topic_id": "T10766",
-      "primary_topic": "Urban Heat Island Mitigation",
-      "stream": "planning",
-      "evidence_level": "metadata_only",
-      "streams": [
-        "planning"
-      ]
-    },
-    {
-      "openalex_id": "https://openalex.org/W7242273209",
-      "doi": "https://doi.org/10.1016/j.uclim.2026.103254",
-      "title": "Multidimensional assessment of urban park cooling performance using multiple cooling indicators: A case study of Ankara, Türkiye",
-      "publication_date": "2026-12-01",
-      "work_type": "article",
-      "authors": [
-        "Deniz Çelik",
-        "Eren Gürsoy Özdemir"
-      ],
-      "venue": "Urban Climate",
-      "primary_topic_id": "T10766",
-      "primary_topic": "Urban Heat Island Mitigation",
-      "stream": "planning",
-      "evidence_level": "metadata_only",
-      "streams": [
-        "planning"
-      ]
-    },
-    {
-      "openalex_id": "https://openalex.org/W7242290503",
-      "doi": "https://doi.org/10.1016/j.uclim.2026.103248",
-      "title": "Assessing the urban heat island effect: Comparing air and land surface temperatures in New York City",
-      "publication_date": "2026-12-01",
-      "work_type": "article",
-      "authors": [
-        "Kip Nielsen",
-        "Ashley Grey",
-        "Maimuna Muntaha",
-        "H. Norouzi",
-        "Reginald Blake",
-        "Christian V. Braneon"
-      ],
-      "venue": "Urban Climate",
-      "primary_topic_id": "T10766",
-      "primary_topic": "Urban Heat Island Mitigation",
-      "stream": "planning",
-      "evidence_level": "metadata_only",
-      "streams": [
-        "planning"
-      ]
-    },
-    {
-      "openalex_id": "https://openalex.org/W7242335489",
-      "doi": "https://doi.org/10.1016/j.uclim.2026.103251",
-      "title": "A multiscale network framework for quantifying thermal safety along inter-city thermal linkage paths: Introducing introducing distance–ratio–shift metrics for thermal safety",
-      "publication_date": "2026-12-01",
-      "work_type": "article",
-      "authors": [
-        "Yuhong Jiang",
-        "Xuefan Zhou",
-        "Xinyao Xiao",
-        "Gaofeng Deng",
-        "Kehua Sun"
-      ],
-      "venue": "Urban Climate",
-      "primary_topic_id": "T10766",
-      "primary_topic": "Urban Heat Island Mitigation",
-      "stream": "planning",
-      "evidence_level": "metadata_only",
-      "streams": [
-        "planning"
-      ]
-    },
-    {
-      "openalex_id": "https://openalex.org/W7242499249",
-      "doi": "https://doi.org/10.1016/j.uclim.2026.103197",
-      "title": "Satellite-derived land surface temperature allows air temperature prediction also beyond the overpass time",
-      "publication_date": "2026-12-01",
-      "work_type": "article",
-      "authors": [
-        "Umer Alvi",
-        "Juuso Suomi",
-        "Jukka Käyhkö"
-      ],
-      "venue": "Urban Climate",
-      "primary_topic_id": "T10766",
-      "primary_topic": "Urban Heat Island Mitigation",
-      "stream": "planning",
-      "evidence_level": "metadata_only",
-      "streams": [
-        "planning"
-      ]
-    },
-    {
-      "openalex_id": "https://openalex.org/W7247766681",
-      "doi": "https://doi.org/10.1016/j.uclim.2026.103246",
-      "title": "Aerodynamic drag in heterogeneous dense urban boundary layers: a Houston case study using observation, simulation, and theory",
-      "publication_date": "2026-12-01",
-      "work_type": "article",
-      "authors": [
-        "Milad Rezaie",
-        "Sishir Roy",
-        "Mostafa Momen"
-      ],
-      "venue": "Urban Climate",
-      "primary_topic_id": "T11371",
-      "primary_topic": "Wind and Air Flow Studies",
-      "stream": "planning",
-      "evidence_level": "metadata_only",
-      "streams": [
-        "planning"
-      ]
-    },
-    {
-      "openalex_id": "https://openalex.org/W7248796935",
-      "doi": "https://doi.org/10.1016/j.uclim.2026.103257",
-      "title": "Residential built environment considerations in reducing indoor-outdoor temperature discrepancies among older adults in Montérégie, Quebec",
-      "publication_date": "2026-12-01",
-      "work_type": "article",
-      "authors": [
-        "Anaïs Teyton",
-        "Mathieu Tremblay",
-        "Isabelle Tardif",
-        "Kareen Nour",
-        "Asia Lachir",
-        "Jennifer Bailey"
-      ],
-      "venue": "Urban Climate",
-      "primary_topic_id": "T11244",
-      "primary_topic": "Climate Change and Health Impacts",
-      "stream": "planning",
-      "evidence_level": "metadata_only",
-      "streams": [
-        "planning"
-      ]
-    },
-    {
-      "openalex_id": "https://openalex.org/W7248819231",
-      "doi": "https://doi.org/10.1016/j.uclim.2026.103253",
-      "title": "Heat and flood exposure response to stakeholder-driven 2080 land-use visions in Central Maryland",
-      "publication_date": "2026-12-01",
-      "work_type": "article",
-      "authors": [
-        "Ahmed Mustafa",
-        "Luis Ortiz",
-        "Pablo Herreros Cantis",
-        "Elizabeth M. Cook",
-        "David M. Iwaniec",
-        "Bernice R. Rosenzweig"
-      ],
-      "venue": "Urban Climate",
-      "primary_topic_id": "T10766",
-      "primary_topic": "Urban Heat Island Mitigation",
-      "stream": "planning",
-      "evidence_level": "metadata_only",
-      "streams": [
-        "planning"
-      ]
-    },
-    {
-      "openalex_id": "https://openalex.org/W7249411357",
-      "doi": "https://doi.org/10.1016/j.uclim.2026.103182",
-      "title": "Retraction notice to “Systematic exploration of heat wave impact on mortality and urban heat island: A review from 2000 to 2022” [Urban Clim. 51C (2023) 101622]",
-      "publication_date": "2026-12-01",
-      "work_type": "retraction",
-      "authors": [
-        "Namita Yadav",
-        "Kushagra Rajendra",
-        "Amit Awasthi",
-        "Charan Singh",
-        "Bibhuti Bhushan"
-      ],
-      "venue": "Urban Climate",
-      "primary_topic_id": "T11244",
-      "primary_topic": "Climate Change and Health Impacts",
-      "stream": "planning",
-      "evidence_level": "metadata_only",
-      "streams": [
-        "planning"
-      ]
-    },
-    {
-      "openalex_id": "https://openalex.org/W7249849281",
-      "doi": "https://doi.org/10.1016/j.uclim.2026.103262",
-      "title": "Bridging the GeoAI-Planning divide: Urban flood and heat risk assessment, climate adaptation, and governance integration",
-      "publication_date": "2026-12-01",
-      "work_type": "article",
-      "authors": [
-        "Lewi Kari",
-        "Tan Yiğitcanlar",
-        "Umberto Baresi",
-        "Fatih Dur"
-      ],
-      "venue": "Urban Climate",
-      "primary_topic_id": "T10930",
-      "primary_topic": "Flood Risk Assessment and Management",
-      "stream": "planning",
-      "evidence_level": "metadata_only",
-      "streams": [
-        "planning"
-      ]
-    },
-    {
-      "openalex_id": "https://openalex.org/W7250076601",
-      "doi": "https://doi.org/10.1016/j.uclim.2026.103250",
-      "title": "Temperature trajectories and spatial signatures around sustained urban greening in Abu Dhabi",
-      "publication_date": "2026-12-01",
-      "work_type": "article",
-      "authors": [
-        "Timothy Mulumba",
-        "Basam Dahy",
-        "Rita Leal Sousa"
-      ],
-      "venue": "Urban Climate",
-      "primary_topic_id": "T10766",
-      "primary_topic": "Urban Heat Island Mitigation",
-      "stream": "planning",
-      "evidence_level": "metadata_only",
-      "streams": [
-        "planning"
-      ]
-    },
-    {
-      "openalex_id": "https://openalex.org/W7250226661",
-      "doi": "https://doi.org/10.1016/j.uclim.2026.103255",
-      "title": "The EU covenant of mayors for climate and energy: an effective governance process or an episodic policy framework? Evidence from Lombardy's municipalities (Italy)",
-      "publication_date": "2026-12-01",
-      "work_type": "article",
-      "authors": [
-        "Alessandra Colocci",
-        "Antonella Pietta",
-        "Francesca Silvia Rota",
-        "Veronica Castiglione",
-        "Sara Bersini"
-      ],
-      "venue": "Urban Climate",
-      "primary_topic_id": "T10119",
-      "primary_topic": "Sustainability and Climate Change Governance",
-      "stream": "planning",
-      "evidence_level": "metadata_only",
-      "streams": [
-        "planning"
-      ]
-    },
-    {
-      "openalex_id": "https://openalex.org/W7250258998",
-      "doi": "https://doi.org/10.1016/j.uclim.2026.103240",
-      "title": "Response patterns and driving mechanisms of urban flooding to post-peak attenuation in short-duration heavy rainfall",
-      "publication_date": "2026-12-01",
-      "work_type": "article",
-      "authors": [
-        "Baojun Guan",
-        "Jingming Hou",
-        "Donglai Li",
-        "Jiahao Lv",
-        "Xinxin Pan",
-        "Guangzhao Chen"
-      ],
-      "venue": "Urban Climate",
-      "primary_topic_id": "T10930",
-      "primary_topic": "Flood Risk Assessment and Management",
-      "stream": "planning",
-      "evidence_level": "metadata_only",
-      "streams": [
-        "planning"
-      ]
-    },
-    {
-      "openalex_id": "https://openalex.org/W7250266993",
-      "doi": "https://doi.org/10.1016/j.uclim.2026.103261",
-      "title": "Budget-constrained urban cooling in arid cities: a morphology-informed spatial optimization framework for Riyadh",
-      "publication_date": "2026-12-01",
-      "work_type": "article",
-      "authors": [
-        "Muhammad Usman",
-        "Muhammad Faizan"
-      ],
-      "venue": "Urban Climate",
-      "primary_topic_id": "T10766",
-      "primary_topic": "Urban Heat Island Mitigation",
-      "stream": "planning",
-      "evidence_level": "metadata_only",
-      "streams": [
-        "planning"
-      ]
-    },
-    {
-      "openalex_id": "https://openalex.org/W7250270768",
-      "doi": "https://doi.org/10.1016/j.uclim.2026.103263",
-      "title": "Mitigating dynamic urban heat exposure through LCZ-based spatial configuration optimization: An integrated ILP-WRF-ML framework",
-      "publication_date": "2026-12-01",
-      "work_type": "article",
-      "authors": [
-        "Jiacheng Huang",
-        "Hongyi Zhou",
-        "Wen Liu",
-        "Bichen Fang",
-        "Zhengdong Huang",
-        "Chengshuai Liu"
-      ],
-      "venue": "Urban Climate",
-      "primary_topic_id": "T10766",
-      "primary_topic": "Urban Heat Island Mitigation",
-      "stream": "planning",
-      "evidence_level": "metadata_only",
-      "streams": [
-        "planning"
-      ]
-    },
-    {
-      "openalex_id": "https://openalex.org/W7251860956",
-      "doi": "https://doi.org/10.1016/j.uclim.2026.103264",
-      "title": "Unveiling contributions of multidimensional urbanization to synergistic reduction of pollution and carbon emissions through explainable AI-informed machine learning",
-      "publication_date": "2026-12-01",
-      "work_type": "article",
-      "authors": [
-        "Yang Chen",
-        "Jinyi He",
-        "Xiao Wen",
-        "Shiwen Cai"
-      ],
-      "venue": "Urban Climate",
-      "primary_topic_id": "T10438",
-      "primary_topic": "Energy, Environment, Economic Growth",
-      "stream": "planning",
-      "evidence_level": "metadata_only",
-      "streams": [
-        "planning"
-      ]
-    },
-    {
-      "openalex_id": "https://openalex.org/W7241951858",
-      "doi": "https://doi.org/10.1109/tnnls.2026.3758276",
-      "title": "Spatiotemporal Dynamics Modeling of Brain Activity for Stroke Lesion Localization via Deterministic Learning",
-      "publication_date": "2026-12-01",
-      "work_type": "article",
-      "authors": [
-        "Zonghai Huang",
-        "Jingting Zhang",
-        "Fengjun Mu",
-        "Chaoxi Pu",
-        "Cong Wang",
-        "Hong Cheng"
-      ],
-      "venue": "IEEE Transactions on Neural Networks and Learning Systems",
-      "primary_topic_id": "T10241",
-      "primary_topic": "Functional Brain Connectivity Studies",
-      "stream": "methods",
-      "evidence_level": "metadata_only",
-      "streams": [
-        "methods"
-      ]
-    },
-    {
-      "openalex_id": "https://openalex.org/W7241973302",
-      "doi": "https://doi.org/10.1109/tnnls.2026.3755247",
-      "title": "Reinforcement Learning for Large Language Models: A Comprehensive Survey on Fine-Tuning, Alignment, and Optimization",
-      "publication_date": "2026-12-01",
-      "work_type": "article",
-      "authors": [
-        "Po-Chih Liu",
-        "Shih-Yeh Chen",
-        "Ying-Hsun Lai",
-        "Chin‐Feng Lai"
-      ],
-      "venue": "IEEE Transactions on Neural Networks and Learning Systems",
-      "primary_topic_id": "T10028",
-      "primary_topic": "Topic Modeling",
-      "stream": "methods",
-      "evidence_level": "metadata_only",
-      "streams": [
-        "methods"
-      ]
-    },
-    {
-      "openalex_id": "https://openalex.org/W7242010678",
-      "doi": "https://doi.org/10.1109/tnnls.2026.3755091",
-      "title": "Robustness of Multiple Equilibria in Switched Neural Networks With Parameter Perturbations",
-      "publication_date": "2026-12-01",
-      "work_type": "article",
-      "authors": [
-        "Zhenxue Lu",
-        "Shiqin Ou",
-        "Zhenyuan Guo",
-        "Shiping Wen",
-        "Tingwen Huang"
-      ],
-      "venue": "IEEE Transactions on Neural Networks and Learning Systems",
-      "primary_topic_id": "T11347",
-      "primary_topic": "Neural Networks Stability and Synchronization",
-      "stream": "methods",
-      "evidence_level": "metadata_only",
-      "streams": [
-        "methods"
-      ]
-    },
-    {
-      "openalex_id": "https://openalex.org/W7242015403",
-      "doi": "https://doi.org/10.1109/tnnls.2026.3756846",
-      "title": "Interpretable Zeroing-Spiking Neural Framework: Bridging the Temporal Sim2Real Gap in Discontinuous Manipulation",
-      "publication_date": "2026-12-01",
-      "work_type": "article",
-      "authors": [
-        "Changjiang Han",
-        "Dechao Chen"
-      ],
-      "venue": "IEEE Transactions on Neural Networks and Learning Systems",
-      "primary_topic_id": "T10502",
-      "primary_topic": "Advanced Memory and Neural Computing",
-      "stream": "methods",
-      "evidence_level": "metadata_only",
-      "streams": [
-        "methods"
-      ]
-    },
-    {
-      "openalex_id": "https://openalex.org/W7242015446",
-      "doi": "https://doi.org/10.1109/tnnls.2026.3753331",
-      "title": "Frequency-Aware Diffusion Network for Spectral Super-Resolution From RGB Images",
-      "publication_date": "2026-12-01",
-      "work_type": "article",
-      "authors": [
-        "Yulin Li",
-        "Yunhao Gao",
-        "Zhicheng Shi",
-        "Bolun Cui",
-        "Mengmeng Zhang",
-        "Wei Li"
-      ],
-      "venue": "IEEE Transactions on Neural Networks and Learning Systems",
-      "primary_topic_id": "T10689",
-      "primary_topic": "Remote-Sensing Image Classification",
-      "stream": "methods",
-      "evidence_level": "metadata_only",
-      "streams": [
-        "methods"
-      ]
-    },
-    {
-      "openalex_id": "https://openalex.org/W7242369881",
-      "doi": "https://doi.org/10.1109/tnnls.2026.3730566",
-      "title": "Table of Contents",
-      "publication_date": "2026-12-01",
-      "work_type": "paratext",
-      "authors": [],
-      "venue": "IEEE Transactions on Neural Networks and Learning Systems",
-      "primary_topic_id": "",
-      "primary_topic": null,
-      "stream": "methods",
-      "evidence_level": "metadata_only",
-      "streams": [
-        "methods"
-      ]
-    },
-    {
-      "openalex_id": "https://openalex.org/W7242371255",
-      "doi": "https://doi.org/10.1109/tnnls.2026.3733373",
-      "title": "Corrections to \"Chain-of-Detection: Enhancing Cross-Granularity Robotic Perception for Object Manipulation\"",
-      "publication_date": "2026-12-01",
-      "work_type": "erratum",
-      "authors": [
-        "Tianrun Xu",
-        "Haichuan Gao",
-        "Changlin Chen",
-        "Yuxuan Li",
-        "Shiyuan Xu",
-        "Shangqi Guo"
-      ],
-      "venue": "IEEE Transactions on Neural Networks and Learning Systems",
-      "primary_topic_id": "T10653",
-      "primary_topic": "Robot Manipulation and Learning",
-      "stream": "methods",
-      "evidence_level": "metadata_only",
-      "streams": [
-        "methods"
-      ]
-    },
-    {
-      "openalex_id": "https://openalex.org/W7242464165",
-      "doi": "https://doi.org/10.1109/tnnls.2026.3730570",
-      "title": "IEEE Computational Intelligence Society Information",
-      "publication_date": "2026-12-01",
-      "work_type": "paratext",
-      "authors": [],
-      "venue": "IEEE Transactions on Neural Networks and Learning Systems",
-      "primary_topic_id": "",
-      "primary_topic": null,
-      "stream": "methods",
-      "evidence_level": "metadata_only",
-      "streams": [
-        "methods"
-      ]
-    },
-    {
-      "openalex_id": "https://openalex.org/W7241596965",
-      "doi": "https://doi.org/10.1177/23998083261512819",
-      "title": "A gradient-based index for urban expansion: Bridging continuous and discrete spatial representations",
-      "publication_date": "2026-11-30",
-      "work_type": "article",
-      "authors": [
-        "Tendra Istanabi",
-        "Josaphat Tetuko Sri Sumantyo",
-        "Arifian Dwi Wijayanto",
-        "Kalingga Titon Nur Ihsan",
-        "Muhammad Hamka Ibrahim"
-      ],
-      "venue": "Environment and Planning B: Urban Analytics and City Science",
-      "primary_topic_id": "T10226",
-      "primary_topic": "Land Use and Ecosystem Services",
-      "stream": "planning",
-      "evidence_level": "metadata_only",
-      "streams": [
-        "planning"
-      ]
-    },
-    {
-      "openalex_id": "https://openalex.org/W7241570007",
-      "doi": "https://doi.org/10.1016/j.landurbplan.2026.105829",
-      "title": "Beyond interpolation: improving the reliability of the spatially-explicit biological component of the Urban Ecosystem Integrity Index",
-      "publication_date": "2026-11-30",
-      "work_type": "article",
-      "authors": [
-        "Jonathan Morales-Contreras",
-        "Luis‐Bernardo Vázquez",
-        "Jaime A. Garizábal‐Carmona",
-        "Richard Lemoine-Rodríguez",
-        "Dario A. Navarrete Gutierrez",
-        "Ian MacGregor‐Fors"
-      ],
-      "venue": "Landscape and Urban Planning",
-      "primary_topic_id": "T10226",
-      "primary_topic": "Land Use and Ecosystem Services",
-      "stream": "planning",
-      "evidence_level": "metadata_only",
-      "streams": [
-        "planning"
-      ]
-    },
-    {
-      "openalex_id": "https://openalex.org/W7241594536",
-      "doi": "https://doi.org/10.1016/j.landurbplan.2026.105848",
-      "title": "Disentangling the amount and spatial placement of urban expansion reveals distinct associations with bird richness across China",
-      "publication_date": "2026-11-30",
-      "work_type": "article",
-      "authors": [
-        "Xiao Wang",
-        "Yu Wang",
-        "Quanli Xu",
-        "Fengzhi Wu",
-        "Qingdian Zhao",
-        "Lei Gu"
-      ],
-      "venue": "Landscape and Urban Planning",
-      "primary_topic_id": "T10089",
-      "primary_topic": "Avian ecology and behavior",
-      "stream": "planning",
-      "evidence_level": "metadata_only",
-      "streams": [
-        "planning"
-      ]
-    },
-    {
-      "openalex_id": "https://openalex.org/W7241577175",
-      "doi": "https://doi.org/10.1016/j.compenvurbsys.2026.102566",
-      "title": "Panoptic drift and the geography of automated license plate readers (ALPRs)",
-      "publication_date": "2026-11-30",
-      "work_type": "article",
-      "authors": [
-        "Tony H. Grubesic",
-        "Wei Kang",
-        "Edward Helderop",
-        "Ran Wei"
-      ],
-      "venue": "Computers Environment and Urban Systems",
-      "primary_topic_id": "T14288",
-      "primary_topic": "Law, Rights, and Freedoms",
-      "stream": "planning",
-      "evidence_level": "metadata_only",
-      "streams": [
-        "planning"
-      ]
-    },
-    {
-      "openalex_id": "https://openalex.org/W7241608203",
-      "doi": "https://doi.org/10.1177/0308518x261493355",
-      "title": "Imprisoned landscapes: On the scalar politics of plantation agriculture and the Philippines’ prison colonial state",
-      "publication_date": "2026-11-30",
-      "work_type": "article",
-      "authors": [
-        "Patrick E. R. Jaojoco"
-      ],
-      "venue": "Environment and Planning A: Economy and Space",
-      "primary_topic_id": "T12872",
-      "primary_topic": "Philippine History and Culture",
-      "stream": "planning",
-      "evidence_level": "metadata_only",
-      "streams": [
-        "planning"
-      ]
-    },
-    {
-      "openalex_id": "https://openalex.org/W7213976023",
-      "doi": "https://doi.org/10.2139/ssrn.7490258",
-      "title": "Predicting AI's Impact on Labor Is a Core Machine Learning Problem",
-      "publication_date": "2026-11-30",
-      "work_type": "conference-paper",
-      "authors": [
-        "Yong Suk Lee"
-      ],
-      "venue": "International Conference on Machine Learning",
-      "primary_topic_id": "T10208",
-      "primary_topic": "Labor market dynamics and wage inequality",
-      "stream": "methods",
-      "evidence_level": "metadata_only",
-      "streams": [
-        "methods"
-      ]
-    },
-    {
-      "openalex_id": "https://openalex.org/W7241613571",
-      "doi": "https://doi.org/10.1177/0308518x261507008",
-      "title": "Growth begets growth? From brokered entrepreneurialism to conglomerate capture in two Philippine midsized cities",
-      "publication_date": "2026-11-29",
-      "work_type": "article",
-      "authors": [
-        "Justin D. Stern"
-      ],
-      "venue": "Environment and Planning A: Economy and Space",
-      "primary_topic_id": "T10239",
-      "primary_topic": "Urban Planning and Governance",
-      "stream": "planning",
-      "evidence_level": "metadata_only",
-      "streams": [
-        "planning"
-      ]
-    },
-    {
-      "openalex_id": "https://openalex.org/W7240532030",
-      "doi": "https://doi.org/10.1177/23998083261512809",
-      "title": "Unveiling housing segregation in Shanghai: Multi-scale dynamics and central–suburban divides",
-      "publication_date": "2026-11-28",
-      "work_type": "article",
-      "authors": [
-        "Can Cui",
-        "Meng Wang",
-        "Keyu Han",
-        "Sebastian Kohl"
-      ],
-      "venue": "Environment and Planning B: Urban Analytics and City Science",
-      "primary_topic_id": "T11645",
-      "primary_topic": "Urban, Neighborhood, and Segregation Studies",
-      "stream": "planning",
-      "evidence_level": "metadata_only",
-      "streams": [
-        "planning"
-      ]
-    },
-    {
-      "openalex_id": "https://openalex.org/W7240256126",
-      "doi": "https://doi.org/10.1016/j.compenvurbsys.2026.102565",
-      "title": "Exploring human mobility responses to heatwaves in the United States using mobile location data",
-      "publication_date": "2026-11-27",
-      "work_type": "article",
-      "authors": [
-        "Ruixiang Liu",
-        "Sooyoung Lim",
-        "Mohammad Naser Lessani",
-        "Zhenlong Li"
-      ],
-      "venue": "Computers Environment and Urban Systems",
-      "primary_topic_id": "T11980",
-      "primary_topic": "Human Mobility and Location-Based Analysis",
-      "stream": "planning",
-      "evidence_level": "metadata_only",
-      "streams": [
-        "planning"
-      ]
-    },
-    {
-      "openalex_id": "https://openalex.org/W7240236824",
-      "doi": "https://doi.org/10.1016/j.jtrangeo.2026.104913",
-      "title": "Does TOD really promote metro use for long-distance travel? Asymmetric evidence from mobile phone data in Chengdu",
-      "publication_date": "2026-11-27",
-      "work_type": "article",
-      "authors": [
-        "Renbin Pan",
-        "Li Dong",
-        "Weipan Zhang",
-        "Gang Cheng",
-        "Hongtai Yang"
-      ],
-      "venue": "Journal of Transport Geography",
-      "primary_topic_id": "T10298",
-      "primary_topic": "Urban Transport and Accessibility",
-      "stream": "planning",
-      "evidence_level": "metadata_only",
-      "streams": [
-        "planning"
-      ]
-    },
-    {
-      "openalex_id": "https://openalex.org/W7163665608",
-      "doi": "https://doi.org/10.1016/j.uclim.2026.103234",
-      "title": "Urbanisation impacts on diurnal cycles in convection-permitting models",
-      "publication_date": "2026-11-27",
-      "work_type": "article",
-      "authors": [
-        "Johannes de Leeuw",
-        "Erika Coppola",
-        "Rita Nogherotto",
-        "Natalia Zazulie",
-        "Ozan Mert Göktürk",
-        "Sophie Bastin"
-      ],
-      "venue": "Urban Climate",
-      "primary_topic_id": "T10766",
-      "primary_topic": "Urban Heat Island Mitigation",
-      "stream": "planning",
-      "evidence_level": "metadata_only",
-      "streams": [
-        "planning"
-      ]
-    },
-    {
-      "openalex_id": "https://openalex.org/W7240084632",
-      "doi": "https://doi.org/10.1177/23998083261512814",
-      "title": "Who fails to escape income segregation exposure? Insights from the neighborhood effect averaging problem (NEAP)",
-      "publication_date": "2026-11-26",
-      "work_type": "article",
-      "authors": [
-        "Anle Cheng",
-        "Mengzhu Zhang"
-      ],
-      "venue": "Environment and Planning B: Urban Analytics and City Science",
-      "primary_topic_id": "T11645",
-      "primary_topic": "Urban, Neighborhood, and Segregation Studies",
       "stream": "planning",
       "evidence_level": "metadata_only",
       "streams": [
